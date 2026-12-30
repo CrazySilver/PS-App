@@ -1,0 +1,5166 @@
+{
+  "version": "1.3.0",
+  "updatedAt": "2026-12-30",
+  "disclaimer": "Strumento di supporto informativo basato su RCP AIFA, Stabilis e letteratura di riferimento. Non sostituisce il giudizio clinico, i protocolli aziendali né la verifica dell'RCP ufficiale aggiornato.",
+  "compatibilita": [
+    {
+      "id": "c001",
+      "farmacoA": "Tiocolchicoside",
+      "nomiA": [
+        "Muscoril"
+      ],
+      "farmacoB": "Diclofenac",
+      "nomiB": [
+        "Voltaren",
+        "Dicloreum"
+      ],
+      "ysite": "nd",
+      "miscela": "compatibile",
+      "note": "Miscelazione estemporanea in siringa per IM autorizzata da RCP Muscoril (vol. tot. 5 mL, iniettare lentamente in muscolo ampio).",
+      "fonte": "RCP AIFA (Muscoril sez. 6.2)"
+    },
+    {
+      "id": "c002",
+      "farmacoA": "Tiocolchicoside",
+      "nomiA": [
+        "Muscoril"
+      ],
+      "farmacoB": "Ketoprofene",
+      "nomiB": [
+        "Orudis",
+        "Artrosilene"
+      ],
+      "ysite": "nd",
+      "miscela": "compatibile",
+      "note": "Compatibile in miscela estemporanea in siringa per uso IM secondo RCP Muscoril.",
+      "fonte": "RCP AIFA (Muscoril sez. 6.2)"
+    },
+    {
+      "id": "c003",
+      "farmacoA": "Tiocolchicoside",
+      "nomiA": [
+        "Muscoril"
+      ],
+      "farmacoB": "Ketorolac",
+      "nomiB": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "ysite": "nd",
+      "miscela": "compatibile",
+      "note": "Compatibile in miscela estemporanea in siringa IM secondo RCP Muscoril.",
+      "fonte": "RCP AIFA (Muscoril sez. 6.2)"
+    },
+    {
+      "id": "c004",
+      "farmacoA": "Tiocolchicoside",
+      "nomiA": [
+        "Muscoril"
+      ],
+      "farmacoB": "Betametasone",
+      "nomiB": [
+        "Bentelan"
+      ],
+      "ysite": "nd",
+      "miscela": "compatibile",
+      "note": "Compatibile con betametasone disodico fosfato in miscela estemporanea IM.",
+      "fonte": "RCP AIFA (Muscoril sez. 6.2)"
+    },
+    {
+      "id": "c005",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente in SF 0.9%; verificare sempre limpidezza prima della somministrazione.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c006",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c007",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Possibile precipitazione ad alte concentrazioni in siringa; in Y-site diluito dati variabili: preferire lavaggio.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c008",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Tramadolo",
+      "nomiB": [
+        "Contramal"
+      ],
+      "ysite": "compatibile",
+      "miscela": "variabile",
+      "note": "Compatibili in Y-site; in miscela concentrata riportata possibile instabilità/precipitazione dipendente da pH.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c009",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Aloperidolo",
+      "nomiB": [
+        "Serenase",
+        "Haldol"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata per incompatibilità di pH.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c010",
+      "farmacoA": "Ketorolac",
+      "nomiA": [
+        "Toradol",
+        "Lixidol"
+      ],
+      "farmacoB": "Diazepam",
+      "nomiB": [
+        "Valium"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Diazepam precipita con la maggior parte dei farmaci acquosi; via dedicata.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c011",
+      "farmacoA": "Tramadolo",
+      "nomiA": [
+        "Contramal"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente; notare però interazione farmacodinamica (ondansetron può ridurre parzialmente l'effetto analgesico del tramadolo).",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c012",
+      "farmacoA": "Tramadolo",
+      "nomiA": [
+        "Contramal"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5% per somministrazione estemporanea.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c013",
+      "farmacoA": "Tramadolo",
+      "nomiA": [
+        "Contramal"
+      ],
+      "farmacoB": "Diclofenac",
+      "nomiB": [
+        "Voltaren"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisico-chimica esplicitamente citata in RCP (precipitazione).",
+      "fonte": "RCP AIFA (Tramadolo sez. 6.2)"
+    },
+    {
+      "id": "c014",
+      "farmacoA": "Tramadolo",
+      "nomiA": [
+        "Contramal"
+      ],
+      "farmacoB": "Diazepam",
+      "nomiB": [
+        "Valium"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità esplicita in RCP: non miscelare.",
+      "fonte": "RCP AIFA (Tramadolo sez. 6.2)"
+    },
+    {
+      "id": "c015",
+      "farmacoA": "Tramadolo",
+      "nomiA": [
+        "Contramal"
+      ],
+      "farmacoB": "Midazolam",
+      "nomiB": [
+        "Ipnovel"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità riportata in RCP Tramadolo (precipitazione).",
+      "fonte": "RCP AIFA (Tramadolo sez. 6.2)"
+    },
+    {
+      "id": "c016",
+      "farmacoA": "Paracetamolo",
+      "nomiA": [
+        "Perfalgan",
+        "Tachipirina EV"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site. RCP Paracetamolo raccomanda comunque di non miscelare altri farmaci nel flacone.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c017",
+      "farmacoA": "Paracetamolo",
+      "nomiA": [
+        "Perfalgan",
+        "Tachipirina EV"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site; non aggiungere nel flacone di paracetamolo.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c018",
+      "farmacoA": "Paracetamolo",
+      "nomiA": [
+        "Perfalgan",
+        "Tachipirina EV"
+      ],
+      "farmacoB": "Diazepam",
+      "nomiB": [
+        "Valium"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione/torbidità immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c019",
+      "farmacoA": "Paracetamolo",
+      "nomiA": [
+        "Perfalgan",
+        "Tachipirina EV"
+      ],
+      "farmacoB": "Clorpromazina",
+      "nomiB": [
+        "Largactil"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisica con torbidità.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c020",
+      "farmacoA": "Butilscopolamina",
+      "nomiA": [
+        "Buscopan"
+      ],
+      "farmacoB": "Ketorolac",
+      "nomiB": [
+        "Toradol"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% (uso estemporaneo).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c021",
+      "farmacoA": "Butilscopolamina",
+      "nomiA": [
+        "Buscopan"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Ampiamente utilizzata anche in elastomeri/cure palliative in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c022",
+      "farmacoA": "Butilscopolamina",
+      "nomiA": [
+        "Buscopan"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente, ma attenzione all'antagonismo farmacodinamico sulla motilità GI.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c023",
+      "farmacoA": "Butilscopolamina",
+      "nomiA": [
+        "Buscopan"
+      ],
+      "farmacoB": "Aloperidolo",
+      "nomiB": [
+        "Serenase"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% (verificare concentrazioni in elastomero).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c024",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Adrenalina",
+      "nomiB": [
+        "Epinefrina"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site in SG 5% o SF 0.9% (preferire lume dedicato per amine).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c025",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Dobutamina",
+      "nomiB": [
+        "Dobutrex"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site in SG 5% o SF 0.9%.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c026",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Dopamina",
+      "nomiB": [
+        "Revivan"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c027",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%",
+        "Bicarbonato 1.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Il pH alcalino inattiva rapidamente le catecolamine; usare assolutamente lumi separati.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c028",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità di pH (furosemide alcalina, noradrenalina acida): rischio precipitazione e inattivazione.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c029",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Insulina Regolare",
+      "nomiB": [
+        "Actrapid",
+        "Humulin R"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Dati contrastanti in Y-site; per sicurezza emodinamica e glicemica usare vie separate.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c030",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "compatibile",
+      "miscela": "variabile",
+      "note": "Compatibili in Y-site; evitare miscela nella stessa sacca.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c031",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Midazolam",
+      "nomiB": [
+        "Ipnovel"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site; preferire comunque linea dedicata ai vasopressori per evitare boli accidentali.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c032",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Fentanyl",
+      "nomiB": [
+        "Fentanest"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c033",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Propofol",
+      "nomiB": [
+        "Diprivan"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Dati contrastanti su stabilità emulsione propofol; preferire lumi separati.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c034",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Amiodarone",
+      "nomiB": [
+        "Cordarone"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SG 5% a concentrazioni standard; monitorare precipitati.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c035",
+      "farmacoA": "Noradrenalina",
+      "nomiA": [
+        "Levophed"
+      ],
+      "farmacoB": "Pantoprazolo",
+      "nomiB": [
+        "Pantorc",
+        "Peptazol"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Pantoprazolo ha pH alcalino: rischio torbidità e inattivazione catecolamina.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c036",
+      "farmacoA": "Adrenalina",
+      "nomiA": [
+        "Epinefrina"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Inattivazione chimica immediata in ambiente alcalino. Lavare sempre la linea con SF tra i due farmaci in RCP.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c037",
+      "farmacoA": "Adrenalina",
+      "nomiA": [
+        "Epinefrina"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "compatibile",
+      "miscela": "incompatibile",
+      "note": "Dati contrastanti/incompatibilità in miscela per pH; evitare co-infusione se possibile.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c038",
+      "farmacoA": "Adrenalina",
+      "nomiA": [
+        "Epinefrina"
+      ],
+      "farmacoB": "Amiodarone",
+      "nomiB": [
+        "Cordarone"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c039",
+      "farmacoA": "Adrenalina",
+      "nomiA": [
+        "Epinefrina"
+      ],
+      "farmacoB": "Dobutamina",
+      "nomiB": [
+        "Dobutrex"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c040",
+      "farmacoA": "Dobutamina",
+      "nomiA": [
+        "Dobutrex"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità chimica con soluzioni alcaline.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c041",
+      "farmacoA": "Dobutamina",
+      "nomiA": [
+        "Dobutrex"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata (torbidità).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c042",
+      "farmacoA": "Dobutamina",
+      "nomiA": [
+        "Dobutrex"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Dati discordanti in letteratura (possibile precipitazione); preferire vie separate.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c043",
+      "farmacoA": "Dopamina",
+      "nomiA": [
+        "Revivan"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Inattivazione alcalina esplicitamente segnalata in RCP.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c044",
+      "farmacoA": "Dopamina",
+      "nomiA": [
+        "Revivan"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c045",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione bianca immediata.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c046",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata; usare lumi separati.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c047",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c048",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Potassio Cloruro",
+      "nomiB": [
+        "KCl"
+      ],
+      "ysite": "compatibile",
+      "miscela": "variabile",
+      "note": "Compatibili in Y-site in SG 5% a concentrazioni standard.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c049",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Magnesio Solfato",
+      "nomiB": [
+        "MgSO4"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Dati contrastanti a seconda della concentrazione; preferire via dedicata (amiodarone è altamente incompatibile).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c050",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Nitroglicerina",
+      "nomiB": [
+        "Venitrin",
+        "Trinitrina"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c051",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Cefazolina",
+      "nomiB": [
+        "Cefamezin"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c052",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Ceftazidime",
+      "nomiB": [
+        "Glazidim"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c053",
+      "farmacoA": "Amiodarone",
+      "nomiA": [
+        "Cordarone"
+      ],
+      "farmacoB": "Piperacillina/Tazobactam",
+      "nomiB": [
+        "Tazocin"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Torbidità e precipitazione.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c054",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Midazolam",
+      "nomiB": [
+        "Ipnovel"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione bianca immediata per differenza di pH.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c055",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata; lavare bene la linea.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c056",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c057",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c058",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Potassio Cloruro",
+      "nomiB": [
+        "KCl"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% a pH neutro (evitare soluzioni acide di SG 5% se furosemide concentrata).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c059",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c060",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Nitroglicerina",
+      "nomiB": [
+        "Venitrin"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c061",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Gentamicina",
+      "nomiB": [
+        "Gentalyn"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisica e rischio aumentato di ototossicità/nefrotossicità.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c062",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Vancomicina",
+      "nomiB": [
+        "Vancocina"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c063",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Ciprofloxacina",
+      "nomiB": [
+        "Ciproxin"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c064",
+      "farmacoA": "Furosemide",
+      "nomiA": [
+        "Lasix"
+      ],
+      "farmacoB": "Labetalolo",
+      "nomiB": [
+        "Trandate"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione bianca immediata.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c065",
+      "farmacoA": "Nitroglicerina",
+      "nomiA": [
+        "Venitrin",
+        "Trinitrina"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site (attenzione: alte dosi di nitroglicerina possono ridurre lievemente l'effetto dell'eparina).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c066",
+      "farmacoA": "Nitroglicerina",
+      "nomiA": [
+        "Venitrin",
+        "Trinitrina"
+      ],
+      "farmacoB": "Dobutamina",
+      "nomiB": [
+        "Dobutrex"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c067",
+      "farmacoA": "Insulina Regolare",
+      "nomiA": [
+        "Actrapid",
+        "Humulin R"
+      ],
+      "farmacoB": "Potassio Cloruro",
+      "nomiB": [
+        "KCl"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5% (es. schemi GIK / DKA).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c068",
+      "farmacoA": "Insulina Regolare",
+      "nomiA": [
+        "Actrapid",
+        "Humulin R"
+      ],
+      "farmacoB": "Magnesio Solfato",
+      "nomiB": [
+        "MgSO4"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c069",
+      "farmacoA": "Insulina Regolare",
+      "nomiA": [
+        "Actrapid",
+        "Humulin R"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c070",
+      "farmacoA": "Calcio Gluconato",
+      "nomiA": [
+        "Calcio Gluconato 10%"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Formazione immediata di precipitato insolubile di carbonato di calcio.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c071",
+      "farmacoA": "Calcio Gluconato",
+      "nomiA": [
+        "Calcio Gluconato 10%"
+      ],
+      "farmacoB": "Magnesio Solfato",
+      "nomiB": [
+        "MgSO4"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Possibile precipitazione di solfato di calcio ad alte concentrazioni; preferire somministrazione separata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c072",
+      "farmacoA": "Calcio Gluconato",
+      "nomiA": [
+        "Calcio Gluconato 10%"
+      ],
+      "farmacoB": "Potassio Fosfato",
+      "nomiB": [
+        "K-Fosfato"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Rischio elevato di precipitazione di fosfato di calcio (embolia microcristallina).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c073",
+      "farmacoA": "Potassio Cloruro",
+      "nomiA": [
+        "KCl"
+      ],
+      "farmacoB": "Magnesio Solfato",
+      "nomiB": [
+        "MgSO4"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5% a concentrazioni cliniche standard.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c074",
+      "farmacoA": "Eparina Sodica",
+      "nomiA": [
+        "Epsoclar"
+      ],
+      "farmacoB": "Vancomicina",
+      "nomiB": [
+        "Vancocina"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione ad alte concentrazioni; evitare co-infusione e lavare la linea.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c075",
+      "farmacoA": "Eparina Sodica",
+      "nomiA": [
+        "Epsoclar"
+      ],
+      "farmacoB": "Aloperidolo",
+      "nomiB": [
+        "Serenase"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c076",
+      "farmacoA": "Eparina Sodica",
+      "nomiA": [
+        "Epsoclar"
+      ],
+      "farmacoB": "Gentamicina",
+      "nomiB": [
+        "Gentalyn"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione e inattivazione reciproca.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c077",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Fentanyl",
+      "nomiB": [
+        "Fentanest"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site e in miscela in SF 0.9% o SG 5%.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c078",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in Y-site e in siringa/elastomero in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c079",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Propofol",
+      "nomiB": [
+        "Diprivan"
+      ],
+      "ysite": "compatibile",
+      "miscela": "incompatibile",
+      "note": "Compatibili in Y-site (attenzione a non miscelare in siringa: rottura dell'emulsione lipidica).",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c080",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata a pH alcalino.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c081",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Desametasone",
+      "nomiB": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c082",
+      "farmacoA": "Midazolam",
+      "nomiA": [
+        "Ipnovel"
+      ],
+      "farmacoB": "Pantoprazolo",
+      "nomiB": [
+        "Pantorc"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Torbidità e precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c083",
+      "farmacoA": "Propofol",
+      "nomiA": [
+        "Diprivan"
+      ],
+      "farmacoB": "Fentanyl",
+      "nomiB": [
+        "Fentanest"
+      ],
+      "ysite": "compatibile",
+      "miscela": "incompatibile",
+      "note": "Compatibili in Y-site; non premiscelare in siringa.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c084",
+      "farmacoA": "Propofol",
+      "nomiA": [
+        "Diprivan"
+      ],
+      "farmacoB": "Remifentanil",
+      "nomiB": [
+        "Ultiva"
+      ],
+      "ysite": "compatibile",
+      "miscela": "incompatibile",
+      "note": "Compatibili in Y-site (usare valvola antireflusso); non miscelare nella stessa siringa.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c085",
+      "farmacoA": "Propofol",
+      "nomiA": [
+        "Diprivan"
+      ],
+      "farmacoB": "Rocuronio",
+      "nomiB": [
+        "Esmeron"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Possibile precipitazione/rottura emulsione: lavare sempre con SF 0.9% tra propofol e rocuronio in RSI.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c086",
+      "farmacoA": "Propofol",
+      "nomiA": [
+        "Diprivan"
+      ],
+      "farmacoB": "Calcio Cloruro",
+      "nomiB": [
+        "Calcio Cloruro 10%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Rottura immediata dell'emulsione lipidica (rischio embolia grassosa).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c087",
+      "farmacoA": "Propofol",
+      "nomiA": [
+        "Diprivan"
+      ],
+      "farmacoB": "Amikacina",
+      "nomiB": [
+        "BB-K8"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Separazione di fase dell'emulsione.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c088",
+      "farmacoA": "Ketamina",
+      "nomiA": [
+        "Ketalar"
+      ],
+      "farmacoB": "Midazolam",
+      "nomiB": [
+        "Ipnovel"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c089",
+      "farmacoA": "Ketamina",
+      "nomiA": [
+        "Ketalar"
+      ],
+      "farmacoB": "Propofol",
+      "nomiB": [
+        "Diprivan"
+      ],
+      "ysite": "compatibile",
+      "miscela": "variabile",
+      "note": "Compatibili in Y-site; miscele 'ketofol' usate solo estemporaneamente in protocolli specifici (stabilità fisica breve).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c090",
+      "farmacoA": "Ketamina",
+      "nomiA": [
+        "Ketalar"
+      ],
+      "farmacoB": "Diazepam",
+      "nomiB": [
+        "Valium"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata (esplicitamente vietato da RCP Ketamina).",
+      "fonte": "RCP AIFA (Ketamina sez. 6.2)"
+    },
+    {
+      "id": "c091",
+      "farmacoA": "Dexmedetomidina",
+      "nomiA": [
+        "Dexdor"
+      ],
+      "farmacoB": "Fentanyl",
+      "nomiB": [
+        "Fentanest"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c092",
+      "farmacoA": "Dexmedetomidina",
+      "nomiA": [
+        "Dexdor"
+      ],
+      "farmacoB": "Noradrenalina",
+      "nomiB": [
+        "Levophed"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site (preferire comunque lume separato per vasopressore).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c093",
+      "farmacoA": "Dexmedetomidina",
+      "nomiA": [
+        "Dexdor"
+      ],
+      "farmacoB": "Amfotericina B",
+      "nomiB": [
+        "Ambisome"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità esplicitamente citata in RCP Dexdor.",
+      "fonte": "RCP AIFA (Dexdor sez. 6.2)"
+    },
+    {
+      "id": "c094",
+      "farmacoA": "Ceftriaxone",
+      "nomiA": [
+        "Rocefin"
+      ],
+      "farmacoB": "Calcio Gluconato",
+      "nomiB": [
+        "Calcio Gluconato 10%",
+        "Ringer Lattato"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "ASSOLUTAMENTE INCOMPATIBILE: precipitati fatali di ceftriaxone-calcio. Vietato anche con Ringer Lattato! Nei neonati <=28 gg controindicato anche su vie separate.",
+      "fonte": "RCP AIFA (Ceftriaxone sez. 4.3 / 6.2)"
+    },
+    {
+      "id": "c095",
+      "farmacoA": "Ceftriaxone",
+      "nomiA": [
+        "Rocefin"
+      ],
+      "farmacoB": "Vancomicina",
+      "nomiB": [
+        "Vancocina"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata; lavare accuratamente la linea tra i due antibiotici.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c096",
+      "farmacoA": "Ceftriaxone",
+      "nomiA": [
+        "Rocefin"
+      ],
+      "farmacoB": "Fluconazolo",
+      "nomiB": [
+        "Diflucan"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata (citata anche in RCP).",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c097",
+      "farmacoA": "Ceftriaxone",
+      "nomiA": [
+        "Rocefin"
+      ],
+      "farmacoB": "Metronidazolo",
+      "nomiB": [
+        "Flagyl",
+        "Deflamon"
+      ],
+      "ysite": "compatibile",
+      "miscela": "variabile",
+      "note": "Compatibili in Y-site; non miscelare nello stesso flacone.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c098",
+      "farmacoA": "Piperacillina/Tazobactam",
+      "nomiA": [
+        "Tazocin"
+      ],
+      "farmacoB": "Vancomicina",
+      "nomiB": [
+        "Vancocina"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione frequente (dipendente da concentrazione/formulazione EDTA); lavare la linea o usare vie separate. Inoltre rischio nefrotossicità clinica.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c099",
+      "farmacoA": "Piperacillina/Tazobactam",
+      "nomiA": [
+        "Tazocin"
+      ],
+      "farmacoB": "Gentamicina",
+      "nomiB": [
+        "Gentalyn"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Inattivazione chimica dell'aminoglicoside da parte del beta-lattamico: mai nella stessa via.",
+      "fonte": "RCP AIFA (Tazocin sez. 6.2)"
+    },
+    {
+      "id": "c100",
+      "farmacoA": "Piperacillina/Tazobactam",
+      "nomiA": [
+        "Tazocin"
+      ],
+      "farmacoB": "Amikacina",
+      "nomiB": [
+        "BB-K8"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Inattivazione chimica reciproca; somministrare separatamente.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c101",
+      "farmacoA": "Piperacillina/Tazobactam",
+      "nomiA": [
+        "Tazocin"
+      ],
+      "farmacoB": "Aciclovir",
+      "nomiB": [
+        "Zovirax"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c102",
+      "farmacoA": "Meropenem",
+      "nomiA": [
+        "Merrem"
+      ],
+      "farmacoB": "Vancomicina",
+      "nomiB": [
+        "Vancocina"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site a concentrazioni standard (<=20 mg/mL meropenem e <=5 mg/mL vancomicina).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c103",
+      "farmacoA": "Meropenem",
+      "nomiA": [
+        "Merrem"
+      ],
+      "farmacoB": "Aciclovir",
+      "nomiB": [
+        "Zovirax"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisica con alterazione colore/precipitato.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c104",
+      "farmacoA": "Vancomicina",
+      "nomiA": [
+        "Vancocina"
+      ],
+      "farmacoB": "Cefepime",
+      "nomiB": [
+        "Maxipime"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Torbidità e precipitazione.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c105",
+      "farmacoA": "Vancomicina",
+      "nomiA": [
+        "Vancocina"
+      ],
+      "farmacoB": "Desametasone",
+      "nomiB": [
+        "Soldesam"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata (importante in meningite batterica: lavare bene la linea tra desametasone e vancomicina!).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c106",
+      "farmacoA": "Vancomicina",
+      "nomiA": [
+        "Vancocina"
+      ],
+      "farmacoB": "Pantoprazolo",
+      "nomiB": [
+        "Pantorc"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c107",
+      "farmacoA": "Ciprofloxacina",
+      "nomiA": [
+        "Ciproxin"
+      ],
+      "farmacoB": "Desametasone",
+      "nomiB": [
+        "Soldesam"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c108",
+      "farmacoA": "Levofloxacina",
+      "nomiA": [
+        "Tavanic"
+      ],
+      "farmacoB": "Eparina Sodica",
+      "nomiB": [
+        "Epsoclar"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata (esplicitamente citata in RCP).",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c109",
+      "farmacoA": "Fenitoina",
+      "nomiA": [
+        "Aurantin",
+        "Dintoina"
+      ],
+      "farmacoB": "Soluzione Glucosata 5%",
+      "nomiB": [
+        "SG 5%",
+        "Glucosio 5%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "CRITICO: la fenitoina precipita immediatamente in SG 5% e con quasi tutti i farmaci. Diluire SOLO in SF 0.9% e usare via dedicata con filtro 0.22 µm.",
+      "fonte": "RCP AIFA / Stabilis"
+    },
+    {
+      "id": "c110",
+      "farmacoA": "Pantoprazolo",
+      "nomiA": [
+        "Pantorc",
+        "Peptazol"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Dati compatibili in Y-site a basse concentrazioni, ma RCP Pantoprazolo raccomanda lavaggio con SF prima/dopo per il pH alcalino.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c111",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5% (associazione standard PONV/chemioterapia).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c112",
+      "farmacoA": "Acido Tranexamico",
+      "nomiA": [
+        "Ugurol",
+        "Tranex"
+      ],
+      "farmacoB": "Emocomponenti / Penicilline",
+      "nomiB": [
+        "Sangue",
+        "Amoxicillina",
+        "Piperacillina"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "RCP vieta espressamente la miscelazione con sangue e soluzioni contenenti penicilline.",
+      "fonte": "RCP AIFA (Acido Tranexamico sez. 6.2)"
+    },
+    {
+      "id": "c113",
+      "farmacoA": "Betametasone",
+      "nomiA": [
+        "Bentelan"
+      ],
+      "farmacoB": "Clorfenamina",
+      "nomiB": [
+        "Trimeton"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Associazione frequente in PS per reazioni allergiche in SF 0.9% o SG 5% (uso estemporaneo; verificare limpidezza).",
+      "fonte": "Stabilis / Prassi clinica"
+    },
+    {
+      "id": "c114",
+      "farmacoA": "Betametasone",
+      "nomiA": [
+        "Bentelan"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c115",
+      "farmacoA": "Betametasone",
+      "nomiA": [
+        "Bentelan"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% per somministrazione estemporanea.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c116",
+      "farmacoA": "Betametasone",
+      "nomiA": [
+        "Bentelan"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c117",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5% (associazione standard antiemetica).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c118",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Morfina",
+      "nomiB": [
+        "Morfina cloridrato"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% (utilizzati anche in elastomeri/cure palliative).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c119",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c120",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Aloperidolo",
+      "nomiB": [
+        "Serenase",
+        "Haldol"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Rischio precipitazione ad alte concentrazioni in siringa/elastomero; preferire vie separate o lavaggio.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c121",
+      "farmacoA": "Desametasone",
+      "nomiA": [
+        "Soldesam",
+        "Decadron"
+      ],
+      "farmacoB": "Ketorolac",
+      "nomiB": [
+        "Toradol"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente in SF 0.9% (attenzione al rischio gastrolesivo clinico dell'associazione FANS+steroide).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c122",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c123",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Calcio Gluconato",
+      "nomiB": [
+        "Calcio Gluconato 10%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione fisica; utilizzare vie separate.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c124",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Ciprofloxacina",
+      "nomiB": [
+        "Ciproxin"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c125",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Propofol",
+      "nomiB": [
+        "Diprivan"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Rottura dell'emulsione lipidica; usare lumi separati.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c126",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "Torbidità/precipitazione riportata ad alte concentrazioni di metilprednisolone; lavare la linea.",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c127",
+      "farmacoA": "Metilprednisolone",
+      "nomiA": [
+        "Urbason",
+        "Solu-Medrol"
+      ],
+      "farmacoB": "Noradrenalina",
+      "nomiB": [
+        "Levophed"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site (preferire comunque lume dedicato ai vasopressori).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c128",
+      "farmacoA": "Idrocortisone",
+      "nomiA": [
+        "Flebocortid",
+        "Solu-Cortef"
+      ],
+      "farmacoB": "Noradrenalina",
+      "nomiB": [
+        "Levophed"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9% / SG 5% (preferire lume dedicato per il vasopressore).",
+      "fonte": "Stabilis / Trissel's"
+    },
+    {
+      "id": "c129",
+      "farmacoA": "Idrocortisone",
+      "nomiA": [
+        "Flebocortid",
+        "Solu-Cortef"
+      ],
+      "farmacoB": "Midazolam",
+      "nomiB": [
+        "Ipnovel"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Torbidità e precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c130",
+      "farmacoA": "Idrocortisone",
+      "nomiA": [
+        "Flebocortid",
+        "Solu-Cortef"
+      ],
+      "farmacoB": "Ciprofloxacina",
+      "nomiB": [
+        "Ciproxin"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c131",
+      "farmacoA": "Idrocortisone",
+      "nomiA": [
+        "Flebocortid",
+        "Solu-Cortef"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c132",
+      "farmacoA": "Idrocortisone",
+      "nomiA": [
+        "Flebocortid",
+        "Solu-Cortef"
+      ],
+      "farmacoB": "Potassio Cloruro",
+      "nomiB": [
+        "KCl"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% e SG 5%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c133",
+      "farmacoA": "Urapidil",
+      "nomiA": [
+        "Ebrantil"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisica (precipitazione per differenza di pH).",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c134",
+      "farmacoA": "Urapidil",
+      "nomiA": [
+        "Ebrantil"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "RCP vieta la miscelazione con soluzioni alcaline (precipitazione/torbidità).",
+      "fonte": "RCP AIFA (Ebrantil sez. 6.2)"
+    }
+  ],
+  "diluizioni": [
+    {
+      "id": "d001",
+      "principioAttivo": "Adrenalina",
+      "nomiCommerciali": [
+        "Epinefrina",
+        "Fastjekt"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Solo CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Arresto cardiaco: 1 mg (1 mL) puro seguito da flush 20 mL SF. Push-dose/bradicardia: diluire in 10-100 mL.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Soluzioni alcaline"
+      ],
+      "velocita": "Arresto: bolo rapido q3-5 min. Infusione continua: 0.01–0.5 mcg/kg/min (pompa siringa).",
+      "note": "In infusione continua richiede CVC (CVP ampio solo temporaneo in emergenza, alto rischio necrosi da stravaso). Anafilassi: 0.5 mg IM puro (vasto laterale).",
+      "fonte": "RCP AIFA / ERC"
+    },
+    {
+      "id": "d002",
+      "principioAttivo": "Noradrenalina",
+      "nomiCommerciali": [
+        "Levophed",
+        "Noradrenalina tartrato"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Solo CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No boli. Infusione continua es. 4 mg o 8 mg in 50 mL SG 5% o SF 0.9%.",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Soluzioni alcaline"
+      ],
+      "velocita": "0.02–1+ mcg/kg/min in pompa siringa su lume dedicato.",
+      "note": "Rischio necrosi tissutale severa da stravaso. CVP prossimale (>=18G) ammesso solo ponte temporaneo breve in emergenza con monitoraggio stretto.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d003",
+      "principioAttivo": "Dopamina",
+      "nomiCommerciali": [
+        "Revivan"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Solo CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No boli. Es. 200 mg in 50 mL o 250 mL.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "2–20 mcg/kg/min in pompa volumetrica o siringa.",
+      "note": "Altamente vescicante: usare CVC. Inattivata da soluzioni alcaline.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d004",
+      "principioAttivo": "Dobutamina",
+      "nomiCommerciali": [
+        "Dobutrex"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No boli. Es. 250 mg in 50 mL (CVC) o 250 mL (CVP max 5 mg/mL).",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Furosemide"
+      ],
+      "velocita": "2.5–20 mcg/kg/min.",
+      "note": "Può assumere lieve colorazione rosa per ossidazione senza perdita di potenza nelle prime 24h.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d005",
+      "principioAttivo": "Amiodarone",
+      "nomiCommerciali": [
+        "Cordarone"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "FV/TV senza polso: 300 mg in 20 mL SG 5% bolo rapido. Con polso: 300 mg in 100-250 mL SG 5% in 20-60 min.",
+      "diluentiCompatibili": [
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% (precipitazione/instabilità)",
+        "Ringer Lattato"
+      ],
+      "velocita": "Carico: 20-60 min (mai <3 min se paziente con polso). Mantenimento: 900 mg/24h.",
+      "note": "Diluire ESCLUSIVAMENTE in SG 5%. Concentrazioni >2 mg/mL richiedono CVC (alto rischio flebite chimica). Usare filtro in linea se disponibile.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d006",
+      "principioAttivo": "Adenosina",
+      "nomiCommerciali": [
+        "Krenosin"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, fiala pura (6 mg/2 mL, poi 12 mg) in bolo rapidissimo (1-2 sec) seguito subito da flush 20 mL SF.",
+      "diluentiCompatibili": [
+        "SF 0.9% (solo flush)"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo EV rapidissimo in vena prossimale (fossa antecubitale) con rubinetto a 3 vie.",
+      "note": "Emivita <10 sec. Registrare ECG continuo. Avvisare il paziente di vampata/oppressione toracica transitoria. Controindicata in asma grave e BAV II-III.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d007",
+      "principioAttivo": "Atropina",
+      "nomiCommerciali": [
+        "Atropina solfato"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, pura (0.5–1 mg) o portata a 5-10 mL con SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo EV rapido (dosi <0.5 mg possono causare bradicardia paradossa).",
+      "note": "Bradicardia sintomatica: 0.5-1 mg q3-5 min (max 3 mg). Intossicazione organofosfati: dosi molto superiori secondo CAV.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d008",
+      "principioAttivo": "Furosemide",
+      "nomiCommerciali": [
+        "Lasix"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 20-40 mg puri o in 10-20 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni acide (pH <5.5, rischio precipitazione in SG 5%)"
+      ],
+      "velocita": "Max 4 mg/min (20 mg in 5 min) per evitare ototossicità; in insufficienza renale grave max 2.5 mg/min.",
+      "note": "Proteggere dalla luce in infusione continua. Incompatibile con moltissimi farmaci acidi (amine, morfina, midazolam).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d009",
+      "principioAttivo": "Nitroglicerina",
+      "nomiCommerciali": [
+        "Venitrin",
+        "Trinitrina"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No boli (salvo protocolli specifici EPA). Standard: 50 mg in 50 mL o 250 mL.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "5–200 mcg/min titolati su PA e sintomi.",
+      "note": "Usare flaconi in vetro/PE e deflussori dedicati (il PVC assorbe il farmaco). Controindicata con inibitori PDE-5 (sildenafil ecc.).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d010",
+      "principioAttivo": "Labetalolo",
+      "nomiCommerciali": [
+        "Trandate"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 10–20 mg (2–4 mL) puri o in 10 mL SF in >=1-2 min; ripetibile q10 min.",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Furosemide"
+      ],
+      "velocita": "Bolo lento 1-2 min; infusione continua 0.5–2 mg/min (max 300 mg/die).",
+      "note": "Mantenere il paziente supino durante e dopo la somministrazione (ipotensione ortostatica). Monitorare FC e PA.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d011",
+      "principioAttivo": "Esmololo",
+      "nomiCommerciali": [
+        "Brevibloc"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Carico: 500 mcg/kg in 1 min (usare soluzione pronta 10 mg/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Furosemide"
+      ],
+      "velocita": "Mantenimento: 50–200 mcg/kg/min.",
+      "note": "Concentrazioni >10 mg/mL sono fortemente irritanti/necrotizzanti in CVP (richiedono CVC). Emivita brevissima (~9 min).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d012",
+      "principioAttivo": "Metoprololo",
+      "nomiCommerciali": [
+        "Seloken"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 5 mg (5 mL) puro o in 10 mL SF.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "1–2 mg/min (5 mg in 2-5 min); ripetibile fino a 15 mg totali a intervalli di 5 min.",
+      "note": "Monitoraggio ECG e PA continuo; attenzione a bradicardia, BAV e broncospasmo.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d013",
+      "principioAttivo": "Verapamil",
+      "nomiCommerciali": [
+        "Isoptin"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 5 mg (2 mL) in 10 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "Lento in almeno 2 minuti (3 min nell'anziano).",
+      "note": "Vietato in tachicardie a QRS largo e WPW; mai associare EV a beta-bloccanti (rischio asistolia/shock).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d014",
+      "principioAttivo": "Diltiazem",
+      "nomiCommerciali": [
+        "Tildiem EV"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, ricostituire 25 mg in 5 mL solvente/SF (0.25 mg/kg).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide"
+      ],
+      "velocita": "Bolo lento in 2 minuti; eventuale infusione 5–15 mg/h.",
+      "note": "Monitorare ECG e PA. Evitare in scompenso cardiaco a FE ridotta e WPW.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d015",
+      "principioAttivo": "Digossina",
+      "nomiCommerciali": [
+        "Lanoxin"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Diluire almeno 4 volte il volume (es. 0.25-0.5 mg in >=10-20 mL o 50 mL SF/SG 5%).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Infusione lenta in almeno 10–20 minuti (mai bolo rapido: vasocostrizione coronarica/sistemica).",
+      "note": "Verificare sempre kaliemia e funzione renale prima della somministrazione.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d016",
+      "principioAttivo": "Potassio Cloruro (KCl)",
+      "nomiCommerciali": [
+        "KCl 2 mEq/mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "MAI IN BOLO PURO (arresto cardiaco letale). CVP: max 40 mEq/L. CVC: concentrazioni più alte solo con pompa e monitoraggio ECG.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "CVP: max 10 mEq/h. CVC con ECG: fino a 20 mEq/h (emergenze ipokaliemia grave fino a 40 mEq/h in ICU).",
+      "note": "FARMACO AD ALTO RISCHIO (FALA). Capovolgere sempre bene la sacca dopo l'aggiunta per evitare stratificazione sul fondo.",
+      "fonte": "RCP AIFA / Raccomandazione Min. Salute n. 1"
+    },
+    {
+      "id": "d017",
+      "principioAttivo": "Magnesio Solfato",
+      "nomiCommerciali": [
+        "MgSO4 1 g/10 mL",
+        "MgSO4 2 g/10 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Torsione di punta/Eclampsia: 2 g in 20–100 mL SF/SG 5%. Mai bolo rapido non diluito se polso presente.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Calcio (ad alte conc.)"
+      ],
+      "velocita": "Torsione di punta: 2 g in 2-5 min (emergenza) o 10-15 min. Elettivo/Asma: 2 g in 20-30 min.",
+      "note": "Monitorare riflessi osteotendinei, FR e diuresi (antidoto: Calcio Gluconato 10%).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d018",
+      "principioAttivo": "Calcio Gluconato 10%",
+      "nomiCommerciali": [
+        "Calcio Gluconato 1 g/10 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 10 mL (1 g) puro lento o diluito in 20-50 mL SF/SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ceftriaxone",
+        "Sodio Bicarbonato",
+        "Fosfati"
+      ],
+      "velocita": "In emergenza (iperkaliemia con alterazioni ECG): 10 mL in 2–5 min sotto monitor ECG. Non urgente: 10–20 min.",
+      "note": "Meno lesivo del calcio cloruro in caso di stravaso, ma comunque irritante: verificare pervietà CVP. Rischio bradicardia/aritmie se troppo rapido.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d019",
+      "principioAttivo": "Calcio Cloruro 10%",
+      "nomiCommerciali": [
+        "Calcio Cloruro 1 g/10 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Solo CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 10 mL (contiene 3x calcio elementare rispetto al gluconato) in emergenza.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ceftriaxone",
+        "Sodio Bicarbonato",
+        "Fosfati"
+      ],
+      "velocita": "Max 1 mL/min (10 mL in 5–10 min) salvo arresto cardiaco.",
+      "note": "ALTAMENTE VESCICANTE: necrosi severa se stravasa in CVP. Usare CVC; in CVP solo in arresto/emergenza vitale se manca gluconato.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d020",
+      "principioAttivo": "Sodio Bicarbonato 8.4%",
+      "nomiCommerciali": [
+        "NaHCO3 1 mEq/mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Iperosmolare (2000 mOsm/L): in emergenza 50 mEq (50 mL) lento in vena grossa/CVC; in infusione diluire (es. 150 mEq in 1 L SG 5%).",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9% (attenzione a sodio totale)"
+      ],
+      "diluentiIncompatibili": [
+        "Catecolamine",
+        "Calcio",
+        "Amiodarone",
+        "Midazolam"
+      ],
+      "velocita": "Emergenza: 1 mEq/kg lento in 5-10 min. Lavare sempre la linea prima e dopo.",
+      "note": "Rischio necrosi da stravaso per iperosmolarità. Incompatibile con quasi tutti i farmaci d'emergenza.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d021",
+      "principioAttivo": "Eparina Sodica",
+      "nomiCommerciali": [
+        "Epsoclar 25.000 UI/5 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Bolo (es. 5000 UI o 80 UI/kg) puro o in 10 mL SF. Infusione: es. 25.000 UI in 50 mL SF (500 UI/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Amiodarone",
+        "Aloperidolo",
+        "Gentamicina"
+      ],
+      "velocita": "Bolo EV rapido; mantenimento in pompa siringa titolato su aPTT.",
+      "note": "FARMACO AD ALTO RISCHIO (FALA). Verificare sempre la concentrazione della fiala (5.000 UI/mL). Antidoto: Protamina solfato.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d022",
+      "principioAttivo": "Insulina Regolare",
+      "nomiCommerciali": [
+        "Actrapid",
+        "Humulin R"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Bolo EV (iperkaliemia/DKA): puro o in 10 mL SF. Pompa siringa standard: 50 UI in 50 mL SF 0.9% (1 UI/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Noradrenalina (miscela)"
+      ],
+      "velocita": "Pompa siringa secondo protocollo glicemico (es. 0.1 UI/kg/h in DKA).",
+      "note": "Avvinare/scartare i primi 10-20 mL di linea (adsorbimento sulla plastica). Monitorare glicemia e potassiemia.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d023",
+      "principioAttivo": "Propofol 1% / 2%",
+      "nomiCommerciali": [
+        "Diprivan"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Pronto all'uso (emulsione bianca). Induzione: 1.5–2.5 mg/kg puro lento (es. 40 mg q10 sec).",
+      "diluentiCompatibili": [
+        "Solo SG 5% (solo Propofol 1%, max 1:5)"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci (salvo lidocaina se previsto)"
+      ],
+      "velocita": "Titolato su effetto; mantenimento 1–4 mg/kg/h (CVC preferibile per Propofol 2%).",
+      "note": "Asepsi rigorosa: sostituire siringa e linea entro 12 ore. Bruciore in vene piccole. Monitorare ipotensione e apnea.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d024",
+      "principioAttivo": "Midazolam",
+      "nomiCommerciali": [
+        "Ipnovel"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, diluire a 1 mg/mL (es. 5 mg in 5 mL o 15 mg in 15 mL SF) per titolare facilmente.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Sodio Bicarbonato",
+        "Desametasone",
+        "Pantoprazolo"
+      ],
+      "velocita": "Bolo lento ~1 mg in 30 sec (attendere 2 min tra i boli). Infusione: 0.03–0.2 mg/kg/h.",
+      "note": "Antidoto: Flumazenil. Rischio depressione respiratoria, specie se associato a oppioidi o negli anziani.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d025",
+      "principioAttivo": "Diazepam",
+      "nomiCommerciali": [
+        "Valium 10 mg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "SOMMINISTRARE PURO in vena grossa (la diluizione in 10-20 mL causa precipitazione!).",
+      "diluentiCompatibili": [
+        "Evitare diluizione (eventualmente >=250 mL SF/SG 5% solo se indispensabile)"
+      ],
+      "diluentiIncompatibili": [
+        "Quasi tutti i farmaci in Y-site"
+      ],
+      "velocita": "Max 5 mg/min (2-5 mg/min) in vena di grosso calibro.",
+      "note": "Contiene glicole propilenico: alto rischio flebite e precipitazione. Lavare la linea prima e dopo con SF.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d026",
+      "principioAttivo": "Lorazepam",
+      "nomiCommerciali": [
+        "Tavor 4 mg/1 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Diluire 1:1 con pari volume di SF 0.9% o acqua p.p.i. (es. 4 mg + 1-4 mL SF) per ridurre viscosità.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Acqua p.p.i."
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Max 2 mg/min.",
+      "note": "Conservare in frigorifero (2–8 °C). Prima scelta nello stato epilettico (4 mg EV lenti).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d027",
+      "principioAttivo": "Ketamina",
+      "nomiCommerciali": [
+        "Ketalar 50 mg/mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, diluire a 10 mg/mL (es. 100 mg in 10 mL SF) per boli precisi di analgesia/sedazione/RSI.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Barbiturici",
+        "Diazepam"
+      ],
+      "velocita": "Bolo lento in almeno 60 secondi (bolo rapido causa apnea e laringospasmo).",
+      "note": "Analgesia sub-dissociativa: 0.1–0.3 mg/kg in 10-15 min (in 50-100 mL riduce effetti psicodislettici). RSI: 1–2 mg/kg.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d028",
+      "principioAttivo": "Fentanyl",
+      "nomiCommerciali": [
+        "Fentanest 100 mcg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, puro o diluito a 10 mcg/mL (es. 100 mcg in 10 mL SF).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Tiopentale"
+      ],
+      "velocita": "Bolo lento in 1–2 minuti (bolo rapido può indurre rigidità toracica 'wooden chest').",
+      "note": "Antidoto: Naloxone. Stabile dal punto di vista emodinamico (non libera istamina).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d029",
+      "principioAttivo": "Morfina",
+      "nomiCommerciali": [
+        "Morfina cloridrato 10 mg/1 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, diluire 10 mg in 10 mL SF 0.9% (1 mg/mL) per titolazione sicura (2–3 mg alla volta).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Fenitoina",
+        "Alcalini"
+      ],
+      "velocita": "Lento (2 mg/min) titolando ogni 5-10 min su dolore e sedazione.",
+      "note": "Antidoto: Naloxone. Attenzione a accumulo di metaboliti attivi nell'insufficienza renale.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d030",
+      "principioAttivo": "Remifentanil",
+      "nomiCommerciali": [
+        "Ultiva"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No boli di routine (alto rischio apnea/bradicardia/rigidità). Pompa siringa dedicata (es. 2 mg in 40 mL = 50 mcg/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ringer Lattato (se miscelato con sangue/emoderivati)"
+      ],
+      "velocita": "0.05–0.2 mcg/kg/min su linea dedicata o con spazio morto minimo.",
+      "note": "Evitare lavaggi della linea che spingano boli residui. Emivita contesto-sensibile 3-4 min.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d031",
+      "principioAttivo": "Tramadolo",
+      "nomiCommerciali": [
+        "Contramal 100 mg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Meglio in 50–100 mL SF/SG 5% in 15–30 min; se in 10–20 mL iniettare molto lentamente (1 mL/min) per evitare nausea/vomito.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Diclofenac",
+        "Diazepam",
+        "Midazolam"
+      ],
+      "velocita": "Infusione in 15–30 min (riduce nettamente nausea, vertigini e sudorazione).",
+      "note": "Abbassa la soglia convulsiva; cautela con SSRI/SNRI (sindrome serotoninergica).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d032",
+      "principioAttivo": "Paracetamolo EV",
+      "nomiCommerciali": [
+        "Perfalgan 1 g/100 mL",
+        "Tachipirina EV"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No, flacone pronto all'uso da 100 mL (10 mg/mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare altri farmaci nel flacone"
+      ],
+      "velocita": "Infusione in 15 minuti.",
+      "note": "Peso <50 kg: 15 mg/kg (max 60 mg/kg/die). Adulto >=50 kg: 1 g q6h (max 4 g/die; max 3 g/die se epatopatia/malnutrizione/etilismo). Può dare ipotensione transitoria in pazienti critici.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d033",
+      "principioAttivo": "Ketorolac",
+      "nomiCommerciali": [
+        "Toradol 30 mg/1 mL",
+        "Lixidol"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, puro in >=15 sec oppure in 10–20 mL (o 50–100 mL) SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Aloperidolo",
+        "Diazepam",
+        "Morfina (siringa)"
+      ],
+      "velocita": "Bolo EV in almeno 15 secondi (o infusione 10-15 min).",
+      "note": "Durata massima terapia parenterale: 2 giorni. Ridurre dose nell'anziano (>65 anni) e in insufficienza renale (max 60 mg/die).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d034",
+      "principioAttivo": "Ketoprofene",
+      "nomiCommerciali": [
+        "Orudis 100 mg",
+        "Artrosilene"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo EV: diluire 100 mg in 100 mL SF 0.9% o SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Tramadolo (in miscela concentrata)"
+      ],
+      "velocita": "Infusione EV in 20–30 minuti.",
+      "note": "Verificare che la formulazione sia per uso EV (alcune fiale con lidocaina/alcol benzilico sono SOLO IM!).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d035",
+      "principioAttivo": "Diclofenac",
+      "nomiCommerciali": [
+        "Voltaren 75 mg/3 mL",
+        "Dicloreum"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP / IM",
+      "boloEV": "No",
+      "piccoliVolumi": "Voltaren 75 mg/3 mL è SOLO IM profonda! (Esistono formulazioni specifiche EV come Akis/Dicloabak o Diclofenac EV diluito in 100-500 mL tamponato).",
+      "diluentiCompatibili": [
+        "Solo IM per Voltaren fiale standard"
+      ],
+      "diluentiIncompatibili": [
+        "Tramadolo"
+      ],
+      "velocita": "IM lenta profonda nel quadrante supero-esterno del gluteo (tecnica Z-track).",
+      "note": "MAI iniettare in vena le fiale standard IM di Voltaren. Rischio necrosi tissutale / sindrome di Nicolau se iniettato nel sottocute.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d036",
+      "principioAttivo": "Dexmedetomidina",
+      "nomiCommerciali": [
+        "Dexdor 200 mcg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO (rischio bradicardia severa/ipertensione). Diluire a 4 mcg/mL (es. 200 mcg in 50 mL SF/SG 5%).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Amfotericina B",
+        "Diazepam"
+      ],
+      "velocita": "0.2–1.4 mcg/kg/h in pompa siringa.",
+      "note": "Sedazione vigile senza depressione respiratoria; monitorare FC e PA (bradicardia e ipotensione frequenti).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d037",
+      "principioAttivo": "Rocuronio",
+      "nomiCommerciali": [
+        "Esmeron 50 mg/5 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, puro in bolo rapido EV (RSI: 1–1.2 mg/kg).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Propofol (lavare linea)",
+        "Furosemide",
+        "Desametasone",
+        "Vancomicina"
+      ],
+      "velocita": "Bolo EV rapido seguito da flush SF 0.9%.",
+      "note": "Usare SOLO con paziente sedato e materiale per gestione vie aeree pronto. Antidoto specifico: Sugammadex.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d038",
+      "principioAttivo": "Succinilcolina",
+      "nomiCommerciali": [
+        "Midarine 100 mg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, pura in bolo rapido EV (RSI: 1–1.5 mg/kg).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline",
+        "Tiopentale"
+      ],
+      "velocita": "Bolo EV rapido (10–30 sec).",
+      "note": "Conservare in frigo. CONTROINDICATA in iperkaliemia, ustioni/crush >24-48h, denervazione, storia di ipertermia maligna.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d039",
+      "principioAttivo": "Aloperidolo",
+      "nomiCommerciali": [
+        "Serenase 5 mg/1 mL",
+        "Haldol"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP / IM",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "RCP italiano attuale autorizza prevalentemente uso IM; l'uso EV (off-label/delirium ICU) si esegue in 10–20 mL SF lento sotto ECG.",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9% (basse conc.)"
+      ],
+      "diluentiIncompatibili": [
+        "Eparina",
+        "Ketorolac",
+        "Fenitoina"
+      ],
+      "velocita": "IM profonda; se EV (solo monitorato): lento in >=1-2 min.",
+      "note": "Rischio prolungamento QTc e torsione di punta: controllare ECG ed elettroliti (K+, Mg2+) prima dell'uso.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d040",
+      "principioAttivo": "Tiocolchicoside",
+      "nomiCommerciali": [
+        "Muscoril 4 mg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP / IM",
+      "boloEV": "No",
+      "piccoliVolumi": "SOLO USO INTRAMUSCOLARE (4 mg/2 mL).",
+      "diluentiCompatibili": [
+        "Compatibile in siringa IM con Diclofenac, Ketoprofene, Ketorolac, Betametasone"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "IM profonda lenta (max 5 giorni consecutivi).",
+      "note": "Mai somministrare EV. Controindicato in gravidanza/allattamento e donne in età fertile senza contraccezione efficace.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d041",
+      "principioAttivo": "Ceftriaxone",
+      "nomiCommerciali": [
+        "Rocefin 1 g / 2 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "1 g può essere dato EV lento in 10 mL acqua p.p.i. (in 5 min). Dosi >=2 g: infusione in 50–100 mL in >=30 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Acqua p.p.i."
+      ],
+      "diluentiIncompatibili": [
+        "TUTTE le soluzioni con Calcio (Ringer Lattato, Hartmann, Calcio EV)"
+      ],
+      "velocita": "1 g: 5 min (bolo lento) o 30 min. 2 g: >=30 min.",
+      "note": "MAI usare la fiala con lidocaina per via EV (è solo IM!). Rischio precipitazione letale con calcio.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d042",
+      "principioAttivo": "Cefazolina",
+      "nomiCommerciali": [
+        "Cefamezin 1 g / 2 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "1 g in 10 mL acqua p.p.i./SF (bolo lento 3-5 min). 2 g in 50–100 mL SF/SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Amiodarone",
+        "Aminoglicosidi"
+      ],
+      "velocita": "1 g in 3-5 min (o 30 min); 2 g in 30-60 min.",
+      "note": "Controllare che non sia la confezione IM con lidocaina.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d043",
+      "principioAttivo": "Cefepime",
+      "nomiCommerciali": [
+        "Maxipime 1 g / 2 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Preferibile 50–100 mL in 30 min (ammesso bolo lento in 10 mL in 3–5 min per 1 g).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Vancomicina",
+        "Metronidazolo",
+        "Gentamicina"
+      ],
+      "velocita": "Infusione in 30 minuti (o estesa 3h secondo protocollo ICU).",
+      "note": "Aggiustare rigorosamente la dose in insufficienza renale (rischio neurotossicità/stato epilettico non convulsivo).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d044",
+      "principioAttivo": "Ceftazidime",
+      "nomiCommerciali": [
+        "Glazidim 1 g / 2 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "1 g in 10 mL acqua p.p.i. in 3-5 min; 2 g in 50–100 mL SF/SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Amiodarone",
+        "Vancomicina"
+      ],
+      "velocita": "Infusione in 15–30 minuti.",
+      "note": "Durante la ricostituzione si sviluppa CO2 (pressione positiva nel flacone): sfiatare con ago prima di aspirare.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d045",
+      "principioAttivo": "Piperacillina/Tazobactam",
+      "nomiCommerciali": [
+        "Tazocin 4.5 g / 2.25 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo: ricostituire con 20 mL SF/acqua p.p.i., poi diluire in 50–100 mL SF o SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ringer Lattato (salvo formulazioni con EDTA)",
+        "Aminoglicosidi",
+        "Amiodarone",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "Infusione in 30 minuti (o infusione prolungata 3-4 ore in sepsi/ICU).",
+      "note": "Agitare bene fino a completa dissoluzione (può richiedere 2-3 min). Attenzione al contenuto di sodio.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d046",
+      "principioAttivo": "Amoxicillina/Ac. Clavulanico",
+      "nomiCommerciali": [
+        "Augmentin 1.2 g / 2.2 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "1.2 g in 20 mL acqua p.p.i. (bolo lento 3-4 min) oppure in 50-100 mL SF. 2.2 g SOLO in infusione (100 mL SF).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "Acqua p.p.i.",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "SG 5% (degradazione rapida)",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "1.2 g: 3-4 min o 30 min. 2.2 g: 30–40 min.",
+      "note": "Somministrare entro 20 min dalla ricostituzione in siringa o entro 1-4h in sacca SF (non usare SG 5%).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d047",
+      "principioAttivo": "Meropenem",
+      "nomiCommerciali": [
+        "Merrem 1 g / 500 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "1 g in 20 mL acqua p.p.i. in 5 minuti, oppure in 50–100 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5% (stabilità breve ~1h)"
+      ],
+      "diluentiIncompatibili": [
+        "Aciclovir",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "5 min (bolo lento 1 g) oppure 15–30 min (o estesa 3h in SF 0.9%).",
+      "note": "In SF 0.9% è più stabile che in SG 5%. Riduce drasticamente i livelli sierici di acido valproico.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d048",
+      "principioAttivo": "Ertapenem",
+      "nomiCommerciali": [
+        "Invanz 1 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo: ricostituire con 10 mL SF/acqua p.p.i., poi trasferire in 50 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "SG 5% (tutte le soluzioni con destrosio)"
+      ],
+      "velocita": "Infusione in 30 minuti.",
+      "note": "Mai usare soluzioni glucosate né per ricostituire né per diluire.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d049",
+      "principioAttivo": "Vancomicina",
+      "nomiCommerciali": [
+        "Vancocina 500 mg / 1 g"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO. Diluire a <=5 mg/mL (CVP): 500 mg in >=100 mL, 1 g in >=200-250 mL SF/SG 5%. In CVC fino a 10 mg/mL.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ceftriaxone",
+        "Furosemide",
+        "Desametasone",
+        "Pantoprazolo",
+        "Eparina"
+      ],
+      "velocita": "Max 10 mg/min: 500 mg in >=60 min; 1 g in >=100-120 min.",
+      "note": "Infusione troppo rapida causa Sindrome da Infusione di Vancomicina (eritema/prurito/ipotensione istamino-mediata). Molto flebitogena in CVP.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d050",
+      "principioAttivo": "Teicoplanina",
+      "nomiCommerciali": [
+        "Targosid 200 mg / 400 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, ricostituita (3 mL) in bolo lento 3–5 min, oppure in 50–100 mL SF/SG 5% in 30 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Aminoglicosidi"
+      ],
+      "velocita": "Bolo 3–5 min o infusione 30 min.",
+      "note": "Durante la ricostituzione ruotare delicatamente il flacone senza agitare (forma schiuma persistente).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d051",
+      "principioAttivo": "Linezolid",
+      "nomiCommerciali": [
+        "Zyvoxid 600 mg/300 mL"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Sacca pronta all'uso da 300 mL (2 mg/mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Ceftriaxone",
+        "Fenitoina",
+        "Amfotericina B",
+        "Claritromicina"
+      ],
+      "velocita": "Infusione in 30–120 minuti.",
+      "note": "Proteggere dalla luce fino all'uso. Lavare la linea prima e dopo. Attenzione a interazioni serotoninergiche (SSRI).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d052",
+      "principioAttivo": "Gentamicina",
+      "nomiCommerciali": [
+        "Gentalyn 80 mg/2 mL"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo rapido: diluire la dose in 50–100 mL SF 0.9% o SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Penicilline/Cefalosporine",
+        "Furosemide",
+        "Eparina"
+      ],
+      "velocita": "Infusione in 30–60 minuti.",
+      "note": "Mai miscelare nella stessa linea con beta-lattamici (inattivazione chimica). Monitorare creatinina e livelli ematici.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d053",
+      "principioAttivo": "Amikacina",
+      "nomiCommerciali": [
+        "BB-K8 500 mg/2 mL"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo: diluire in 100–200 mL SF 0.9% o SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Beta-lattamici",
+        "Propofol",
+        "Eparina"
+      ],
+      "velocita": "Infusione in 30–60 minuti.",
+      "note": "Nefrotossico e ototossico; evitare co-infusione con altri farmaci.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d054",
+      "principioAttivo": "Ciprofloxacina",
+      "nomiCommerciali": [
+        "Ciproxin 200 mg / 400 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Flacone/sacca pronta all'uso (2 mg/mL: 100 mL o 200 mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso (compatibile con SF/SG 5%)"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Desametasone",
+        "Soluzioni alcaline"
+      ],
+      "velocita": "200 mg in 30 min; 400 mg in 60 minuti (vena ampia per ridurre irritazione locale).",
+      "note": "Proteggere dalla luce durante la conservazione. Rischio prolungamento QTc e tendinopatia.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d055",
+      "principioAttivo": "Levofloxacina",
+      "nomiCommerciali": [
+        "Tavanic 500 mg/100 mL"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Flacone pronto all'uso da 100 mL (5 mg/mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Eparina",
+        "Soluzioni alcaline (Sodio Bicarbonato)"
+      ],
+      "velocita": "500 mg in almeno 60 minuti (infusione rapida causa tachicardia e ipotensione).",
+      "note": "Non richiede protezione dalla luce durante l'infusione. Rischio QTc.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d056",
+      "principioAttivo": "Azitromicina",
+      "nomiCommerciali": [
+        "Zitromax 500 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO. Ricostituire con 4.8 mL acqua p.p.i., poi diluire in 250 mL (2 mg/mL) o 500 mL (1 mg/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Cefotaxime",
+        "Ketorolac",
+        "Morfina"
+      ],
+      "velocita": "250 mL in >=1 ora; 500 mL in >=3 ore (concentrazioni >2 mg/mL causano flebite severa).",
+      "note": "Rischio prolungamento QTc. Lavare la linea prima e dopo.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d057",
+      "principioAttivo": "Claritromicina",
+      "nomiCommerciali": [
+        "Klacid 500 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO. Ricostituire SOLO con 10 mL acqua p.p.i., poi diluire in >=250 mL SF/SG 5% (max 2 mg/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% per ricostituzione iniziale (precipita!)",
+        "Furosemide"
+      ],
+      "velocita": "Infusione lenta in almeno 60 minuti in vena prossimale.",
+      "note": "Molto irritante per le vene (flebite frequente). Ricostituire prima SOLO con acqua p.p.i.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d058",
+      "principioAttivo": "Metronidazolo",
+      "nomiCommerciali": [
+        "Flagyl 500 mg/100 mL",
+        "Deflamon"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Flacone/sacca pronta all'uso da 100 mL (5 mg/mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Aztreonam",
+        "Cefepime",
+        "Meropenem (miscela)"
+      ],
+      "velocita": "Infusione in 20–30 minuti (o 5 mL/min).",
+      "note": "Evitare aghi/connettori in alluminio (reazione chimica con imbrunimento). Effetto disulfiram con alcol.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d059",
+      "principioAttivo": "Clindamicina",
+      "nomiCommerciali": [
+        "Dalacin C 600 mg/4 mL"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO PURO (rischio arresto cardiopolmonare/ipotensione). Diluire a <=18 mg/mL (es. 600 mg in 50–100 mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Ampicillina",
+        "Fenitoina",
+        "Calcio Gluconato",
+        "Magnesio Solfato"
+      ],
+      "velocita": "Max 30 mg/min: 600 mg in almeno 20–30 minuti.",
+      "note": "Non somministrare mai più di 1200 mg in una singola infusione di 1 ora.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d060",
+      "principioAttivo": "Aciclovir",
+      "nomiCommerciali": [
+        "Zovirax 250 mg / 500 mg"
+      ],
+      "categoria": "Antibiotici",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO. Diluire a <=5 mg/mL (es. 500 mg in >=100 mL SF 0.9%).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Piperacillina/Tazobactam",
+        "Meropenem",
+        "Dopamina",
+        "Dobutamina"
+      ],
+      "velocita": "Infusione lenta in almeno 60 minuti (previene cristalluria e danno renale acuto).",
+      "note": "pH fortemente alcalino (~11): alto rischio flebite/necrosi da stravaso. Garantire buona idratazione del paziente.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d061",
+      "principioAttivo": "Pantoprazolo",
+      "nomiCommerciali": [
+        "Pantorc 40 mg",
+        "Peptazol"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Sì, ricostituire 40 mg in 10 mL SF 0.9% (bolo lento 2–15 min) oppure in 100 mL SF/SG 5% in 15 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Noradrenalina",
+        "Midazolam",
+        "Vancomicina",
+        "Soluzioni acide"
+      ],
+      "velocita": "Bolo lento 2–15 min. Emorragia digestiva: 80 mg in 15-30 min, poi 8 mg/h per 72h.",
+      "note": "pH alcalino: lavare sempre la linea con SF 0.9% prima e dopo la somministrazione.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d062",
+      "principioAttivo": "Omeprazolo",
+      "nomiCommerciali": [
+        "Losec 40 mg",
+        "Antra"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Ricostituire e diluire in 100 mL SF 0.9% o SG 5% (infusione 20–30 min).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "Infusione in 20–30 minuti.",
+      "note": "Usare entro 12h in SF 0.9% (6h in SG 5%).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d063",
+      "principioAttivo": "Metoclopramide",
+      "nomiCommerciali": [
+        "Plasil 10 mg/2 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 10 mg puri o in 10–20 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Calcio Gluconato",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "Bolo EV lento in almeno 3 minuti (riduce acatisia e reazioni extrapiramidali).",
+      "note": "Max 30 mg/die per max 5 giorni (nota AIFA). Controindicata in occlusione meccanica GI e feocromocitoma.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d064",
+      "principioAttivo": "Ondansetron",
+      "nomiCommerciali": [
+        "Zofran 4 mg / 8 mg"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 4 mg puro lento (2–5 min) o in 10–20 mL SF. Dosi >=8 mg: preferibile 50 mL SF in 15 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Furosemide",
+        "Sodio Bicarbonato",
+        "Soluzioni alcaline"
+      ],
+      "velocita": "4 mg: >=2-5 min; 8 mg: 15 min.",
+      "note": "Rischio prolungamento QTc dose-dipendente (dose singola EV max 16 mg; negli >75 anni max 8 mg).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d065",
+      "principioAttivo": "Butilscopolamina",
+      "nomiCommerciali": [
+        "Buscopan 20 mg/1 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 20 mg puro molto lentamente oppure in 10–20 mL (o 50–100 mL) SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo EV lento (almeno 1–2 min) per ridurre tachicardia e vertigini.",
+      "note": "Cautela/controindicazione in glaucoma ad angolo chiuso, tachiaritmie, miastenia gravis, megacolon.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d066",
+      "principioAttivo": "Desametasone",
+      "nomiCommerciali": [
+        "Soldesam 4 mg / 8 mg",
+        "Decadron"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 4–8 mg in 10–20 mL SF (lento) o 50 mL SF.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Vancomicina",
+        "Midazolam",
+        "Ciprofloxacina"
+      ],
+      "velocita": "Lento in 2–5 min (o 15 min se dosi elevate): bolo rapido causa intenso prurito/bruciore perineale transitorio.",
+      "note": "In meningite batterica somministrare prima o con la prima dose di antibiotico, ma lavando la linea prima della vancomicina.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d067",
+      "principioAttivo": "Metilprednisolone",
+      "nomiCommerciali": [
+        "Urbason 20 / 40 mg",
+        "Solu-Medrol 40 / 125 / 500 / 1000 mg"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "40–125 mg: in 10–20 mL (o 50 mL) SF in >=5 min. Boli alti (500–1000 mg): 100 mL SF in almeno 30–60 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Calcio Gluconato",
+        "Propofol",
+        "Ciprofloxacina"
+      ],
+      "velocita": "Dosi >250 mg: MAI <30 minuti (rischio aritmie gravi e arresto cardiaco).",
+      "note": "Monitorare glicemia e pressione arteriosa nei boli ad alto dosaggio.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d068",
+      "principioAttivo": "Idrocortisone",
+      "nomiCommerciali": [
+        "Flebocortid 100 mg / 500 mg",
+        "Solu-Cortef"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 100 mg ricostituito (2 mL) lento in 1–2 min o in 10–20 mL SF. Dosi 500 mg: in >=10 min.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Midazolam",
+        "Ciprofloxacina"
+      ],
+      "velocita": "100 mg in 1–5 min; shock settico refrattario: 200 mg/24h (50 mg q6h o infusione continua).",
+      "note": "Prima scelta in crisi surrenalica acuta e shock settico refrattario.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d069",
+      "principioAttivo": "Levetiracetam",
+      "nomiCommerciali": [
+        "Keppra 500 mg/5 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "No bolo puro: diluire la dose (500–4500 mg) in 100 mL SF 0.9%, SG 5% o Ringer Lattato.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Infusione in 15 minuti (stato epilettico: carico 40–60 mg/kg, max 4500 mg, in 10–15 min).",
+      "note": "Ottima tollerabilità emodinamica e respiratoria rispetto a fenitoina/valproato.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d070",
+      "principioAttivo": "Acido Valproico",
+      "nomiCommerciali": [
+        "Depakin 400 mg/4 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Dosi standard (400 mg) in 10–20 mL (o 50 mL) SF in 3–5 min. Carico stato epilettico (20–40 mg/kg): in 50–100 mL SF.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Carico stato epilettico: max 3–6 mg/kg/min (in 10–15 min).",
+      "note": "Controindicato in epatopatia grave, disturbi del ciclo dell'urea e gravidanza (salvo assenza alternative). Interazione critica con carbapenemi.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d071",
+      "principioAttivo": "Fenitoina",
+      "nomiCommerciali": [
+        "Aurantin 250 mg/5 mL",
+        "Dintoina"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO RAPIDO. Diluire SOLO in 50–100 mL SF 0.9% (conc. <=10 mg/mL) con filtro in linea 0.22 µm.",
+      "diluentiCompatibili": [
+        "SOLO SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "SG 5% (precipita!)",
+        "Quasi tutti i farmaci"
+      ],
+      "velocita": "Max 50 mg/min (25 mg/min in anziani/cardiopatici) sotto monitoraggio ECG e PA.",
+      "note": "pH 12: altissimo rischio 'Purple Glove Syndrome' (necrosi da stravaso). Lavare la vena con SF prima e dopo. Usare entro 1h dalla diluizione.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d072",
+      "principioAttivo": "Lacosamide",
+      "nomiCommerciali": [
+        "Vimpat 200 mg/20 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Flaconcino pronto all'uso (10 mg/mL), somministrabile tale e quale in pompa o diluito in 50–100 mL SF/SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Infusione in 15–60 minuti (stato epilettico: 200–400 mg in 15–30 min).",
+      "note": "Può prolungare l'intervallo PR: cautela in BAV di II-III grado e cardiopatia nota.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d073",
+      "principioAttivo": "Aminofillina",
+      "nomiCommerciali": [
+        "Aminomal 240 mg/10 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO RAPIDO (rischio aritmie/convulsioni). Diluire 240 mg in 100 mL SF 0.9% o SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Amiodarone",
+        "Dobutamina",
+        "Adrenalina",
+        "Ciprofloxacina"
+      ],
+      "velocita": "Max 25 mg/min (240 mg in almeno 20–30 minuti).",
+      "note": "Indice terapeutico stretto; verificare se il paziente assume già teofillina per os prima della dose di carico.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d074",
+      "principioAttivo": "Salbutamolo EV",
+      "nomiCommerciali": [
+        "Ventolin EV 500 mcg/1 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Diluire in 50–500 mL SG 5% o SF 0.9% per infusione controllata in pompa (es. 5 mg in 50 mL).",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "5–20 mcg/min in pompa sotto monitoraggio ECG.",
+      "note": "Rischio tachicardia marcata, ipokaliemia e acidosi lattica. Riservato a broncospasmo severo refrattario alla via inalatoria.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d075",
+      "principioAttivo": "Mannitolo 18%",
+      "nomiCommerciali": [
+        "Mannitolo 18% flaconi 100/250/500 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Soluzione ipertonica pronta all'uso (0.25–1 g/kg per ipertensione endocranica).",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Sangue/emoderivati (rischio agglutinazione)",
+        "KCl ad alte conc."
+      ],
+      "velocita": "Infusione in 15–30 minuti tramite deflussore con filtro in linea.",
+      "note": "Controllare sempre assenza di cristalli prima dell'uso (se cristallizzato scaldare a bagnomaria e lasciar raffreddare a temperatura corporea). Monitorare osmolarità sierica.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d076",
+      "principioAttivo": "Clorfenamina",
+      "nomiCommerciali": [
+        "Trimeton 10 mg/1 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 10 mg in 10 mL SF 0.9% (o 50–100 mL SF).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Calcio Cloruro",
+        "Noradrenalina"
+      ],
+      "velocita": "Bolo EV lento in almeno 1–2 minuti (o 10 min in flebo).",
+      "note": "Causa sonnolenza marcata ed effetti anticolinergici (ritenzione urinaria nell'anziano). Nell'anafilassi è terapia di 2ª linea, MAI al posto dell'adrenalina.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d077",
+      "principioAttivo": "Naloxone",
+      "nomiCommerciali": [
+        "Narcan 0.4 mg/1 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, diluire 0.4 mg in 10 mL SF (0.04 mg/mL) per titolare piccoli boli da 0.04–0.4 mg senza scatenare astinenza violenta.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline"
+      ],
+      "velocita": "Bolo EV rapido (o titolato ogni 2–3 min fino a ripresa FR >12/min).",
+      "note": "Durata d'azione breve (30–60 min): rischio ri-sedazione con oppioidi a lunga durata (es. metadone). Possibile anche IM/IN.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d078",
+      "principioAttivo": "Flumazenil",
+      "nomiCommerciali": [
+        "Anexate 0.5 mg/5 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, pronto all'uso (0.1 mg/mL): iniziare con 0.2 mg (2 mL) in 15 sec, poi 0.1 mg ogni 60 sec (max 1–2 mg).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo lento 15–30 secondi.",
+      "note": "CONTROINDICATO in co-ingestione di antidepressivi triciclici (rischio convulsioni fatali) o uso cronico di BDZ/epilessia.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d079",
+      "principioAttivo": "N-Acetilcisteina (NAC)",
+      "nomiCommerciali": [
+        "Fluimucil Antidoto 5 g/25 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO. Schema intossicazione paracetamolo (3 step o 2-bag SNAP): carico 150 mg/kg in 200 mL SG 5% in 60 min.",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Gomma/metalli reattivi",
+        "Antibiotici in miscela"
+      ],
+      "velocita": "Step 1: 150 mg/kg in 60 min; Step 2: 50 mg/kg in 4h (500 mL); Step 3: 100 mg/kg in 16h (1000 mL).",
+      "note": "Possibili reazioni anafilattoidi (rash, broncospasmo) durante il carico: rallentare/sospendere temporaneamente e trattare, non è vera allergia.",
+      "fonte": "RCP AIFA / CAV"
+    },
+    {
+      "id": "d080",
+      "principioAttivo": "Vitamina K (Fitomenadione)",
+      "nomiCommerciali": [
+        "Konakion 10 mg/1 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Preferibile 50–100 mL SF/SG 5% in 20–30 min; se EV diretto diluire in 10–20 mL e infondere molto lentamente (max 1 mg/min).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "Infusione lenta in 20–30 min (riduce rischio reazione anafilattoide).",
+      "note": "Effetto sull'INR inizia dopo 4–6h (picco 12–24h): in emorragia maggiore associare subito PCC. Utilizzabile anche per os (stessa fiala).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d081",
+      "principioAttivo": "Acido Tranexamico",
+      "nomiCommerciali": [
+        "Ugurol 500 mg/5 mL",
+        "Tranex"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Trauma/EPP: 1 g in 100 mL SF/SG 5% in 10 min (oppure lento in 20 mL a max 1 mL/min = 100 mg/min).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Sangue/emocomponenti",
+        "Penicilline"
+      ],
+      "velocita": "1 g in 10 minuti (seguito da eventuale 1 g in 8 ore nel trauma maggiore entro 3h dall'evento).",
+      "note": "Infusione troppo rapida causa ipotensione. Controindicato in ematuria macroscopica delle alte vie (rischio coaguli ureterali).",
+      "fonte": "RCP AIFA / CRASH-2"
+    },
+    {
+      "id": "d082",
+      "principioAttivo": "Protamina Solfato",
+      "nomiCommerciali": [
+        "Protamina 50 mg/5 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Diluire in 20–50 mL SF 0.9% (1 mg neutralizza ~100 UI di eparina sodica somministrata di recente).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Cefalosporine",
+        "Penicilline"
+      ],
+      "velocita": "MOLTO LENTO: max 5 mg/min (50 mg in almeno 10 minuti).",
+      "note": "Infusione rapida provoca ipotensione severa, bradicardia e ipertensione polmonare acuta. Rischio allergia in allergici al pesce o diabetici in terapia con insulina NPH.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d083",
+      "principioAttivo": "Glucagone",
+      "nomiCommerciali": [
+        "GlucaGen 1 mg"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP / IM",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Ipoglicemia: 1 mg IM/SC (o EV lento in 1 min). Intossicazione beta-bloccanti: boli EV 3–5 mg in 1–2 min + infusione.",
+      "diluentiCompatibili": [
+        "Solvente accluso",
+        "SG 5% (per infusione continua)"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% (può precipitare in infusione prolungata)"
+      ],
+      "velocita": "Bolo lento 1–2 min; per dosi antidotiche alte pretrattare con antiemetico (causa vomito intenso).",
+      "note": "Nell'ipoglicemia funziona solo se ci sono riserve epatiche di glicogeno (inefficace in malnutrizione/etilismo grave).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d084",
+      "principioAttivo": "Glucosio 33%",
+      "nomiCommerciali": [
+        "Glucosio 33% fiale 10 mL / flaconi"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "Preferibile CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Iperosmolare (~1830 mOsm/L): in ipoglicemia severa in CVP preferire Glucosio 10% (100–200 mL) o diluire 33% e iniettare lento in vena grossa.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "SG 10%"
+      ],
+      "diluentiIncompatibili": [
+        "Sangue (emolisi)",
+        "Fenitoina"
+      ],
+      "velocita": "Lento in 3–5 minuti (verificare rigorosamente il ritorno venoso per evitare necrosi da stravaso).",
+      "note": "In pazienti alcolisti/malnutriti somministrare Tiamina 100 mg EV prima o insieme al glucosio (prevenzione encefalopatia di Wernicke).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d085",
+      "principioAttivo": "Blu di Metilene",
+      "nomiCommerciali": [
+        "Proveblue 50 mg/10 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Metaemoglobinemia: 1–2 mg/kg in 50 mL SG 5%.",
+      "diluentiCompatibili": [
+        "SOLO SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% (i cloruri riducono la solubilità e causano precipitazione)"
+      ],
+      "velocita": "Infusione lenta in 5–10 minuti (seguita da flush SG 5%).",
+      "note": "Controindicato in deficit G6PD (emolisi). Inibitore MAO potente: rischio sindrome serotoninergica con SSRI. Colora urine di blu-verde.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d086",
+      "principioAttivo": "Idrossocobalamina",
+      "nomiCommerciali": [
+        "Cyanokit 5 g"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Ricostituire il flacone da 5 g con 200 mL SF 0.9% (usando il set accluso, capovolgere senza agitare).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "Ringer Lattato",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Via dedicata: incompatibile con molti farmaci d'emergenza (diazepam, dopamina, fentanyl, nitroglicerina)"
+      ],
+      "velocita": "5 g in 15 minuti (ripetibile una seconda dose di 5 g in 15 min – 2 ore se grave).",
+      "note": "Antidoto di prima scelta per intossicazione da cianuro/fumi d'incendio. Colora cute e urine di rosso intenso e interferisce con esami colorimetrici di laboratorio.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d087",
+      "principioAttivo": "Emulsione Lipidica 20%",
+      "nomiCommerciali": [
+        "Intralipid 20%",
+        "Clinoleic 20%"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Tossicità da anestetici locali (LAST): bolo 1.5 mL/kg (es. 100 mL) in 1–3 min, poi infusione 0.25 mL/kg/min.",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "Bolo in 1–3 min, seguito da infusione continua (max cumulativo ~12 mL/kg).",
+      "note": "Antidoto salvavita per arresto/cardiotossicità da anestetici locali (bupivacaina, ropivacaina, lidocaina).",
+      "fonte": "Linee guida ASRA / SIAARTI"
+    },
+    {
+      "id": "d088",
+      "principioAttivo": "Concentrato Complesso Protrombinico (PCC)",
+      "nomiCommerciali": [
+        "Confidex",
+        "Kedcom",
+        "Prothromplex"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Ricostituire con il solvente accluso tramite dispositivo di trasferimento (non agitare: evitare schiuma).",
+      "diluentiCompatibili": [
+        "Solo solvente accluso"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con nessun altro farmaco (via dedicata)"
+      ],
+      "velocita": "Max 3 UI/kg/min (o secondo RCP specifico, es. 1–2 mL/min iniziale, poi max 3–8 mL/min).",
+      "note": "Antidoto rapido per emorragie maggiori da warfarin/AVK (25–50 UI/kg in base a INR) e anticoagulanti anti-Xa. Associare Vitamina K se AVK.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d089",
+      "principioAttivo": "Betametasone",
+      "nomiCommerciali": [
+        "Bentelan 1.5 mg/2 mL",
+        "Bentelan 4 mg/2 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Sì, 4 mg (2 mL) puro lento in 1–2 min oppure diluito in 10–20 mL (o 50–100 mL) SF 0.9% / SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo EV lento in almeno 1–2 minuti (o infusione 10–15 min). Somministrabile anche IM profonda.",
+      "note": "Corticosteroide a lunga durata d'azione (privo di effetto mineralcorticoide). Monitorare glicemia nei diabetici.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d090",
+      "principioAttivo": "Urapidil",
+      "nomiCommerciali": [
+        "Ebrantil 25 mg/5 mL",
+        "Ebrantil 50 mg/10 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Emergenza ipertensiva: 10–25 mg (2–5 mL) puri EV lenti (ripetibile dopo 5 min). Pompa siringa: 100 mg (2 fiale da 50 mg) portati a 50 mL = 2 mg/mL.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "SG 10%"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline",
+        "Sodio Bicarbonato",
+        "Furosemide"
+      ],
+      "velocita": "Bolo lento in 20–60 sec; infusione continua: fino a 2 mg/min iniziale, mantenimento ~9 mg/h.",
+      "note": "Paziente supino durante la somministrazione. Monitoraggio continuo PA (evitare cali pressori >25% nella 1ª ora).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d091",
+      "principioAttivo": "Clonidina",
+      "nomiCommerciali": [
+        "Catapresan 150 mcg/1 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Diluire 150 mcg (1 fiala) in 10–20 mL (o 100 mL) SF 0.9%. Mai bolo rapido puro (rischio picco ipertensivo paradosso iniziale!).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Infusione molto lenta: 150 mcg in almeno 10–15 minuti (max 0.2 mcg/kg/min).",
+      "note": "Causa sedazione, bradicardia e secchezza delle fauci. Controindicata in bradiaritmie gravi (malattia del nodo del seno, BAV II-III).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d092",
+      "principioAttivo": "Flecainide",
+      "nomiCommerciali": [
+        "Almarytm 150 mg/15 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO RAPIDO. Dose 2 mg/kg (max 150 mg) diluita in 50–100 mL SG 5%.",
+      "diluentiCompatibili": [
+        "SOLO SG 5% (preferenziale)"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% / soluzioni con cloruri ad alte concentrazioni (rischio precipitazione)"
+      ],
+      "velocita": "Infusione lenta in almeno 10–30 minuti sotto monitoraggio ECG continuo.",
+      "note": "CONTROINDICATA in cardiopatia strutturale/ischemica, scompenso cardiaco, BAV II-III, Brugada. Interrompere subito se QRS si allarga >25%.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d093",
+      "principioAttivo": "Propafenone",
+      "nomiCommerciali": [
+        "Rytmonorm 70 mg/20 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Dose 1–2 mg/kg (1–2 fiale da 70 mg): somministrabile lento in 20 mL o diluito in 50–100 mL SG 5%.",
+      "diluentiCompatibili": [
+        "SOLO SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "SF 0.9% (rischio precipitazione!)"
+      ],
+      "velocita": "Lento in almeno 3–5 minuti (o 10–15 min in flebo) sotto monitoraggio ECG e PA.",
+      "note": "Diluire SOLO in glucosata 5%. Controindicato in cardiopatia strutturale/ischemica, scompenso, broncospasmo severo (lieve effetto beta-bloccante).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d094",
+      "principioAttivo": "Tiamina (Vitamina B1)",
+      "nomiCommerciali": [
+        "Benerva 100 mg/1 mL",
+        "Tiamina cloridrato"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "100–500 mg diluiti in 50–100 mL SF 0.9% o SG 5% (o 10–20 mL lento).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline / Sodio Bicarbonato (inattivazione)"
+      ],
+      "velocita": "Infusione lenta in 15–30 minuti (riduce il raro rischio di reazione anafilattoide).",
+      "note": "In pazienti malnutriti/etilisti somministrare PRIMA o insieme al glucosio EV per prevenire l'encefalopatia di Wernicke.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d095",
+      "principioAttivo": "Sugammadex",
+      "nomiCommerciali": [
+        "Bridion 200 mg/2 mL"
+      ],
+      "categoria": "Antidoti & Emostasi",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì",
+      "piccoliVolumi": "Sì, bolo EV rapido puro in 10 secondi (2–4 mg/kg; inversione immediata da RSI: 16 mg/kg).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Ondansetron",
+        "Verapamil",
+        "Ranitidina (lavare linea)"
+      ],
+      "velocita": "Bolo EV rapido in 10 secondi seguito da flush SF 0.9%.",
+      "note": "Antidoto specifico per rocuronio e vecuronio. Può ridurre l'efficacia di contraccettivi ormonali per 7 giorni. Monitorare bradicardia rara.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d096",
+      "principioAttivo": "Lidocaina 2% EV (Senza adrenalina)",
+      "nomiCommerciali": [
+        "Lidocaina 2% 200 mg/10 mL",
+        "Xylocaina EV"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Aritmie ventricolari (TV/FV refrattaria): bolo 1–1.5 mg/kg puro EV lento (es. 100 mg = 5 mL di sol. 2%).",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Fenitoina",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "Bolo lento 25–50 mg/min (2–3 min); mantenimento 1–4 mg/min in pompa.",
+      "note": "VERIFICARE SEMPRE che la fiala sia SENZA adrenalina e SENZA conservanti! Monitorare segni di neurotossicità (parestesie periorali, tinnito, convulsioni).",
+      "fonte": "RCP AIFA / ERC"
+    },
+    {
+      "id": "d097",
+      "principioAttivo": "Sodio Cloruro Ipertonico 3%",
+      "nomiCommerciali": [
+        "NaCl 3% sacca pronta 100 / 250 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Iponatriemia sintomatica grave / ICP: boli controllati da 100–150 mL in 10–20 min.",
+      "diluentiCompatibili": [
+        "Pronto all'uso"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "100–150 mL in 10–20 minuti (pompa volumetrica), controllando Na+ sierico (non superare +8–10 mEq/L in 24h per rischio mielinolisi pontina).",
+      "note": "Osmolarità ~1026 mOsm/L: in emergenza ammesso CVP prossimale di buon calibro (>=18G) per boli brevi con sorveglianza stretta; CVC per infusioni prolungate.",
+      "fonte": "Linee guida ESE / RCP AIFA"
+    },
+    {
+      "id": "d098",
+      "principioAttivo": "Albumina Umana 20%",
+      "nomiCommerciali": [
+        "Albumina 20% 50 mL (10 g) / 100 mL (20 g)"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Flacone pronto all'uso (iperoncotico).",
+      "diluentiCompatibili": [
+        "Pronto all'uso (compatibile con SF 0.9% / SG 5%)"
+      ],
+      "diluentiIncompatibili": [
+        "Acqua p.p.i. (emolisi!)",
+        "Emocomponenti",
+        "Midazolam",
+        "Vancomicina",
+        "Verapamil"
+      ],
+      "velocita": "1–2 mL/min (50 mL in 30–60 min); rallentare in cardiopatici/anziani per rischio sovraccarico volemico.",
+      "note": "MAI diluire con acqua p.p.i. Usare entro 4 ore dall'apertura del flacone. Via preferibilmente dedicata.",
+      "fonte": "RCP AIFA"
+    }
+  ],
+  "rubrica": {
+    "ospedali": [
+      {
+        "id": "bussolengo",
+        "nome": "Ospedale di Bussolengo",
+        "sigla": "Bussolengo",
+        "prefissoEsterno": "045671",
+        "note": "Prefisso 045671 + interno a 4 cifre.",
+        "contatti": [
+          {
+            "id": "b001",
+            "reparto": "PS - Triage",
+            "categoria": "PS Bussolengo",
+            "interno": "2213",
+            "esterno": "",
+            "note": "FAX 2128"
+          },
+          {
+            "id": "b002",
+            "reparto": "PS - Sala Emergenza 1",
+            "categoria": "PS Bussolengo",
+            "interno": "2576",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b003",
+            "reparto": "PS - Sala Emergenza 2",
+            "categoria": "PS Bussolengo",
+            "interno": "2691",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b004",
+            "reparto": "PS - Sala Verde",
+            "categoria": "PS Bussolengo",
+            "interno": "2168",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b005",
+            "reparto": "PS - Sala P.O.C.T.",
+            "categoria": "PS Bussolengo",
+            "interno": "2581",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b006",
+            "reparto": "PS - O.B.I.",
+            "categoria": "PS Bussolengo",
+            "interno": "2704 - 2577",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b007",
+            "reparto": "PS - Direttore Corrà",
+            "categoria": "PS Bussolengo",
+            "interno": "2296",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b008",
+            "reparto": "PS - Coordinatore",
+            "categoria": "PS Bussolengo",
+            "interno": "2167",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b009",
+            "reparto": "PS - Autisti",
+            "categoria": "PS Bussolengo",
+            "interno": "2123",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b010",
+            "reparto": "PS - Tango 1",
+            "categoria": "PS Bussolengo",
+            "interno": "4444",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b011",
+            "reparto": "PS - Squadra Emergenza",
+            "categoria": "PS Bussolengo",
+            "interno": "4332",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b012",
+            "reparto": "PS - OSS PS",
+            "categoria": "PS Bussolengo",
+            "interno": "4135",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b013",
+            "reparto": "Interfono - Chiamata Generale",
+            "categoria": "PS Interfono",
+            "interno": "374",
+            "esterno": "",
+            "note": "Solo interfono interno"
+          },
+          {
+            "id": "b014",
+            "reparto": "Interfono - Emergenza 1",
+            "categoria": "PS Interfono",
+            "interno": "367",
+            "esterno": "",
+            "note": "Solo interfono interno"
+          },
+          {
+            "id": "b015",
+            "reparto": "Interfono - Emergenza 2",
+            "categoria": "PS Interfono",
+            "interno": "366",
+            "esterno": "",
+            "note": "Solo interfono interno"
+          },
+          {
+            "id": "b016",
+            "reparto": "Interfono - OBI",
+            "categoria": "PS Interfono",
+            "interno": "369",
+            "esterno": "",
+            "note": "Solo interfono interno"
+          },
+          {
+            "id": "b017",
+            "reparto": "Interfono - Coordinatore",
+            "categoria": "PS Interfono",
+            "interno": "370",
+            "esterno": "",
+            "note": "Solo interfono interno"
+          },
+          {
+            "id": "b018",
+            "reparto": "Radiologia",
+            "categoria": "Radiologia",
+            "interno": "2265",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b019",
+            "reparto": "Radiologia - Ref.",
+            "categoria": "Radiologia",
+            "interno": "2267",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b020",
+            "reparto": "Radiologia - Eco",
+            "categoria": "Radiologia",
+            "interno": "2204 - 2768",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b021",
+            "reparto": "Radiologia - TAC",
+            "categoria": "Radiologia",
+            "interno": "2710 - 4522",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b022",
+            "reparto": "Radiologia - Risonanza",
+            "categoria": "Radiologia",
+            "interno": "2557 - 2712",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b023",
+            "reparto": "CIC. Radiologia Notte",
+            "categoria": "Radiologia",
+            "interno": "4522",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b024",
+            "reparto": "Anestesista",
+            "categoria": "Reparti",
+            "interno": "4286",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b025",
+            "reparto": "Medicina",
+            "categoria": "Reparti",
+            "interno": "2184 - 2187 - 4378",
+            "esterno": "",
+            "note": "Fax 2728"
+          },
+          {
+            "id": "b026",
+            "reparto": "Oculistica",
+            "categoria": "Reparti",
+            "interno": "2684",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b027",
+            "reparto": "Endoscopia",
+            "categoria": "Reparti",
+            "interno": "2603 - 2214 - 2215",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b028",
+            "reparto": "Laboratorio Analisi",
+            "categoria": "Reparti",
+            "interno": "2200 - 2741",
+            "esterno": "",
+            "note": "Fax 2223"
+          },
+          {
+            "id": "b029",
+            "reparto": "Psichiatria Nord",
+            "categoria": "Reparti",
+            "interno": "2165 - 2546",
+            "esterno": "",
+            "note": "Fax 2160"
+          },
+          {
+            "id": "b030",
+            "reparto": "Psichiatria Sud",
+            "categoria": "Reparti",
+            "interno": "2753 - 2752",
+            "esterno": "",
+            "note": "Fax 2567"
+          },
+          {
+            "id": "b031",
+            "reparto": "Psichiatria Cicalino",
+            "categoria": "Reparti",
+            "interno": "4670 - 2727",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b032",
+            "reparto": "Portineria",
+            "categoria": "Servizi",
+            "interno": "2120",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b033",
+            "reparto": "Farmacia",
+            "categoria": "Servizi",
+            "interno": "2158 - 2720 - 2148",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b034",
+            "reparto": "Cassa",
+            "categoria": "Servizi",
+            "interno": "2144 - 2145",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b035",
+            "reparto": "CED",
+            "categoria": "Servizi",
+            "interno": "75555",
+            "esterno": "",
+            "note": "Assistenza informatica"
+          },
+          {
+            "id": "b036",
+            "reparto": "Celle",
+            "categoria": "Servizi",
+            "interno": "2133",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b037",
+            "reparto": "Cucina",
+            "categoria": "Servizi",
+            "interno": "2670",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b038",
+            "reparto": "Centrale 118 (Interno)",
+            "categoria": "Servizi",
+            "interno": "4582",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b039",
+            "reparto": "SERD (Bussolengo)",
+            "categoria": "Servizi",
+            "interno": "2529",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b040",
+            "reparto": "Assistenti Sociali",
+            "categoria": "Servizi",
+            "interno": "2686",
+            "esterno": "3288407634",
+            "note": "Altro cell: 320 435 68 90"
+          },
+          {
+            "id": "b041",
+            "reparto": "Tamponi Dipendenti 3° Piano",
+            "categoria": "Servizi",
+            "interno": "2766",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "b042",
+            "reparto": "Fattorino Urg. Sangue (Lun-Ven)",
+            "categoria": "Servizi",
+            "interno": "",
+            "esterno": "3395813019",
+            "note": "H 08.00 - 15.42"
+          },
+          {
+            "id": "b043",
+            "reparto": "Fattorino Urg. Sangue (Fuori orario)",
+            "categoria": "Servizi",
+            "interno": "2120",
+            "esterno": "",
+            "note": "H 15.45 - 08.00 (Portineria)"
+          },
+          {
+            "id": "b044",
+            "reparto": "Croce Bianca (T1)",
+            "categoria": "Servizi",
+            "interno": "2097",
+            "esterno": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "poli_bussolengo",
+        "nome": "Poliambulatori Bussolengo",
+        "sigla": "Poliamb. BU",
+        "prefissoEsterno": "045671",
+        "note": "Prefisso 045671 + interno. Orari e giorni di presenza specialisti.",
+        "contatti": [
+          {
+            "id": "p001",
+            "reparto": "Poliambulatori / Segreteria",
+            "categoria": "Segreteria",
+            "interno": "2275 - 2240",
+            "esterno": "",
+            "note": "Segreteria 1° Piano: 2275 - 2551"
+          },
+          {
+            "id": "p002",
+            "reparto": "Oculista (Poliambulatori)",
+            "categoria": "Specialisti",
+            "interno": "2247 - 2248 - 2551 - 2240",
+            "esterno": "",
+            "note": "Lun-Ven 08.30-18.00 · Sab 08.30-12.30"
+          },
+          {
+            "id": "p003",
+            "reparto": "ORL (Poliambulatori)",
+            "categoria": "Specialisti",
+            "interno": "2717",
+            "esterno": "",
+            "note": "Lun - Mer - Ven · 08.00-13.00"
+          },
+          {
+            "id": "p004",
+            "reparto": "Gastroenterologia (2° piano)",
+            "categoria": "Specialisti",
+            "interno": "2603 - 2214 - 2215",
+            "esterno": "",
+            "note": "Lun-Ven · 08.00-16.00"
+          },
+          {
+            "id": "p005",
+            "reparto": "Cardiologia (1° piano)",
+            "categoria": "Specialisti",
+            "interno": "2293 - 4377 - 2198",
+            "esterno": "",
+            "note": "Chiamare · 08.00-15.00"
+          },
+          {
+            "id": "p006",
+            "reparto": "Dermatologia (Poliambulatori)",
+            "categoria": "Specialisti",
+            "interno": "2246 - 2275",
+            "esterno": "",
+            "note": "Mar 08.00-13.00 · Ven 08.00-17.00"
+          },
+          {
+            "id": "p007",
+            "reparto": "Chirurgia (1° piano)",
+            "categoria": "Specialisti",
+            "interno": "2605",
+            "esterno": "",
+            "note": "Mar-Gio 08.30-13.00 (NO tutti i lunedì)"
+          },
+          {
+            "id": "p008",
+            "reparto": "Chirurgia Gen. / Doppler (1° piano)",
+            "categoria": "Specialisti",
+            "interno": "2605",
+            "esterno": "",
+            "note": "Giovedì · 08.30-13.00"
+          },
+          {
+            "id": "p009",
+            "reparto": "Urologia (1° piano)",
+            "categoria": "Specialisti",
+            "interno": "2222 - 2642",
+            "esterno": "",
+            "note": "Lun (chiamare) · Mar - Gio - Ven"
+          },
+          {
+            "id": "p010",
+            "reparto": "Pneumologia (Poliambulatori)",
+            "categoria": "Specialisti",
+            "interno": "2227 - 2736 - 2695",
+            "esterno": "",
+            "note": "Chiamare"
+          },
+          {
+            "id": "p011",
+            "reparto": "Odontostomatologia (Poliamb.)",
+            "categoria": "Specialisti",
+            "interno": "2234 - 2195",
+            "esterno": "",
+            "note": "Lun-Ven · 08.00-10.00"
+          },
+          {
+            "id": "p012",
+            "reparto": "Neurologia",
+            "categoria": "Specialisti",
+            "interno": "2134",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "p013",
+            "reparto": "Endocrinologia",
+            "categoria": "Specialisti",
+            "interno": "2506",
+            "esterno": "",
+            "note": "Martedì"
+          },
+          {
+            "id": "p014",
+            "reparto": "Ginecologia",
+            "categoria": "Specialisti",
+            "interno": "2249 - 2275",
+            "esterno": "",
+            "note": "Mar - Gio - Ven"
+          },
+          {
+            "id": "p015",
+            "reparto": "Centro Antidiabetico",
+            "categoria": "Specialisti",
+            "interno": "2242",
+            "esterno": "",
+            "note": "Lun - Mer - Gio"
+          }
+        ]
+      },
+      {
+        "id": "villafranca",
+        "nome": "Ospedale di Villafranca",
+        "sigla": "Villafranca",
+        "prefissoEsterno": "045633",
+        "note": "Prefisso 045633 + interno a 4 cifre. (Nota a mano: 045/6338356).",
+        "contatti": [
+          {
+            "id": "v001",
+            "reparto": "PS - Triage",
+            "categoria": "Pronto Soccorso",
+            "interno": "8175",
+            "esterno": "",
+            "note": "Fax 8177"
+          },
+          {
+            "id": "v002",
+            "reparto": "PS - Coordinatore",
+            "categoria": "Pronto Soccorso",
+            "interno": "8219",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v003",
+            "reparto": "PS - OBI",
+            "categoria": "Pronto Soccorso",
+            "interno": "8187 - 8287",
+            "esterno": "",
+            "note": "Fax 8299"
+          },
+          {
+            "id": "v004",
+            "reparto": "PS - Area Rossa",
+            "categoria": "Pronto Soccorso",
+            "interno": "8296",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v005",
+            "reparto": "PS - Area Gialla",
+            "categoria": "Pronto Soccorso",
+            "interno": "8284 - 8285",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v006",
+            "reparto": "PS - Area Verde",
+            "categoria": "Pronto Soccorso",
+            "interno": "8293",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v007",
+            "reparto": "PS - OSS",
+            "categoria": "Pronto Soccorso",
+            "interno": "8176",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v008",
+            "reparto": "Sala Gessi",
+            "categoria": "Pronto Soccorso",
+            "interno": "8785 - 8233 - 8232",
+            "esterno": "",
+            "note": "8785 MdG · Lun-Ven 08.00-20.00 · Sab 08.00-12.30"
+          },
+          {
+            "id": "v009",
+            "reparto": "Radiologia - Accettazione / Segreteria",
+            "categoria": "Radiologia",
+            "interno": "8118",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v010",
+            "reparto": "Radiologia - Ecografia",
+            "categoria": "Radiologia",
+            "interno": "8245 - 8212",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v011",
+            "reparto": "Radiologia - TAC PS",
+            "categoria": "Radiologia",
+            "interno": "8713 - 8714",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v012",
+            "reparto": "Radiologia - Radiologo di Guardia",
+            "categoria": "Radiologia",
+            "interno": "8715 - 8927",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v013",
+            "reparto": "Radiologia - RMN",
+            "categoria": "Radiologia",
+            "interno": "8916 - 8415 - 8277",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v014",
+            "reparto": "Radiologia - Capo Tecnico / Direttore",
+            "categoria": "Radiologia",
+            "interno": "8763 - 8798",
+            "esterno": "",
+            "note": "8763 Capo Tecnico · 8798 Direttore"
+          },
+          {
+            "id": "v015",
+            "reparto": "Centralino / Portineria",
+            "categoria": "Servizi",
+            "interno": "4113 - 4258",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v016",
+            "reparto": "Anestesista",
+            "categoria": "Reparti",
+            "interno": "8352",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v017",
+            "reparto": "Cardiologo",
+            "categoria": "Reparti",
+            "interno": "81778107",
+            "esterno": "3314094384",
+            "note": "Cell: 3314094384 · Altro: 81778107"
+          },
+          {
+            "id": "v018",
+            "reparto": "Chirurgia (08.00-20.00)",
+            "categoria": "Reparti",
+            "interno": "8787",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v019",
+            "reparto": "Chirurgo MdG",
+            "categoria": "Reparti",
+            "interno": "8283",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v020",
+            "reparto": "Geriatra",
+            "categoria": "Reparti",
+            "interno": "8363",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v021",
+            "reparto": "Ginecologa",
+            "categoria": "Reparti",
+            "interno": "8361",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v022",
+            "reparto": "Infettivologa",
+            "categoria": "Reparti",
+            "interno": "8782",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v023",
+            "reparto": "Medicina (M.d.G.)",
+            "categoria": "Reparti",
+            "interno": "8780",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v024",
+            "reparto": "Oncologo",
+            "categoria": "Reparti",
+            "interno": "8728",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v025",
+            "reparto": "Control Room",
+            "categoria": "Servizi",
+            "interno": "",
+            "esterno": "0456338327",
+            "note": ""
+          },
+          {
+            "id": "v026",
+            "reparto": "Pediatria",
+            "categoria": "Reparti",
+            "interno": "8764 - 8218",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v027",
+            "reparto": "Pediatria Medici",
+            "categoria": "Reparti",
+            "interno": "8209 - 8781",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v028",
+            "reparto": "Pneumologo",
+            "categoria": "Reparti",
+            "interno": "8368",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v029",
+            "reparto": "Terapia Intensiva",
+            "categoria": "Reparti",
+            "interno": "8282",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v030",
+            "reparto": "OTI (Camera Iperbarica)",
+            "categoria": "Servizi",
+            "interno": "",
+            "esterno": "0456300300",
+            "note": ""
+          },
+          {
+            "id": "v031",
+            "reparto": "Trasfusionale",
+            "categoria": "Servizi",
+            "interno": "2125 - 8920 - 8921",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v032",
+            "reparto": "Urologo",
+            "categoria": "Reparti",
+            "interno": "8784",
+            "esterno": "",
+            "note": ""
+          },
+          {
+            "id": "v033",
+            "reparto": "ORL Villafranca",
+            "categoria": "Reparti",
+            "interno": "8786",
+            "esterno": "",
+            "note": "Lun-Ven 11.00-16.00"
+          },
+          {
+            "id": "v034",
+            "reparto": "Laboratorio Analisi Villafranca",
+            "categoria": "Servizi",
+            "interno": "8356 - 2525 - 2526",
+            "esterno": "0456338356",
+            "note": "Fax 8242"
+          },
+          {
+            "id": "v035",
+            "reparto": "Neurologo",
+            "categoria": "Reparti",
+            "interno": "8128",
+            "esterno": "",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "esterni": {
+      "id": "esterni",
+      "nome": "Ospedali Provincia & Esterni",
+      "sigla": "Esterni / Prov.",
+      "contatti": [
+        {
+          "id": "e001",
+          "reparto": "PS Negrar - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0456013222",
+          "note": "Centralino: 0456014167"
+        },
+        {
+          "id": "e002",
+          "reparto": "PS Negrar - Centralino",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0456014167",
+          "note": ""
+        },
+        {
+          "id": "e003",
+          "reparto": "PS Borgo Trento - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0458122120",
+          "note": "Fax: 0458122828"
+        },
+        {
+          "id": "e004",
+          "reparto": "PS Borgo Trento / Borgo Roma - Centralino",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0458121111",
+          "note": "Centralino AOUI Verona"
+        },
+        {
+          "id": "e005",
+          "reparto": "PS Borgo Roma - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0458124333",
+          "note": "Centralino: 0458121111"
+        },
+        {
+          "id": "e006",
+          "reparto": "PS Malcesine - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "4174",
+          "esterno": "0456589380",
+          "note": "MdG interno: 402"
+        },
+        {
+          "id": "e007",
+          "reparto": "PS San Bonifacio - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "4163",
+          "esterno": "",
+          "note": "Interno rete ULSS 9"
+        },
+        {
+          "id": "e008",
+          "reparto": "PS Legnago - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0442622111",
+          "note": ""
+        },
+        {
+          "id": "e009",
+          "reparto": "PS Peschiera - Triage",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0456444227",
+          "note": "Fax: 0456449249 / 0456449223"
+        },
+        {
+          "id": "e010",
+          "reparto": "PS Peschiera - Centralino",
+          "categoria": "Ospedali Provincia",
+          "interno": "",
+          "esterno": "0456449111",
+          "note": ""
+        },
+        {
+          "id": "e011",
+          "reparto": "Centro Anti-Veleni (CAV) Milano",
+          "categoria": "Emergenza / CAV",
+          "interno": "",
+          "esterno": "0266191029",
+          "note": "H24"
+        },
+        {
+          "id": "e012",
+          "reparto": "Centralino Trasporti (Lun-Sab)",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "0458009111",
+          "note": "H 06.00 - 19.45"
+        },
+        {
+          "id": "e013",
+          "reparto": "CSM Domegliara",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "0456864224",
+          "note": ""
+        },
+        {
+          "id": "e014",
+          "reparto": "SERD Verona",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "0458076211",
+          "note": ""
+        },
+        {
+          "id": "e015",
+          "reparto": "CUP",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "0456338181",
+          "note": ""
+        },
+        {
+          "id": "e016",
+          "reparto": "Manuten COP",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "800386306",
+          "note": "Numero verde manutenzioni"
+        },
+        {
+          "id": "e017",
+          "reparto": "Numero Unico Emergenze (NUE)",
+          "categoria": "Emergenza / CAV",
+          "interno": "",
+          "esterno": "112",
+          "note": "Emergenza sanitaria, FF.OO., VVF"
+        },
+        {
+          "id": "e018",
+          "reparto": "Continuità Assistenziale (Guardia Medica)",
+          "categoria": "Servizi Esterni",
+          "interno": "",
+          "esterno": "116117",
+          "note": ""
+        },
+        {
+          "id": "e019",
+          "reparto": "Vigili del Fuoco",
+          "categoria": "Emergenza / CAV",
+          "interno": "",
+          "esterno": "115",
+          "note": ""
+        }
+      ]
+    }
+  }
+}

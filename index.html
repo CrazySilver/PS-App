@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#121212" />
+  <title>Farmaci EV & IM · Prontuario</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <style>
+    :root {
+      --bg: #121212;
+      --bg-mesh-1: rgba(255, 255, 255, 0.04);
+      --bg-mesh-2: rgba(161, 161, 170, 0.05);
+      --glass: rgba(30, 30, 32, 0.78);
+      --glass-strong: rgba(22, 22, 24, 0.92);
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --primary: #e4e4e7;
+      --primary-ink: #121212;
+      --primary-bg: rgba(255, 255, 255, 0.10);
+      --pill-bg: rgba(255, 255, 255, 0.08);
+      --ok: #10b981;
+      --ok-bg: rgba(16, 185, 129, 0.16);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.18);
+      --bad: #ef4444;
+      --bad-bg: rgba(239, 68, 68, 0.18);
+      --nd: #71717a;
+      --nd-bg: rgba(113, 113, 122, 0.18);
+      --radius: 20px;
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    [data-theme="light"] {
+      --bg: #f4f4f5;
+      --bg-mesh-1: rgba(0, 0, 0, 0.03);
+      --bg-mesh-2: rgba(0, 0, 0, 0.02);
+      --glass: rgba(255, 255, 255, 0.86);
+      --glass-strong: rgba(255, 255, 255, 0.95);
+      --border: rgba(0, 0, 0, 0.10);
+      --text: #18181b;
+      --muted: #52525b;
+      --primary: #18181b;
+      --primary-ink: #ffffff;
+      --primary-bg: rgba(24, 24, 27, 0.08);
+      --pill-bg: rgba(24, 24, 27, 0.06);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, var(--bg-mesh-1), transparent 45%),
+        radial-gradient(circle at 85% 90%, var(--bg-mesh-2), transparent 50%);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 92px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      background: var(--glass-strong);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 11px;
+      background: #27272a; border: 1px solid var(--border);
+      display: grid; place-items: center; font-weight: 800; color: #f4f4f5; font-size: 20px;
+    }
+    [data-theme="light"] .brand-icon { background: #18181b; color: #fff; }
+    .brand h1 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.15; }
+    .brand small { display: block; font-size: 11px; color: var(--muted); }
+    .icon-btn {
+      border: 1px solid var(--border); background: var(--glass); color: var(--text);
+      height: 34px; padding: 0 12px; border-radius: 999px; cursor: pointer;
+      font-size: 12px; font-weight: 600;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 14px; }
+    .tab-view { display: none; animation: fadeIn 0.16s ease; }
+    .tab-view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .card h2, .card h3 { margin: 0 0 10px; font-size: 15px; }
+    .input, select {
+      width: 100%; padding: 11px 14px; border-radius: 13px;
+      border: 1px solid var(--border); background: rgba(0, 0, 0, 0.25);
+      color: var(--text); font-size: 15px; outline: none;
+    }
+    [data-theme="light"] .input, [data-theme="light"] select { background: #ffffff; }
+    .input:focus, select:focus { border-color: var(--primary); }
+    .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 520px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .chips { display: flex; gap: 7px; overflow-x: auto; padding: 4px 0 8px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      white-space: nowrap; padding: 7px 13px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--glass); color: var(--text);
+      font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .chip.active { background: var(--primary); color: var(--primary-ink); border-color: transparent; }
+
+    .btn {
+      padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--primary); color: var(--primary-ink); font-weight: 600; font-size: 13px;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .btn.secondary { background: var(--glass); color: var(--text); }
+    .btn.danger { background: var(--bad); color: #fff; border-color: transparent; }
+    .btn.sm { padding: 7px 12px; font-size: 12.5px; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+    }
+    .b-ok { background: var(--ok-bg); color: var(--ok); }
+    .b-warn { background: var(--warn-bg); color: var(--warn); }
+    .b-bad { background: var(--bad-bg); color: var(--bad); }
+    .b-nd { background: var(--nd-bg); color: var(--muted); }
+
+    .pair-card { border-left: 3px solid var(--muted); }
+    .pair-title { font-size: 15.5px; font-weight: 700; margin-bottom: 4px; }
+    .pair-sub { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+    .status-box {
+      padding: 9px 10px; border-radius: 13px; border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.18);
+    }
+    [data-theme="light"] .status-box { background: rgba(0, 0, 0, 0.03); }
+    .status-box small { display: block; font-size: 10.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .note-text { font-size: 13px; line-height: 1.45; margin: 6px 0; }
+    .source-text { font-size: 11px; color: var(--muted); }
+
+    .dil-meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    .dil-row { font-size: 13px; line-height: 1.45; margin: 5px 0; }
+    .dil-row strong { color: var(--text); }
+
+    .calc-result {
+      margin-top: 12px; padding: 14px; border-radius: 15px;
+      background: var(--primary-bg); border: 1px solid var(--border);
+    }
+    .calc-big { font-size: 24px; font-weight: 800; color: var(--text); }
+    .calc-formula { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    /* RUBRICA - NUMERI IN COLONNA GRANDI E COPIABILI */
+    .contact-item {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+      padding: 12px 0; border-bottom: 1px solid var(--border);
+    }
+    .contact-item:last-child { border-bottom: none; }
+    .contact-info { min-width: 0; flex: 1; }
+    .contact-name { font-weight: 700; font-size: 14.5px; line-height: 1.25; }
+    .contact-sub { font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.35; }
+    .num-col {
+      display: flex; flex-direction: column; align-items: flex-end; gap: 5px;
+      flex-shrink: 0;
+    }
+    .num-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 20px; font-weight: 800; line-height: 1.1;
+      color: var(--text); background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 11px;
+      cursor: pointer; user-select: none; text-align: right;
+      transition: transform 0.08s ease;
+    }
+    .num-pill:active { transform: scale(0.96); }
+    .num-pill.ext { font-size: 16.5px; font-weight: 700; }
+    .num-pill .tag {
+      font-family: -apple-system, sans-serif;
+      font-size: 10px; font-weight: 700; text-transform: uppercase;
+      color: var(--muted); margin-right: 5px; vertical-align: middle;
+    }
+
+    /* BOTTOM NAV SOLO TESTUALE (SENZA EMOJI) */
+    nav.bottom-nav {
+      position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+      width: calc(100% - 24px); max-width: 540px; z-index: 50;
+      display: flex; justify-content: space-around; align-items: center;
+      padding: 6px; border-radius: 999px;
+      background: var(--glass-strong);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .nav-btn {
+      flex: 1; border: none; background: transparent; color: var(--muted);
+      padding: 11px 6px; border-radius: 999px; cursor: pointer;
+      font-size: 13px; font-weight: 700; letter-spacing: 0.01em;
+      position: relative; text-align: center;
+    }
+    .nav-btn.active { background: var(--primary); color: var(--primary-ink); }
+    .nav-btn.hidden { display: none; }
+    .dev-dot {
+      position: absolute; top: 6px; right: 10px; width: 6px; height: 6px;
+      border-radius: 50%; background: var(--warn);
+    }
+
+    #toast {
+      position: fixed; bottom: 78px; left: 50%; transform: translateX(-50%);
+      background: #27272a; color: #f4f4f5; padding: 10px 16px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; box-shadow: var(--shadow);
+      opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 60;
+      border: 1px solid var(--border); white-space: nowrap;
+    }
+    #toast.show { opacity: 1; }
+    .banner-warn {
+      background: var(--warn-bg); border: 1px solid var(--warn); color: var(--text);
+      padding: 12px 14px; border-radius: 15px; font-size: 13px; margin-bottom: 12px;
+    }
+    .muted { color: var(--muted); font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand" id="devTrigger" title="Tocca 7 volte per Modalità Sviluppatore">
+      <div class="brand-icon">+</div>
+      <div>
+        <h1>Farmaci EV & IM</h1>
+        <small id="headerStats">Caricamento database...</small>
+      </div>
+    </div>
+    <button class="icon-btn" id="themeToggle">Chiaro</button>
+  </header>
+
+  <main>
+    <div id="offlineBanner" class="banner-warn" style="display:none;">
+      <strong>Database non caricato automaticamente</strong> (in locale <code>file://</code> i browser bloccano il caricamento del JSON). Seleziona <code>database.json</code> una sola volta oppure carica la cartella su GitHub Pages / Netlify.
+      <div style="margin-top:8px;">
+        <input type="file" id="quickJsonInput" accept=".json" style="display:none;" />
+        <button class="btn sm" onclick="document.getElementById('quickJsonInput').click()">Seleziona database.json</button>
+      </div>
+    </div>
+
+    <!-- 1. VERIFICA COMPATIBILITÀ -->
+    <section id="tab-verifica" class="tab-view active">
+      <div class="card">
+        <h2>Verifica Compatibilità EV / IM</h2>
+        <div class="grid-2">
+          <div><input class="input" id="drugA" list="drugList" placeholder="Farmaco A (es. Bentelan, Noradrenalina)" autocomplete="off" /></div>
+          <div><input class="input" id="drugB" list="drugList" placeholder="Farmaco B (opzionale)" autocomplete="off" /></div>
+        </div>
+        <datalist id="drugList"></datalist>
+        <div class="chips" id="compatFilters" style="margin-top:8px;">
+          <button class="chip active" data-filter="all">Tutti</button>
+          <button class="chip" data-filter="compatibile">Compatibili</button>
+          <button class="chip" data-filter="variabile">Variabili</button>
+          <button class="chip" data-filter="incompatibile">Incompatibili</button>
+          <button class="chip" id="clearCompatBtn">Pulisci</button>
+        </div>
+      </div>
+      <div id="compatResults"></div>
+    </section>
+
+    <!-- 2. DILUIZIONI & BOLI -->
+    <section id="tab-diluizioni" class="tab-view">
+      <div class="card">
+        <h2>Diluizioni, Boli & Accesso Venoso</h2>
+        <input class="input" id="dilSearch" placeholder="Cerca principio attivo o nome commerciale..." autocomplete="off" />
+        <div class="chips" id="dilCatChips" style="margin-top:8px;"></div>
+        <div class="chips" id="dilQuickChips">
+          <button class="chip" data-q="bolo">Solo Bolo EV</button>
+          <button class="chip" data-q="small">10–20 mL</button>
+          <button class="chip" data-q="cvc">Richiede CVC</button>
+        </div>
+        <div class="muted" id="dilCount"></div>
+      </div>
+      <div id="dilResults"></div>
+    </section>
+
+    <!-- 3. CALCOLI FARMACOLOGICI -->
+    <section id="tab-calcoli" class="tab-view">
+      <div class="chips" id="calcSubTabs">
+        <button class="chip active" data-calc="gamma">Gamma & Pompe</button>
+        <button class="chip" data-calc="dil">Diluizione</button>
+        <button class="chip" data-calc="gtt">Gocce / min</button>
+        <button class="chip" data-calc="peso">Dose / Peso</button>
+      </div>
+
+      <div class="card calc-panel" id="calc-gamma">
+        <h2>Gamma & Pompa Siringa</h2>
+        <div class="chips" id="gammaPresets"></div>
+        <div class="grid-2" style="margin-top:8px;">
+          <div><label class="muted">Farmaco totale (mg)</label><input class="input" id="gMg" type="number" inputmode="decimal" value="4" /></div>
+          <div><label class="muted">Volume siringa/sacca (mL)</label><input class="input" id="gMl" type="number" inputmode="decimal" value="50" /></div>
+          <div><label class="muted">Peso paziente (kg)</label><input class="input" id="gKg" type="number" inputmode="decimal" value="75" /></div>
+          <div>
+            <label class="muted">Unità target</label>
+            <select id="gUnit">
+              <option value="mcg_kg_min">mcg/kg/min (gamma)</option>
+              <option value="mcg_min">mcg/min</option>
+              <option value="mg_h">mg/h</option>
+            </select>
+          </div>
+          <div><label class="muted">Dose desiderata</label><input class="input" id="gDose" type="number" inputmode="decimal" value="0.1" /></div>
+          <div><label class="muted">Oppure velocità pompa (mL/h)</label><input class="input" id="gRate" type="number" inputmode="decimal" placeholder="Calcola dose da mL/h" /></div>
+        </div>
+        <div class="calc-result" id="gResult"></div>
+      </div>
+
+      <div class="card calc-panel" id="calc-dil" style="display:none;">
+        <h2>Diluizione & Concentrazione</h2>
+        <div class="grid-2">
+          <div><label class="muted">Quantità farmaco (mg)</label><input class="input" id="dMg" type="number" inputmode="decimal" value="100" /></div>
+          <div><label class="muted">Volume totale (mL)</label><input class="input" id="dMl" type="number" inputmode="decimal" value="50" /></div>
+          <div><label class="muted">Dose da somministrare (mg)</label><input class="input" id="dNeed" type="number" inputmode="decimal" value="25" /></div>
+        </div>
+        <div class="calc-result" id="dResult"></div>
+      </div>
+
+      <div class="card calc-panel" id="calc-gtt" style="display:none;">
+        <h2>Velocità Infusione & Gocce/min</h2>
+        <div class="grid-2">
+          <div><label class="muted">Volume da infondere (mL)</label><input class="input" id="vMl" type="number" inputmode="decimal" value="500" /></div>
+          <div><label class="muted">Tempo (minuti)</label><input class="input" id="vMin" type="number" inputmode="decimal" value="60" /></div>
+          <div>
+            <label class="muted">Fattore gocce deflussore</label>
+            <select id="vDrop">
+              <option value="20">Standard (20 gtt/mL)</option>
+              <option value="60">Microgocciolatore (60 gtt/mL)</option>
+              <option value="15">Emocomponenti (15 gtt/mL)</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-result" id="vResult"></div>
+      </div>
+
+      <div class="card calc-panel" id="calc-peso" style="display:none;">
+        <h2>Dose su Peso Corporeo</h2>
+        <div class="grid-2">
+          <div><label class="muted">Peso (kg)</label><input class="input" id="pKg" type="number" inputmode="decimal" value="75" /></div>
+          <div><label class="muted">Dose prescritta (mg/kg)</label><input class="input" id="pDose" type="number" inputmode="decimal" value="1.5" /></div>
+          <div><label class="muted">Concentrazione fiala (mg/mL)</label><input class="input" id="pConc" type="number" inputmode="decimal" value="10" /></div>
+        </div>
+        <div class="calc-result" id="pResult"></div>
+      </div>
+    </section>
+
+    <!-- 4. RUBRICA OSPEDALIERA -->
+    <section id="tab-rubrica" class="tab-view">
+      <div class="card">
+        <div class="row" style="justify-content:space-between; margin-bottom:8px;">
+          <h2 style="margin:0;">Rubrica Rapida</h2>
+          <button class="btn sm secondary" id="addContactToggle">+ Contatto</button>
+        </div>
+        <div class="chips" id="rubricaTabs"></div>
+        <input class="input" id="rubricaSearch" placeholder="Cerca reparto, servizio o numero..." autocomplete="off" style="margin-top:6px;" />
+        <div class="muted" style="margin-top:6px;">Tocca un numero per copiarlo negli appunti.</div>
+      </div>
+
+      <div class="card" id="addContactForm" style="display:none;">
+        <h3>Aggiungi contatto nella scheda attiva</h3>
+        <div class="grid-2">
+          <input class="input" id="ncReparto" placeholder="Reparto / Servizio" />
+          <input class="input" id="ncCat" placeholder="Categoria (es. Reparti)" />
+          <input class="input" id="ncInterno" placeholder="Interno (es. 2213 - 2576)" />
+          <input class="input" id="ncEsterno" placeholder="Numero esterno (opzionale)" />
+        </div>
+        <input class="input" id="ncNote" placeholder="Note (es. H24, Fax)" style="margin-top:8px;" />
+        <div class="row" style="margin-top:10px;">
+          <button class="btn sm" id="saveNewContactBtn">Salva contatto</button>
+          <button class="btn sm secondary" onclick="document.getElementById('addContactForm').style.display='none'">Annulla</button>
+        </div>
+      </div>
+
+      <div class="card" id="rubricaList"></div>
+    </section>
+
+    <!-- 5. DATI (MODALITÀ SVILUPPATORE - NASCOSTA) -->
+    <section id="tab-dati" class="tab-view">
+      <div class="banner-warn" style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <div><strong>Modalità Sviluppatore attiva</strong><br><span class="muted">Gestione database JSON, sincronizzazione e backup.</span></div>
+        <button class="btn sm danger" id="lockDevBtn">Blocca e nascondi</button>
+      </div>
+
+      <div class="card">
+        <h3>Sincronizzazione automatica</h3>
+        <p class="muted">L'app legge automaticamente <code>./database.json</code> all'avvio e lo conserva offline. Puoi forzare l'aggiornamento o esportare un backup qui:</p>
+        <div class="row">
+          <button class="btn sm" id="reloadRemoteBtn">Ricarica database.json</button>
+          <button class="btn sm secondary" id="exportJsonBtn">Esporta backup JSON</button>
+          <input type="file" id="importJsonInput" accept=".json" style="display:none;" />
+          <button class="btn sm secondary" onclick="document.getElementById('importJsonInput').click()">Importa JSON</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Reset dati locali</h3>
+        <p class="muted">Ripristina il database originale rimuovendo eventuali modifiche locali.</p>
+        <button class="btn sm danger" id="resetDbBtn">Ripristina database originale</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="verifica">Verifica</button>
+    <button class="nav-btn" data-tab="diluizioni">Diluizioni</button>
+    <button class="nav-btn" data-tab="calcoli">Calcoli</button>
+    <button class="nav-btn" data-tab="rubrica">Rubrica</button>
+    <button class="nav-btn hidden" id="navDati" data-tab="dati"><span class="dev-dot"></span>Dati</button>
+  </nav>
+
+  <div id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = 'farmaci_pwa_db_v130';
+    const DEV_KEY = 'farmaci_pwa_dev_v1';
+    const THEME_KEY = 'farmaci_pwa_theme_v1';
+
+    const safeStorage = {
+      mem: {},
+      get(k) { try { return localStorage.getItem(k); } catch { return this.mem[k] || null; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch { this.mem[k] = v; } },
+      del(k) { try { localStorage.removeItem(k); } catch { delete this.mem[k]; } }
+    };
+
+    let DB = { version: '-', compatibilita: [], diluizioni: [], rubrica: { ospedali: [], esterni: { id: 'esterni', nome: 'Esterni', sigla: 'Esterni', contatti: [] } } };
+    let compatFilter = 'all';
+    let dilCategory = 'Tutte';
+    let dilQuick = { bolo: false, small: false, cvc: false };
+    let activeRubricaId = 'bussolengo';
+
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => t.classList.remove('show'), 2200);
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function norm(s) {
+      return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+
+    function copyText(val) {
+      const clean = String(val || '').trim();
+      if (!clean) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(clean).then(() => toast('Copiato: ' + clean)).catch(() => fallbackCopy(clean));
+      } else {
+        fallbackCopy(clean);
+      }
+    }
+    function fallbackCopy(val) {
+      const ta = document.createElement('textarea');
+      ta.value = val;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('Copiato: ' + val); } catch {}
+      document.body.removeChild(ta);
+    }
+
+    // --- THEME ---
+    function applyTheme(t) {
+      document.documentElement.setAttribute('data-theme', t);
+      document.getElementById('themeToggle').textContent = t === 'dark' ? 'Chiaro' : 'Scuro';
+      safeStorage.set(THEME_KEY, t);
+    }
+    applyTheme(safeStorage.get(THEME_KEY) || 'dark');
+    document.getElementById('themeToggle').onclick = () => {
+      applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    };
+
+    // --- NAVIGATION ---
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-view').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      const sec = document.getElementById('tab-' + tabId);
+      const btn = document.querySelector(`.nav-btn[data-tab="${tabId}"]`);
+      if (sec) sec.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+    // --- DEVELOPER MODE (7 TAPS) ---
+    let devTaps = 0, devTimer = null;
+    function setDevMode(on) {
+      safeStorage.set(DEV_KEY, on ? '1' : '0');
+      document.getElementById('navDati').classList.toggle('hidden', !on);
+      if (!on && document.getElementById('tab-dati').classList.contains('active')) switchTab('verifica');
+    }
+    if (safeStorage.get(DEV_KEY) === '1') setDevMode(true);
+
+    document.getElementById('devTrigger').addEventListener('click', () => {
+      if (safeStorage.get(DEV_KEY) === '1') return;
+      devTaps++;
+      clearTimeout(devTimer);
+      devTimer = setTimeout(() => { devTaps = 0; }, 3000);
+      if (devTaps >= 4 && devTaps < 7) toast(`Ancora ${7 - devTaps} tocchi per Modalità Sviluppatore`);
+      if (devTaps >= 7) {
+        devTaps = 0;
+        setDevMode(true);
+        switchTab('dati');
+        toast('Modalità Sviluppatore sbloccata');
+      }
+    });
+    document.getElementById('lockDevBtn').onclick = () => {
+      setDevMode(false);
+      toast('Modalità Sviluppatore bloccata');
+    };
+
+    // --- DATABASE ---
+    function saveDbLocal() {
+      try { safeStorage.set(STORAGE_KEY, JSON.stringify(DB)); } catch {}
+    }
+
+    function hydrateUI() {
+      document.getElementById('headerStats').textContent =
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · v${DB.version || '1.3'}`;
+      buildDrugDatalist();
+      renderCompat();
+      buildDilCategories();
+      renderDiluizioni();
+      buildRubricaTabs();
+      renderRubrica();
+    }
+
+    async function loadDatabase(forceRemote = false) {
+      const cached = safeStorage.get(STORAGE_KEY);
+      if (cached && !forceRemote) {
+        try { DB = JSON.parse(cached); hydrateUI(); } catch {}
+      }
+      try {
+        const res = await fetch('./database.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const remote = await res.json();
+        if (!forceRemote && DB.rubrica && DB.rubrica.ospedali && DB.rubrica.ospedali.length && DB.version === remote.version) {
+          remote.rubrica = DB.rubrica;
+        }
+        DB = remote;
+        saveDbLocal();
+        document.getElementById('offlineBanner').style.display = 'none';
+        hydrateUI();
+        if (forceRemote) toast('Database aggiornato');
+      } catch (e) {
+        if (!DB.compatibilita.length) {
+          document.getElementById('offlineBanner').style.display = 'block';
+          document.getElementById('headerStats').textContent = 'Seleziona database.json';
+        }
+      }
+    }
+
+    function handleJsonUpload(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (!Array.isArray(parsed.compatibilita) || !Array.isArray(parsed.diluizioni)) throw new Error('Formato non valido');
+          DB = parsed;
+          saveDbLocal();
+          document.getElementById('offlineBanner').style.display = 'none';
+          hydrateUI();
+          toast('Database importato');
+        } catch {
+          toast('Errore: file JSON non valido');
+        }
+      };
+      reader.readAsText(file);
+    }
+    document.getElementById('quickJsonInput').onchange = e => handleJsonUpload(e.target.files[0]);
+    document.getElementById('importJsonInput').onchange = e => handleJsonUpload(e.target.files[0]);
+    document.getElementById('reloadRemoteBtn').onclick = () => loadDatabase(true);
+    document.getElementById('resetDbBtn').onclick = () => { safeStorage.del(STORAGE_KEY); loadDatabase(true); };
+    document.getElementById('exportJsonBtn').onclick = () => {
+      const blob = new Blob([JSON.stringify(DB, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'database.json';
+      a.click();
+      toast('Backup scaricato');
+    };
+
+    // --- 1. VERIFICA ---
+    function buildDrugDatalist() {
+      const set = new Set();
+      DB.compatibilita.forEach(c => {
+        set.add(c.farmacoA); (c.nomiA || []).forEach(n => set.add(n));
+        set.add(c.farmacoB); (c.nomiB || []).forEach(n => set.add(n));
+      });
+      document.getElementById('drugList').innerHTML = [...set].sort().map(x => `<option value="${esc(x)}">`).join('');
+    }
+    function matchDrug(q, main, aliases) {
+      if (!q) return true;
+      return [main, ...(aliases || [])].map(norm).some(h => h.includes(q));
+    }
+    function statusBadge(st) {
+      const map = {
+        compatibile: ['b-ok', 'Compatibile'],
+        incompatibile: ['b-bad', 'Incompatibile'],
+        variabile: ['b-warn', 'Variabile'],
+        nd: ['b-nd', 'N.D.']
+      };
+      const [cls, lbl] = map[st] || map.nd;
+      return `<span class="badge ${cls}">${lbl}</span>`;
+    }
+    function renderCompat() {
+      const qA = norm(document.getElementById('drugA').value);
+      const qB = norm(document.getElementById('drugB').value);
+      const box = document.getElementById('compatResults');
+      let list = DB.compatibilita.filter(c => {
+        const direct = matchDrug(qA, c.farmacoA, c.nomiA) && matchDrug(qB, c.farmacoB, c.nomiB);
+        const rev = matchDrug(qA, c.farmacoB, c.nomiB) && matchDrug(qB, c.farmacoA, c.nomiA);
+        if (!(direct || rev)) return false;
+        if (compatFilter === 'all') return true;
+        return c.ysite === compatFilter || c.miscela === compatFilter;
+      });
+      if (!qA && !qB) list = list.slice(0, 15);
+      if (!list.length) {
+        box.innerHTML = `<div class="card muted">Nessuna associazione trovata nel prontuario. In assenza di dati certi, usare vie separate o verificare RCP AIFA / Stabilis.</div>`;
+        return;
+      }
+      box.innerHTML = list.map(c => `
+        <div class="card pair-card">
+          <div class="pair-title">${esc(c.farmacoA)} + ${esc(c.farmacoB)}</div>
+          <div class="pair-sub">${esc((c.nomiA||[]).join(', '))} · ${esc((c.nomiB||[]).join(', '))}</div>
+          <div class="status-grid">
+            <div class="status-box"><small>Y-site (linea comune)</small>${statusBadge(c.ysite)}</div>
+            <div class="status-box"><small>Miscela / Siringa</small>${statusBadge(c.miscela)}</div>
+          </div>
+          <div class="note-text">${esc(c.note)}</div>
+          <div class="source-text">Fonte: ${esc(c.fonte)}</div>
+        </div>
+      `).join('');
+    }
+    document.getElementById('drugA').addEventListener('input', renderCompat);
+    document.getElementById('drugB').addEventListener('input', renderCompat);
+    document.querySelectorAll('#compatFilters .chip[data-filter]').forEach(ch => {
+      ch.onclick = () => {
+        document.querySelectorAll('#compatFilters .chip[data-filter]').forEach(x => x.classList.remove('active'));
+        ch.classList.add('active');
+        compatFilter = ch.dataset.filter;
+        renderCompat();
+      };
+    });
+    document.getElementById('clearCompatBtn').onclick = () => {
+      document.getElementById('drugA').value = '';
+      document.getElementById('drugB').value = '';
+      renderCompat();
+    };
+
+    // --- 2. DILUIZIONI ---
+    function buildDilCategories() {
+      const cats = ['Tutte', ...new Set(DB.diluizioni.map(d => d.categoria))];
+      const el = document.getElementById('dilCatChips');
+      el.innerHTML = cats.map(c => `<button class="chip ${c === dilCategory ? 'active' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+      el.querySelectorAll('.chip').forEach(b => {
+        b.onclick = () => { dilCategory = b.dataset.cat; buildDilCategories(); renderDiluizioni(); };
+      });
+    }
+    document.querySelectorAll('#dilQuickChips .chip').forEach(b => {
+      b.onclick = () => {
+        const k = b.dataset.q;
+        dilQuick[k] = !dilQuick[k];
+        b.classList.toggle('active', dilQuick[k]);
+        renderDiluizioni();
+      };
+    });
+    document.getElementById('dilSearch').addEventListener('input', renderDiluizioni);
+
+    function renderDiluizioni() {
+      const q = norm(document.getElementById('dilSearch').value);
+      const list = DB.diluizioni.filter(d => {
+        if (dilCategory !== 'Tutte' && d.categoria !== dilCategory) return false;
+        if (dilQuick.bolo && !norm(d.boloEV).startsWith('si')) return false;
+        if (dilQuick.small && !norm(d.boloEV).includes('10-20')) return false;
+        if (dilQuick.cvc && (!norm(d.accesso).includes('cvc') || norm(d.accesso) === 'cvp o cvc')) return false;
+        if (!q) return true;
+        return [d.principioAttivo, ...(d.nomiCommerciali || []), d.categoria].map(norm).some(x => x.includes(q));
+      });
+      document.getElementById('dilCount').textContent = `${list.length} farmaci trovati`;
+      document.getElementById('dilResults').innerHTML = list.map(d => {
+        const accCls = norm(d.accesso).includes('solo cvc') ? 'b-bad' : norm(d.accesso).includes('preferibile') ? 'b-warn' : 'b-ok';
+        const boloCls = norm(d.boloEV).startsWith('si') ? 'b-ok' : norm(d.boloEV).includes('10-20') ? 'b-warn' : 'b-bad';
+        return `
+          <div class="card">
+            <div class="pair-title">${esc(d.principioAttivo)}</div>
+            <div class="pair-sub">${esc((d.nomiCommerciali||[]).join(' · '))} · ${esc(d.categoria)}</div>
+            <div class="dil-meta">
+              <span class="badge ${accCls}">Accesso: ${esc(d.accesso)}</span>
+              <span class="badge ${boloCls}">Bolo EV: ${esc(d.boloEV)}</span>
+            </div>
+            <div class="dil-row"><strong>Volumi / Bolo:</strong> ${esc(d.piccoliVolumi)}</div>
+            <div class="dil-row"><strong>Velocità:</strong> ${esc(d.velocita)}</div>
+            <div class="dil-row"><strong>Diluenti OK:</strong> ${esc((d.diluentiCompatibili||[]).join(', '))}</div>
+            ${d.diluentiIncompatibili && d.diluentiIncompatibili.length ? `<div class="dil-row"><strong style="color:var(--bad);">Incompatibili:</strong> ${esc(d.diluentiIncompatibili.join(', '))}</div>` : ''}
+            <div class="note-text">${esc(d.note)}</div>
+            <div class="source-text">Fonte: ${esc(d.fonte)}</div>
+          </div>
+        `;
+      }).join('') || `<div class="card muted">Nessun farmaco corrisponde ai filtri.</div>`;
+    }
+
+    // --- 3. CALCOLI ---
+    document.querySelectorAll('#calcSubTabs .chip').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('#calcSubTabs .chip').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        document.querySelectorAll('.calc-panel').forEach(p => p.style.display = 'none');
+        document.getElementById('calc-' + b.dataset.calc).style.display = 'block';
+      };
+    });
+    const PRESETS = [
+      { name: 'Noradrenalina 4mg/50mL', mg: 4, ml: 50, unit: 'mcg_kg_min', dose: 0.1 },
+      { name: 'Noradrenalina 8mg/50mL', mg: 8, ml: 50, unit: 'mcg_kg_min', dose: 0.1 },
+      { name: 'Adrenalina 4mg/50mL', mg: 4, ml: 50, unit: 'mcg_kg_min', dose: 0.05 },
+      { name: 'Dobutamina 250mg/50mL', mg: 250, ml: 50, unit: 'mcg_kg_min', dose: 5 },
+      { name: 'Urapidil 100mg/50mL', mg: 100, ml: 50, unit: 'mg_h', dose: 9 },
+      { name: 'Nitroglicerina 50mg/50mL', mg: 50, ml: 50, unit: 'mcg_min', dose: 20 },
+      { name: 'Midazolam 50mg/50mL', mg: 50, ml: 50, unit: 'mg_h', dose: 5 },
+      { name: 'Propofol 1% (500mg/50mL)', mg: 500, ml: 50, unit: 'mg_h', dose: 150 }
+    ];
+    document.getElementById('gammaPresets').innerHTML = PRESETS.map((p, i) => `<button class="chip" data-pi="${i}">${esc(p.name)}</button>`).join('');
+    document.querySelectorAll('#gammaPresets .chip').forEach(b => {
+      b.onclick = () => {
+        const p = PRESETS[+b.dataset.pi];
+        document.getElementById('gMg').value = p.mg;
+        document.getElementById('gMl').value = p.ml;
+        document.getElementById('gUnit').value = p.unit;
+        document.getElementById('gDose').value = p.dose;
+        document.getElementById('gRate').value = '';
+        calcGamma();
+      };
+    });
+    function calcGamma() {
+      const mg = parseFloat(document.getElementById('gMg').value) || 0;
+      const ml = parseFloat(document.getElementById('gMl').value) || 0;
+      const kg = parseFloat(document.getElementById('gKg').value) || 0;
+      const unit = document.getElementById('gUnit').value;
+      const dose = parseFloat(document.getElementById('gDose').value);
+      const rateIn = parseFloat(document.getElementById('gRate').value);
+      const res = document.getElementById('gResult');
+      if (!mg || !ml) { res.innerHTML = 'Inserisci mg e mL validi.'; return; }
+      const concMcgMl = (mg * 1000) / ml;
+      const concMgMl = mg / ml;
+      if (!isNaN(rateIn) && rateIn > 0) {
+        let out = '';
+        if (unit === 'mcg_kg_min' && kg > 0) out = `${((rateIn * concMcgMl) / (kg * 60)).toFixed(3)} mcg/kg/min`;
+        else if (unit === 'mcg_min') out = `${((rateIn * concMcgMl) / 60).toFixed(2)} mcg/min`;
+        else out = `${(rateIn * concMgMl).toFixed(2)} mg/h`;
+        res.innerHTML = `<div class="calc-big">${out}</div><div class="calc-formula">A ${rateIn} mL/h · Concentrazione: ${concMgMl.toFixed(2)} mg/mL (${concMcgMl.toFixed(0)} mcg/mL)</div>`;
+        return;
+      }
+      if (isNaN(dose) || dose <= 0) { res.innerHTML = 'Inserisci una dose o una velocità.'; return; }
+      let mlH = 0;
+      if (unit === 'mcg_kg_min') mlH = (dose * kg * 60) / concMcgMl;
+      else if (unit === 'mcg_min') mlH = (dose * 60) / concMcgMl;
+      else mlH = dose / concMgMl;
+      res.innerHTML = `<div class="calc-big">${mlH.toFixed(2)} mL/h</div><div class="calc-formula">Concentrazione: ${concMgMl.toFixed(2)} mg/mL (${concMcgMl.toFixed(0)} mcg/mL)</div>`;
+    }
+    ['gMg','gMl','gKg','gUnit','gDose','gRate'].forEach(id => document.getElementById(id).addEventListener('input', calcGamma));
+    function calcDil() {
+      const mg = parseFloat(document.getElementById('dMg').value) || 0;
+      const ml = parseFloat(document.getElementById('dMl').value) || 0;
+      const need = parseFloat(document.getElementById('dNeed').value) || 0;
+      if (!mg || !ml) return;
+      const conc = mg / ml;
+      document.getElementById('dResult').innerHTML = `<div class="calc-big">${(need / conc).toFixed(2)} mL</div><div class="calc-formula">Concentrazione: ${conc.toFixed(2)} mg/mL (${(conc*1000).toFixed(0)} mcg/mL)</div>`;
+    }
+    ['dMg','dMl','dNeed'].forEach(id => document.getElementById(id).addEventListener('input', calcDil));
+    function calcGtt() {
+      const ml = parseFloat(document.getElementById('vMl').value) || 0;
+      const min = parseFloat(document.getElementById('vMin').value) || 0;
+      const drop = parseFloat(document.getElementById('vDrop').value) || 20;
+      if (!ml || !min) return;
+      document.getElementById('vResult').innerHTML = `<div class="calc-big">${((ml / min) * 60).toFixed(1)} mL/h · ${Math.round((ml * drop) / min)} gtt/min</div><div class="calc-formula">Deflussore ${drop} gtt/mL su ${min} minuti</div>`;
+    }
+    ['vMl','vMin','vDrop'].forEach(id => document.getElementById(id).addEventListener('input', calcGtt));
+    function calcPeso() {
+      const kg = parseFloat(document.getElementById('pKg').value) || 0;
+      const dose = parseFloat(document.getElementById('pDose').value) || 0;
+      const conc = parseFloat(document.getElementById('pConc').value) || 0;
+      if (!kg || !dose) return;
+      const totMg = kg * dose;
+      document.getElementById('pResult').innerHTML = `<div class="calc-big">${totMg.toFixed(2)} mg (${conc > 0 ? (totMg / conc).toFixed(2) + ' mL' : '—'})</div><div class="calc-formula">${kg} kg × ${dose} mg/kg</div>`;
+    }
+    ['pKg','pDose','pConc'].forEach(id => document.getElementById(id).addEventListener('input', calcPeso));
+
+    // --- 4. RUBRICA ---
+    function getActiveRubricaGroup() {
+      if (!DB.rubrica) return null;
+      if (activeRubricaId === 'esterni') return DB.rubrica.esterni;
+      return (DB.rubrica.ospedali || []).find(o => o.id === activeRubricaId) || DB.rubrica.ospedali[0] || DB.rubrica.esterni;
+    }
+    function buildRubricaTabs() {
+      if (!DB.rubrica) return;
+      const groups = [...(DB.rubrica.ospedali || []), DB.rubrica.esterni].filter(Boolean);
+      if (!groups.some(g => g.id === activeRubricaId) && groups.length) activeRubricaId = groups[0].id;
+      const el = document.getElementById('rubricaTabs');
+      el.innerHTML = groups.map(g => `<button class="chip ${g.id === activeRubricaId ? 'active' : ''}" data-rid="${esc(g.id)}">${esc(g.sigla || g.nome)} (${(g.contatti||[]).length})</button>`).join('');
+      el.querySelectorAll('.chip').forEach(b => {
+        b.onclick = () => { activeRubricaId = b.dataset.rid; buildRubricaTabs(); renderRubrica(); };
+      });
+    }
+    function splitNums(str) {
+      return String(str || '').split(/[-/,;]+/).map(s => s.trim()).filter(Boolean);
+    }
+    function renderRubrica() {
+      const grp = getActiveRubricaGroup();
+      const box = document.getElementById('rubricaList');
+      if (!grp) { box.innerHTML = '<div class="muted">Rubrica vuota.</div>'; return; }
+      const q = norm(document.getElementById('rubricaSearch').value);
+      const list = (grp.contatti || []).filter(c => {
+        if (!q) return true;
+        return [c.reparto, c.categoria, c.interno, c.esterno, c.note].map(norm).some(x => x.includes(q));
+      });
+      const prefInfo = grp.prefissoEsterno ? ` · Prefisso: ${esc(grp.prefissoEsterno)}` : '';
+      const headerHtml = `<div style="margin-bottom:8px;"><strong>${esc(grp.nome)}</strong><div class="muted">${list.length} contatti${prefInfo}</div></div>`;
+      if (!list.length) { box.innerHTML = headerHtml + `<div class="muted">Nessun contatto trovato.</div>`; return; }
+
+      box.innerHTML = headerHtml + list.map(c => {
+        const ints = splitNums(c.interno);
+        const exts = splitNums(c.esterno);
+        const pills = [
+          ...ints.map(n => `<div class="num-pill" onclick="copyText('${esc(n)}')">${esc(n)}</div>`),
+          ...exts.map(n => `<div class="num-pill ext" onclick="copyText('${esc(n)}')"><span class="tag">Est</span>${esc(n)}</div>`)
+        ].join('');
+        return `
+          <div class="contact-item">
+            <div class="contact-info">
+              <div class="contact-name">${esc(c.reparto)}</div>
+              <div class="contact-sub">${esc(c.categoria || '')}${c.note ? ' · ' + esc(c.note) : ''}</div>
+            </div>
+            <div class="num-col">${pills}</div>
+          </div>
+        `;
+      }).join('');
+    }
+    document.getElementById('rubricaSearch').addEventListener('input', renderRubrica);
+    document.getElementById('addContactToggle').onclick = () => {
+      const f = document.getElementById('addContactForm');
+      f.style.display = f.style.display === 'none' ? 'block' : 'none';
+    };
+    document.getElementById('saveNewContactBtn').onclick = () => {
+      const grp = getActiveRubricaGroup();
+      const reparto = document.getElementById('ncReparto').value.trim();
+      if (!grp || !reparto) { toast('Inserisci il nome del reparto'); return; }
+      grp.contatti.push({
+        id: 'u' + Date.now(),
+        reparto,
+        categoria: document.getElementById('ncCat').value.trim() || 'Altro',
+        interno: document.getElementById('ncInterno').value.trim(),
+        esterno: document.getElementById('ncEsterno').value.trim(),
+        note: document.getElementById('ncNote').value.trim()
+      });
+      saveDbLocal();
+      ['ncReparto','ncCat','ncInterno','ncEsterno','ncNote'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('addContactForm').style.display = 'none';
+      buildRubricaTabs();
+      renderRubrica();
+      toast('Contatto aggiunto');
+    };
+
+    // --- INIT ---
+    calcGamma(); calcDil(); calcGtt(); calcPeso();
+    loadDatabase(false);
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

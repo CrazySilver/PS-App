@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Farmaci EV & IM - Prontuario",
+  "short_name": "Farmaci EV",
+  "description": "Compatibilità farmaci EV/IM, diluizioni, calcoli farmacologici e rubrica ospedaliera offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "orientation": "portrait",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
