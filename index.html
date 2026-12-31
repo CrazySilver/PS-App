@@ -86,6 +86,29 @@
     [data-theme="light"] .brand-icon { background: #18181b; color: #fff; }
     .brand h1 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.15; }
     .brand small { display: block; font-size: 11px; color: var(--muted); }
+    .mode-switch {
+      display: inline-flex; padding: 3px; border-radius: 999px;
+      background: rgba(0, 0, 0, 0.28); border: 1px solid var(--border);
+    }
+    [data-theme="light"] .mode-switch { background: rgba(0, 0, 0, 0.06); }
+    .mode-btn {
+      border: none; background: transparent; color: var(--muted);
+      padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+      cursor: pointer; letter-spacing: 0.02em;
+    }
+    .mode-btn.active { background: var(--ok); color: #121212; }
+    [data-theme="light"] .mode-btn.active { color: #ffffff; }
+    .header-actions { display: flex; align-items: center; gap: 7px; }
+    .dose-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 13px;
+    }
+    .dose-row:last-child { border-bottom: none; }
+    .dose-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+      font-weight: 800; color: var(--ok); font-size: 14px; text-align: right; white-space: nowrap;
+    }
     .icon-btn {
       border: 1px solid var(--border); background: var(--glass); color: var(--text);
       height: 34px; padding: 0 12px; border-radius: 999px; cursor: pointer;
@@ -245,6 +268,16 @@
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
     }
+    .placeholder-box {
+      border: 1px dashed var(--border);
+      border-radius: 16px;
+      padding: 18px 14px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .nav-btn { font-size: 11.5px; padding: 11px 4px; }
     .nav-btn {
       flex: 1; border: none; background: transparent; color: var(--muted);
       padding: 11px 6px; border-radius: 999px; cursor: pointer;
@@ -282,7 +315,13 @@
         <small id="headerStats">Caricamento database...</small>
       </div>
     </div>
-    <button class="icon-btn" id="themeToggle">Chiaro</button>
+    <div class="header-actions">
+      <div class="mode-switch" role="group" aria-label="Modalità operativa">
+        <button type="button" class="mode-btn active" id="modePS" onclick="setMode('ps')">PS</button>
+        <button type="button" class="mode-btn" id="mode118" onclick="setMode('118')">118</button>
+      </div>
+      <button class="icon-btn" id="themeToggle">Chiaro</button>
+    </div>
   </header>
 
   <main>
@@ -337,6 +376,8 @@
         <button class="chip" data-calc="dil">Diluizione</button>
         <button class="chip" data-calc="gtt">Gocce / min</button>
         <button class="chip" data-calc="peso">Dose / Peso</button>
+        <button class="chip" data-calc="emg">Boli 118</button>
+        <button class="chip" data-calc="gcs">GCS</button>
       </div>
 
       <div class="card calc-panel" id="calc-gamma">
@@ -400,6 +441,54 @@
         </div>
         <div class="calc-result" id="pResult"></div>
       </div>
+      <div class="card calc-panel" id="calc-emg" style="display:none;">
+        <h2>Boli Rapidi Emergenza / 118</h2>
+        <div class="row" style="margin-bottom:10px;">
+          <div style="flex:1;">
+            <label class="muted">Peso paziente (kg)</label>
+            <input class="input" id="emgKg" type="number" inputmode="decimal" value="75" />
+          </div>
+        </div>
+        <div id="emgResults"></div>
+        <div class="muted" style="margin-top:8px;">Dosi indicative di riferimento da protocolli standard ALS/PTC. Verificare sempre con il medico e l'RCP.</div>
+      </div>
+
+      <div class="card calc-panel" id="calc-gcs" style="display:none;">
+        <h2>Glasgow Coma Scale (GCS)</h2>
+        <div class="grid-2">
+          <div>
+            <label class="muted">Apertura Occhi (E)</label>
+            <select id="gcsE">
+              <option value="4">4 - Spontanea</option>
+              <option value="3">3 - Alla chiamata</option>
+              <option value="2">2 - Al dolore</option>
+              <option value="1">1 - Assente</option>
+            </select>
+          </div>
+          <div>
+            <label class="muted">Risposta Verbale (V)</label>
+            <select id="gcsV">
+              <option value="5">5 - Orientata</option>
+              <option value="4">4 - Confusa</option>
+              <option value="3">3 - Parole inappropriate</option>
+              <option value="2">2 - Suoni incomprensibili</option>
+              <option value="1">1 - Assente</option>
+            </select>
+          </div>
+          <div>
+            <label class="muted">Risposta Motoria (M)</label>
+            <select id="gcsM">
+              <option value="6">6 - Esegue ordini</option>
+              <option value="5">5 - Localizza il dolore</option>
+              <option value="4">4 - Flessione normale (ritrae)</option>
+              <option value="3">3 - Flessione anomala</option>
+              <option value="2">2 - Estensione</option>
+              <option value="1">1 - Assente</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-result" id="gcsResult"></div>
+      </div>
     </section>
 
     <!-- 4. RUBRICA OSPEDALIERA -->
@@ -437,6 +526,27 @@
       <div class="card" id="rubricaList"></div>
     </section>
 
+
+    <!-- 4B. ALGORITMI -->
+    <section id="tab-algoritmi" class="tab-view">
+      <div class="card">
+        <h2>Algoritmi Clinici</h2>
+        <input class="input" id="algSearch" placeholder="Cerca algoritmo (es. ALS, tachiaritmie, anafilassi)..." autocomplete="off" />
+        <div class="muted" id="algCount" style="margin-top:6px;">In attesa di contenuti</div>
+      </div>
+      <div id="algResults"></div>
+    </section>
+
+    <!-- 4C. PROTOCOLLI -->
+    <section id="tab-protocolli" class="tab-view">
+      <div class="card">
+        <h2>Protocolli Operativi</h2>
+        <input class="input" id="protSearch" placeholder="Cerca protocollo (es. sepsi, trauma, DKA)..." autocomplete="off" />
+        <div class="muted" id="protCount" style="margin-top:6px;">In attesa di contenuti</div>
+      </div>
+      <div id="protResults"></div>
+    </section>
+
     <!-- 5. DATI (MODALITÀ SVILUPPATORE - NASCOSTA) -->
     <section id="tab-dati" class="tab-view">
       <div class="banner-warn" style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
@@ -467,14 +577,16 @@
     <button class="nav-btn active" data-tab="verifica">Compatibilità</button>
     <button class="nav-btn" data-tab="diluizioni">Diluizioni</button>
     <button class="nav-btn" data-tab="calcoli">Calcoli</button>
-    <button class="nav-btn" data-tab="rubrica">Rubrica</button>
+    <button class="nav-btn" data-tab="algoritmi">Algoritmi</button>
+    <button class="nav-btn" data-tab="protocolli">Protocolli</button>
+    <button class="nav-btn" id="navRubrica" data-tab="rubrica">Rubrica</button>
     <button class="nav-btn hidden" id="navDati" data-tab="dati"><span class="dev-dot"></span>Dati</button>
   </nav>
 
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v013beta';
+    const STORAGE_KEY = 'ps_hub_db_v016beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -581,13 +693,15 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.13-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.16-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
       renderDiluizioni();
       buildRubricaTabs();
       renderRubrica();
+      renderAlgoritmi();
+      renderProtocolli();
     }
 
     async function loadDatabase(forceRemote = false) {
@@ -886,7 +1000,7 @@
     }
     function buildRubricaTabs() {
       if (!DB.rubrica) return;
-      const groups = [...(DB.rubrica.ospedali || []), DB.rubrica.esterni].filter(Boolean);
+      const groups = [...(DB.rubrica.ospedali || []).filter(o => APP_MODE !== '118' || o.id !== 'poli_bussolengo'), DB.rubrica.esterni].filter(Boolean);
       if (!groups.some(g => g.id === activeRubricaId) && groups.length) activeRubricaId = groups[0].id;
       const el = document.getElementById('rubricaTabs');
       el.innerHTML = groups.map(g => `<button class="chip ${g.id === activeRubricaId ? 'active' : ''}" data-rid="${esc(g.id)}">${esc(g.sigla || g.nome)} (${(g.contatti||[]).length})</button>`).join('');
@@ -950,11 +1064,136 @@
       document.getElementById('addContactForm').style.display = 'none';
       buildRubricaTabs();
       renderRubrica();
+      renderAlgoritmi();
+      renderProtocolli();
       toast('Contatto aggiunto');
     };
 
+    const MODE_KEY = 'ps_hub_mode_v1';
+    let APP_MODE = safeStorage.get(MODE_KEY) || 'ps';
+
+    function renderQuickNumbers() {
+      const el = document.getElementById('rubricaQuick');
+      if (!el) return;
+      if (APP_MODE === '118') {
+        el.innerHTML = `
+          <button type="button" class="quick-pill" onclick="copyText('112')"><span>NUE</span><span class="qnum">112</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('0266191029')"><span>CAV Milano</span><span class="qnum">0266191029</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('0458122120')"><span>PS Borgo Trento</span><span class="qnum">0458122120</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('0456712213')"><span>PS Bussolengo</span><span class="qnum">0456712213</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('0456013222')"><span>PS Negrar</span><span class="qnum">0456013222</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('4582')"><span>Centrale 118</span><span class="qnum">4582</span></button>
+        `;
+      } else {
+        el.innerHTML = `
+          <button type="button" class="quick-pill" onclick="copyText('8356')"><span>Lab. Villafranca</span><span class="qnum">8356</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('2265')"><span>Rad. Bussolengo</span><span class="qnum">2265</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('2713')"><span>Rad. Cicalino Notte</span><span class="qnum">2713</span></button>
+        `;
+      }
+    }
+
+    function setMode(m) {
+      APP_MODE = (m === '118') ? '118' : 'ps';
+      safeStorage.set(MODE_KEY, APP_MODE);
+      document.getElementById('modePS').classList.toggle('active', APP_MODE === 'ps');
+      document.getElementById('mode118').classList.toggle('active', APP_MODE === '118');
+      if (APP_MODE === '118') {
+        activeRubricaId = 'esterni';
+      } else {
+        activeRubricaId = 'bussolengo';
+      }
+      renderQuickNumbers();
+      buildRubricaTabs();
+      renderRubrica();
+      renderAlgoritmi();
+      renderProtocolli();
+      toast(APP_MODE === '118' ? 'Modalità 118 / Ambulanza attiva' : 'Modalità PS Interno attiva');
+    }
+
+    function calcEmg() {
+      const kg = parseFloat(document.getElementById('emgKg').value) || 0;
+      const box = document.getElementById('emgResults');
+      if (!box) return;
+      if (!kg || kg <= 0) { box.innerHTML = '<div class="muted">Inserisci un peso valido.</div>'; return; }
+      const rows = [
+        ['Adrenalina (Arresto EV)', '1 mg (1 mL) q3–5 min'],
+        ['Adrenalina (Anafilassi IM)', '0.5 mg (0.5 mL) puro'],
+        ['Amiodarone (FV/TV senza polso)', '300 mg (poi 150 mg)'],
+        ['Ketamina (RSI 1.5 mg/kg)', `${(kg * 1.5).toFixed(0)} mg`],
+        ['Ketamina (Analgesia 0.2 mg/kg)', `${(kg * 0.2).toFixed(1)} mg`],
+        ['Rocuronio (RSI 1.2 mg/kg)', `${(kg * 1.2).toFixed(0)} mg`],
+        ['Succinilcolina (RSI 1 mg/kg)', `${(kg * 1.0).toFixed(0)} mg`],
+        ['Fentanyl (1 mcg/kg)', `${(kg * 1).toFixed(0)} mcg`],
+        ['Midazolam (0.05 mg/kg)', `${(kg * 0.05).toFixed(1)} mg`],
+        ['Acido Tranexamico (Trauma)', '1 g in 10 min'],
+        ['Glucosio 33% / 10% (ipoglicemia)', '10–25 g EV lento']
+      ];
+      box.innerHTML = rows.map(([name, val]) =>
+        `<div class="dose-row"><span>${esc(name)}</span><span class="dose-val">${esc(val)}</span></div>`
+      ).join('');
+    }
+    document.getElementById('emgKg').addEventListener('input', calcEmg);
+
+    function calcGcs() {
+      const e = parseInt(document.getElementById('gcsE').value, 10) || 1;
+      const v = parseInt(document.getElementById('gcsV').value, 10) || 1;
+      const m = parseInt(document.getElementById('gcsM').value, 10) || 1;
+      const tot = e + v + m;
+      const sev = tot <= 8 ? 'Grave (valutare protezione vie aeree)' : tot <= 12 ? 'Moderato' : 'Lieve';
+      const el = document.getElementById('gcsResult');
+      if (el) el.innerHTML = `<div class="calc-big">GCS ${tot}/15</div><div class="calc-formula">E${e} V${v} M${m} · ${sev}</div>`;
+    }
+    ['gcsE','gcsV','gcsM'].forEach(id => document.getElementById(id).addEventListener('change', calcGcs));
+
+    function renderAlgoritmi() {
+      const list = Array.isArray(DB.algoritmi) ? DB.algoritmi : [];
+      const q = norm(document.getElementById('algSearch')?.value || '');
+      const filtered = list.filter(a => !q || [a.titolo, a.categoria, a.sintesi].map(norm).some(x => x.includes(q)));
+      const cnt = document.getElementById('algCount');
+      const box = document.getElementById('algResults');
+      if (cnt) cnt.textContent = list.length ? `${filtered.length} algoritmi` : 'Sezione pronta — in attesa dei tuoi algoritmi';
+      if (!box) return;
+      if (!filtered.length) {
+        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun algoritmo caricato</strong><br>Passami i tuoi algoritmi e li integrerò in <code>database.json</code> (compatibili con modalità PS e 118).</div></div>`;
+        return;
+      }
+      box.innerHTML = filtered.map(a => `
+        <div class="card">
+          <div class="pair-title">${esc(a.titolo || '')}</div>
+          <div class="pair-sub">${esc(a.categoria || '')}</div>
+          <div class="note-text">${esc(a.sintesi || '')}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderProtocolli() {
+      const list = Array.isArray(DB.protocolli) ? DB.protocolli : [];
+      const q = norm(document.getElementById('protSearch')?.value || '');
+      const filtered = list.filter(p => !q || [p.titolo, p.categoria, p.sintesi].map(norm).some(x => x.includes(q)));
+      const cnt = document.getElementById('protCount');
+      const box = document.getElementById('protResults');
+      if (cnt) cnt.textContent = list.length ? `${filtered.length} protocolli` : 'Sezione pronta — in attesa dei tuoi protocolli';
+      if (!box) return;
+      if (!filtered.length) {
+        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun protocollo caricato</strong><br>Passami i tuoi protocolli e li integrerò in <code>database.json</code> (compatibili con modalità PS e 118).</div></div>`;
+        return;
+      }
+      box.innerHTML = filtered.map(p => `
+        <div class="card">
+          <div class="pair-title">${esc(p.titolo || '')}</div>
+          <div class="pair-sub">${esc(p.categoria || '')}</div>
+          <div class="note-text">${esc(p.sintesi || '')}</div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('algSearch')?.addEventListener('input', renderAlgoritmi);
+    document.getElementById('protSearch')?.addEventListener('input', renderProtocolli);
+
     // --- INIT ---
-    calcGamma(); calcDil(); calcGtt(); calcPeso();
+    document.getElementById('navRubrica')?.classList.toggle('hidden', APP_MODE !== '118');
+    setMode(APP_MODE); calcGamma(); calcDil(); calcGtt(); calcPeso(); calcEmg(); calcGcs();
     loadDatabase(false);
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
