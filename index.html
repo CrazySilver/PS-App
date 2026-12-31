@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#121212" />
-  <title>Farmaci EV & IM · Prontuario</title>
+  <title>PS Hub</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./icon-192.png" />
   <style>
@@ -21,14 +21,14 @@
       --primary-ink: #121212;
       --primary-bg: rgba(255, 255, 255, 0.10);
       --pill-bg: rgba(255, 255, 255, 0.08);
-      --ok: #10b981;
-      --ok-bg: rgba(16, 185, 129, 0.16);
-      --warn: #f59e0b;
-      --warn-bg: rgba(245, 158, 11, 0.18);
-      --bad: #ef4444;
-      --bad-bg: rgba(239, 68, 68, 0.18);
-      --nd: #71717a;
-      --nd-bg: rgba(113, 113, 122, 0.18);
+      --ok: #56b4e9;
+      --ok-bg: rgba(86, 180, 233, 0.20);
+      --warn: #f0e442;
+      --warn-bg: rgba(240, 228, 66, 0.18);
+      --bad: #ff7f4d;
+      --bad-bg: rgba(255, 127, 77, 0.22);
+      --nd: #a1a1aa;
+      --nd-bg: rgba(161, 161, 170, 0.18);
       --radius: 20px;
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     }
@@ -45,6 +45,14 @@
       --primary-ink: #ffffff;
       --primary-bg: rgba(24, 24, 27, 0.08);
       --pill-bg: rgba(24, 24, 27, 0.06);
+      --ok: #005f99;
+      --ok-bg: rgba(0, 114, 178, 0.14);
+      --warn: #8a5a00;
+      --warn-bg: rgba(230, 159, 0, 0.20);
+      --bad: #b03a00;
+      --bad-bg: rgba(213, 94, 0, 0.16);
+      --nd: #52525b;
+      --nd-bg: rgba(82, 82, 91, 0.12);
       --shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -131,11 +139,23 @@
     .badge {
       display: inline-flex; align-items: center; gap: 4px;
       padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      border: 1px solid transparent;
     }
+    .b-ok { border-color: rgba(86, 180, 233, 0.45); }
+    .b-warn { border-color: rgba(240, 228, 66, 0.45); border-style: dashed; }
+    .b-bad { border-color: rgba(255, 127, 77, 0.55); border-width: 1.5px; }
     .b-ok { background: var(--ok-bg); color: var(--ok); }
     .b-warn { background: var(--warn-bg); color: var(--warn); }
     .b-bad { background: var(--bad-bg); color: var(--bad); }
     .b-nd { background: var(--nd-bg); color: var(--muted); }
+    .badge.pump-tag {
+      background: var(--primary); color: var(--primary-ink);
+      border: 1px solid transparent; font-weight: 700;
+      cursor: pointer; transition: transform 0.08s ease, opacity 0.12s ease;
+    }
+    .badge.pump-tag:hover { opacity: 0.9; }
+    [data-theme="light"] .badge.pump-tag { border-color: rgba(0, 0, 0, 0.20); }
+    .badge.pump-tag:active { transform: scale(0.95); }
 
     .pair-card { border-left: 3px solid var(--muted); }
     .pair-title { font-size: 15.5px; font-weight: 700; margin-bottom: 4px; }
@@ -192,6 +212,27 @@
       color: var(--muted); margin-right: 5px; vertical-align: middle;
     }
 
+    .quick-row {
+      display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 6px;
+      scrollbar-width: none; margin-bottom: 8px;
+    }
+    .quick-row::-webkit-scrollbar { display: none; }
+    .quick-pill {
+      white-space: nowrap; flex-shrink: 0;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 12px; border-radius: 12px;
+      background: var(--pill-bg); border: 1px solid var(--border);
+      color: var(--text); font-size: 12.5px; font-weight: 700;
+      cursor: pointer; user-select: none;
+      transition: transform 0.08s ease;
+    }
+    .quick-pill:active { transform: scale(0.96); }
+    .quick-pill .qnum {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 15px; font-weight: 800; color: var(--ok);
+    }
+
     /* BOTTOM NAV SOLO TESTUALE (SENZA EMOJI) */
     nav.bottom-nav {
       position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
@@ -237,7 +278,7 @@
     <div class="brand" id="devTrigger" title="Tocca 7 volte per Modalità Sviluppatore">
       <div class="brand-icon">+</div>
       <div>
-        <h1>Farmaci EV & IM</h1>
+        <h1>PS Hub</h1>
         <small id="headerStats">Caricamento database...</small>
       </div>
     </div>
@@ -267,7 +308,6 @@
           <button class="chip" data-filter="compatibile">Compatibili</button>
           <button class="chip" data-filter="variabile">Variabili</button>
           <button class="chip" data-filter="incompatibile">Incompatibili</button>
-          <button class="chip" id="clearCompatBtn">Pulisci</button>
         </div>
       </div>
       <div id="compatResults"></div>
@@ -283,6 +323,7 @@
           <button class="chip" data-q="bolo">Solo Bolo EV</button>
           <button class="chip" data-q="small">10–20 mL</button>
           <button class="chip" data-q="cvc">Richiede CVC</button>
+          <button class="chip" data-q="pompa">Con pompa</button>
         </div>
         <div class="muted" id="dilCount"></div>
       </div>
@@ -308,9 +349,13 @@
           <div>
             <label class="muted">Unità target</label>
             <select id="gUnit">
-              <option value="mcg_kg_min">mcg/kg/min (gamma)</option>
-              <option value="mcg_min">mcg/min</option>
+              <option value="mcg_kg_min">mcg/kg/min (gamma/kg/min)</option>
+              <option value="mcg_kg_h">mcg/kg/h (gamma/kg/h)</option>
+              <option value="mcg_min">mcg/min (gamma/min)</option>
+              <option value="mcg_h">mcg/h (gamma/h)</option>
+              <option value="mg_kg_h">mg/kg/h</option>
               <option value="mg_h">mg/h</option>
+              <option value="mg_min">mg/min</option>
             </select>
           </div>
           <div><label class="muted">Dose desiderata</label><input class="input" id="gDose" type="number" inputmode="decimal" value="0.1" /></div>
@@ -364,6 +409,11 @@
           <h2 style="margin:0;">Rubrica Rapida</h2>
           <button class="btn sm secondary" id="addContactToggle">+ Contatto</button>
         </div>
+        <div class="quick-row" id="rubricaQuick">
+          <button type="button" class="quick-pill" onclick="copyText('8356')"><span>Lab. Villafranca</span><span class="qnum">8356</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('2265')"><span>Rad. Bussolengo</span><span class="qnum">2265</span></button>
+          <button type="button" class="quick-pill" onclick="copyText('2713')"><span>Rad. Cicalino Notte</span><span class="qnum">2713</span></button>
+        </div>
         <div class="chips" id="rubricaTabs"></div>
         <input class="input" id="rubricaSearch" placeholder="Cerca reparto, servizio o numero..." autocomplete="off" style="margin-top:6px;" />
         <div class="muted" style="margin-top:6px;">Tocca un numero per copiarlo negli appunti.</div>
@@ -414,7 +464,7 @@
   </main>
 
   <nav class="bottom-nav">
-    <button class="nav-btn active" data-tab="verifica">Verifica</button>
+    <button class="nav-btn active" data-tab="verifica">Compatibilità</button>
     <button class="nav-btn" data-tab="diluizioni">Diluizioni</button>
     <button class="nav-btn" data-tab="calcoli">Calcoli</button>
     <button class="nav-btn" data-tab="rubrica">Rubrica</button>
@@ -424,7 +474,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'farmaci_pwa_db_v130';
+    const STORAGE_KEY = 'ps_hub_db_v013beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -438,7 +488,7 @@
     let DB = { version: '-', compatibilita: [], diluizioni: [], rubrica: { ospedali: [], esterni: { id: 'esterni', nome: 'Esterni', sigla: 'Esterni', contatti: [] } } };
     let compatFilter = 'all';
     let dilCategory = 'Tutte';
-    let dilQuick = { bolo: false, small: false, cvc: false };
+    let dilQuick = { bolo: false, small: false, cvc: false, pompa: false };
     let activeRubricaId = 'bussolengo';
 
     function toast(msg) {
@@ -531,7 +581,7 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · v${DB.version || '1.3'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.13-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -611,10 +661,10 @@
     }
     function statusBadge(st) {
       const map = {
-        compatibile: ['b-ok', 'Compatibile'],
-        incompatibile: ['b-bad', 'Incompatibile'],
-        variabile: ['b-warn', 'Variabile'],
-        nd: ['b-nd', 'N.D.']
+        compatibile: ['b-ok', '✓ Compatibile'],
+        incompatibile: ['b-bad', '✕ Incompatibile'],
+        variabile: ['b-warn', '! Variabile'],
+        nd: ['b-nd', '? N.D.']
       };
       const [cls, lbl] = map[st] || map.nd;
       return `<span class="badge ${cls}">${lbl}</span>`;
@@ -658,11 +708,6 @@
         renderCompat();
       };
     });
-    document.getElementById('clearCompatBtn').onclick = () => {
-      document.getElementById('drugA').value = '';
-      document.getElementById('drugB').value = '';
-      renderCompat();
-    };
 
     // --- 2. DILUIZIONI ---
     function buildDilCategories() {
@@ -690,6 +735,7 @@
         if (dilQuick.bolo && !norm(d.boloEV).startsWith('si')) return false;
         if (dilQuick.small && !norm(d.boloEV).includes('10-20')) return false;
         if (dilQuick.cvc && (!norm(d.accesso).includes('cvc') || norm(d.accesso) === 'cvp o cvc')) return false;
+        if (dilQuick.pompa && !d.pompa) return false;
         if (!q) return true;
         return [d.principioAttivo, ...(d.nomiCommerciali || []), d.categoria].map(norm).some(x => x.includes(q));
       });
@@ -704,6 +750,7 @@
             <div class="dil-meta">
               <span class="badge ${accCls}">Accesso: ${esc(d.accesso)}</span>
               <span class="badge ${boloCls}">Bolo EV: ${esc(d.boloEV)}</span>
+              ${d.pompa ? `<button type="button" class="badge pump-tag" onclick="openPumpCalc('${esc(d.id)}')">Imposta pompa: ${esc(d.pompa.label)} ›</button>` : ''}
             </div>
             <div class="dil-row"><strong>Volumi / Bolo:</strong> ${esc(d.piccoliVolumi)}</div>
             <div class="dil-row"><strong>Velocità:</strong> ${esc(d.velocita)}</div>
@@ -758,20 +805,50 @@
       if (!mg || !ml) { res.innerHTML = 'Inserisci mg e mL validi.'; return; }
       const concMcgMl = (mg * 1000) / ml;
       const concMgMl = mg / ml;
+      const needsKg = (unit === 'mcg_kg_min' || unit === 'mcg_kg_h' || unit === 'mg_kg_h');
+      if (needsKg && (!kg || kg <= 0)) { res.innerHTML = 'Inserisci un peso valido (kg).'; return; }
       if (!isNaN(rateIn) && rateIn > 0) {
         let out = '';
-        if (unit === 'mcg_kg_min' && kg > 0) out = `${((rateIn * concMcgMl) / (kg * 60)).toFixed(3)} mcg/kg/min`;
+        if (unit === 'mcg_kg_min') out = `${((rateIn * concMcgMl) / (kg * 60)).toFixed(3)} mcg/kg/min`;
+        else if (unit === 'mcg_kg_h') out = `${((rateIn * concMcgMl) / kg).toFixed(2)} mcg/kg/h`;
         else if (unit === 'mcg_min') out = `${((rateIn * concMcgMl) / 60).toFixed(2)} mcg/min`;
+        else if (unit === 'mcg_h') out = `${(rateIn * concMcgMl).toFixed(1)} mcg/h`;
+        else if (unit === 'mg_kg_h') out = `${((rateIn * concMgMl) / kg).toFixed(2)} mg/kg/h`;
+        else if (unit === 'mg_min') out = `${((rateIn * concMgMl) / 60).toFixed(2)} mg/min`;
         else out = `${(rateIn * concMgMl).toFixed(2)} mg/h`;
-        res.innerHTML = `<div class="calc-big">${out}</div><div class="calc-formula">A ${rateIn} mL/h · Concentrazione: ${concMgMl.toFixed(2)} mg/mL (${concMcgMl.toFixed(0)} mcg/mL)</div>`;
+        res.innerHTML = `<div class="calc-big">${out}</div><div class="calc-formula">A ${rateIn} mL/h · Concentrazione: ${concMgMl.toFixed(3)} mg/mL (${concMcgMl.toFixed(1)} mcg/mL)</div>`;
         return;
       }
       if (isNaN(dose) || dose <= 0) { res.innerHTML = 'Inserisci una dose o una velocità.'; return; }
       let mlH = 0;
       if (unit === 'mcg_kg_min') mlH = (dose * kg * 60) / concMcgMl;
+      else if (unit === 'mcg_kg_h') mlH = (dose * kg) / concMcgMl;
       else if (unit === 'mcg_min') mlH = (dose * 60) / concMcgMl;
+      else if (unit === 'mcg_h') mlH = dose / concMcgMl;
+      else if (unit === 'mg_kg_h') mlH = (dose * kg) / concMgMl;
+      else if (unit === 'mg_min') mlH = (dose * 60) / concMgMl;
       else mlH = dose / concMgMl;
-      res.innerHTML = `<div class="calc-big">${mlH.toFixed(2)} mL/h</div><div class="calc-formula">Concentrazione: ${concMgMl.toFixed(2)} mg/mL (${concMcgMl.toFixed(0)} mcg/mL)</div>`;
+      res.innerHTML = `<div class="calc-big">${mlH.toFixed(2)} mL/h</div><div class="calc-formula">Concentrazione: ${concMgMl.toFixed(3)} mg/mL (${concMcgMl.toFixed(1)} mcg/mL)</div>`;
+    }
+
+    function openPumpCalc(dilId) {
+      const d = DB.diluizioni.find(x => x.id === dilId);
+      if (!d || !d.pompa) return;
+      const p = d.pompa;
+      document.getElementById('gMg').value = p.mg;
+      document.getElementById('gMl').value = p.ml;
+      document.getElementById('gUnit').value = p.unit;
+      document.getElementById('gDose').value = p.dose;
+      document.getElementById('gRate').value = '';
+      switchTab('calcoli');
+      document.querySelectorAll('#calcSubTabs .chip').forEach(x => x.classList.remove('active'));
+      const gTab = document.querySelector('#calcSubTabs .chip[data-calc="gamma"]');
+      if (gTab) gTab.classList.add('active');
+      document.querySelectorAll('.calc-panel').forEach(panel => panel.style.display = 'none');
+      document.getElementById('calc-gamma').style.display = 'block';
+      calcGamma();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      toast(`Pompa caricata: ${d.principioAttivo} (${p.label})`);
     }
     ['gMg','gMl','gKg','gUnit','gDose','gRate'].forEach(id => document.getElementById(id).addEventListener('input', calcGamma));
     function calcDil() {

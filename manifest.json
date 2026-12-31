@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Farmaci EV & IM - Prontuario",
-  "short_name": "Farmaci EV",
+  "name": "PS Hub",
+  "short_name": "PS Hub",
   "description": "Compatibilità farmaci EV/IM, diluizioni, calcoli farmacologici e rubrica ospedaliera offline.",
   "start_url": "./index.html",
   "scope": "./",

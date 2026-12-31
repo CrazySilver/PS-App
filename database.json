@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "updatedAt": "2026-12-30",
+  "version": "0.13-beta",
+  "updatedAt": "2026-12-31",
   "disclaimer": "Strumento di supporto informativo basato su RCP AIFA, Stabilis e letteratura di riferimento. Non sostituisce il giudizio clinico, i protocolli aziendali né la verifica dell'RCP ufficiale aggiornato.",
   "compatibilita": [
     {
@@ -2062,6 +2062,222 @@
       "miscela": "incompatibile",
       "note": "RCP vieta la miscelazione con soluzioni alcaline (precipitazione/torbidità).",
       "fonte": "RCP AIFA (Ebrantil sez. 6.2)"
+    },
+    {
+      "id": "c135",
+      "farmacoA": "Dexketoprofene",
+      "nomiA": [
+        "Enantyum",
+        "Desketo"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% per uso estemporaneo (associazione comune in PS).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c136",
+      "farmacoA": "Dexketoprofene",
+      "nomiA": [
+        "Enantyum",
+        "Desketo"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c137",
+      "farmacoA": "Dexketoprofene",
+      "nomiA": [
+        "Enantyum",
+        "Desketo"
+      ],
+      "farmacoB": "Prometazina",
+      "nomiB": [
+        "Fargan"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità fisica (precipitazione/torbidità); usare vie separate.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c138",
+      "farmacoA": "Dexketoprofene",
+      "nomiA": [
+        "Enantyum",
+        "Desketo"
+      ],
+      "farmacoB": "Tramadolo",
+      "nomiB": [
+        "Contramal"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% (associazione analgesica multimodale).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c139",
+      "farmacoA": "Metamizolo",
+      "nomiA": [
+        "Novalgina",
+        "Dipirone"
+      ],
+      "farmacoB": "Butilscopolamina",
+      "nomiB": [
+        "Buscopan"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% / SG 5% per coliche biliari/renali.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c140",
+      "farmacoA": "Metamizolo",
+      "nomiA": [
+        "Novalgina",
+        "Dipirone"
+      ],
+      "farmacoB": "Tramadolo",
+      "nomiB": [
+        "Contramal"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili in SF 0.9% per uso estemporaneo.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c141",
+      "farmacoA": "Floroglucinolo",
+      "nomiA": [
+        "Spasmex"
+      ],
+      "farmacoB": "Ketorolac",
+      "nomiB": [
+        "Toradol"
+      ],
+      "ysite": "compatibile",
+      "miscela": "nd",
+      "note": "Compatibili in Y-site in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c142",
+      "farmacoA": "Floroglucinolo",
+      "nomiA": [
+        "Spasmex"
+      ],
+      "farmacoB": "Metoclopramide",
+      "nomiB": [
+        "Plasil"
+      ],
+      "ysite": "compatibile",
+      "miscela": "compatibile",
+      "note": "Compatibili fisicamente in SF 0.9%.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c143",
+      "farmacoA": "Esomeprazolo",
+      "nomiA": [
+        "Nexium"
+      ],
+      "farmacoB": "Ondansetron",
+      "nomiB": [
+        "Zofran"
+      ],
+      "ysite": "variabile",
+      "miscela": "incompatibile",
+      "note": "pH alcalino dell'esomeprazolo: lavare la linea con SF 0.9% prima e dopo.",
+      "fonte": "Stabilis / RCP AIFA"
+    },
+    {
+      "id": "c144",
+      "farmacoA": "Octreotide",
+      "nomiA": [
+        "Sandostatina"
+      ],
+      "farmacoB": "Esomeprazolo",
+      "nomiB": [
+        "Nexium"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Usare vie separate in emorragia digestiva (differenza di pH).",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c145",
+      "farmacoA": "Octreotide",
+      "nomiA": [
+        "Sandostatina"
+      ],
+      "farmacoB": "Pantoprazolo",
+      "nomiB": [
+        "Pantorc"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Incompatibilità di pH: utilizzare lumi separati.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c146",
+      "farmacoA": "Isoprenalina",
+      "nomiA": [
+        "Isoproterenolo"
+      ],
+      "farmacoB": "Sodio Bicarbonato",
+      "nomiB": [
+        "Bicarbonato 8.4%"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Inattivazione rapida a pH alcalino.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c147",
+      "farmacoA": "Isoprenalina",
+      "nomiA": [
+        "Isoproterenolo"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione/inattivazione per pH alcalino.",
+      "fonte": "Stabilis"
+    },
+    {
+      "id": "c148",
+      "farmacoA": "Prometazina",
+      "nomiA": [
+        "Fargan"
+      ],
+      "farmacoB": "Furosemide",
+      "nomiB": [
+        "Lasix"
+      ],
+      "ysite": "incompatibile",
+      "miscela": "incompatibile",
+      "note": "Precipitazione immediata.",
+      "fonte": "Stabilis"
     }
   ],
   "diluizioni": [
@@ -2086,7 +2302,14 @@
       ],
       "velocita": "Arresto: bolo rapido q3-5 min. Infusione continua: 0.01–0.5 mcg/kg/min (pompa siringa).",
       "note": "In infusione continua richiede CVC (CVP ampio solo temporaneo in emergenza, alto rischio necrosi da stravaso). Anafilassi: 0.5 mg IM puro (vasto laterale).",
-      "fonte": "RCP AIFA / ERC"
+      "fonte": "RCP AIFA / ERC",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 4,
+        "ml": 50,
+        "dose": 0.05
+      }
     },
     {
       "id": "d002",
@@ -2109,7 +2332,14 @@
       ],
       "velocita": "0.02–1+ mcg/kg/min in pompa siringa su lume dedicato.",
       "note": "Rischio necrosi tissutale severa da stravaso. CVP prossimale (>=18G) ammesso solo ponte temporaneo breve in emergenza con monitoraggio stretto.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 4,
+        "ml": 50,
+        "dose": 0.1
+      }
     },
     {
       "id": "d003",
@@ -2131,7 +2361,14 @@
       ],
       "velocita": "2–20 mcg/kg/min in pompa volumetrica o siringa.",
       "note": "Altamente vescicante: usare CVC. Inattivata da soluzioni alcaline.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 200,
+        "ml": 50,
+        "dose": 5
+      }
     },
     {
       "id": "d004",
@@ -2153,7 +2390,14 @@
       ],
       "velocita": "2.5–20 mcg/kg/min.",
       "note": "Può assumere lieve colorazione rosa per ossidazione senza perdita di potenza nelle prime 24h.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 250,
+        "ml": 50,
+        "dose": 5
+      }
     },
     {
       "id": "d005",
@@ -2252,7 +2496,14 @@
       "diluentiIncompatibili": [],
       "velocita": "5–200 mcg/min titolati su PA e sintomi.",
       "note": "Usare flaconi in vetro/PE e deflussori dedicati (il PVC assorbe il farmaco). Controindicata con inibitori PDE-5 (sildenafil ecc.).",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/min",
+        "unit": "mcg_min",
+        "mg": 50,
+        "ml": 50,
+        "dose": 20
+      }
     },
     {
       "id": "d010",
@@ -2296,7 +2547,14 @@
       ],
       "velocita": "Mantenimento: 50–200 mcg/kg/min.",
       "note": "Concentrazioni >10 mg/mL sono fortemente irritanti/necrotizzanti in CVP (richiedono CVC). Emivita brevissima (~9 min).",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 500,
+        "ml": 50,
+        "dose": 100
+      }
     },
     {
       "id": "d012",
@@ -2358,7 +2616,14 @@
       ],
       "velocita": "Bolo lento in 2 minuti; eventuale infusione 5–15 mg/h.",
       "note": "Monitorare ECG e PA. Evitare in scompenso cardiaco a FE ridotta e WPW.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/h",
+        "unit": "mg_h",
+        "mg": 100,
+        "ml": 50,
+        "dose": 10
+      }
     },
     {
       "id": "d015",
@@ -2554,7 +2819,14 @@
       ],
       "velocita": "Titolato su effetto; mantenimento 1–4 mg/kg/h (CVC preferibile per Propofol 2%).",
       "note": "Asepsi rigorosa: sostituire siringa e linea entro 12 ore. Bruciore in vene piccole. Monitorare ipotensione e apnea.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/kg/h",
+        "unit": "mg_kg_h",
+        "mg": 500,
+        "ml": 50,
+        "dose": 2
+      }
     },
     {
       "id": "d024",
@@ -2578,7 +2850,14 @@
       ],
       "velocita": "Bolo lento ~1 mg in 30 sec (attendere 2 min tra i boli). Infusione: 0.03–0.2 mg/kg/h.",
       "note": "Antidoto: Flumazenil. Rischio depressione respiratoria, specie se associato a oppioidi o negli anziani.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/kg/h",
+        "unit": "mg_kg_h",
+        "mg": 50,
+        "ml": 50,
+        "dose": 0.05
+      }
     },
     {
       "id": "d025",
@@ -2705,7 +2984,14 @@
       ],
       "velocita": "0.05–0.2 mcg/kg/min su linea dedicata o con spazio morto minimo.",
       "note": "Evitare lavaggi della linea che spingano boli residui. Emivita contesto-sensibile 3-4 min.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 2,
+        "ml": 40,
+        "dose": 0.1
+      }
     },
     {
       "id": "d031",
@@ -2841,7 +3127,14 @@
       ],
       "velocita": "0.2–1.4 mcg/kg/h in pompa siringa.",
       "note": "Sedazione vigile senza depressione respiratoria; monitorare FC e PA (bradicardia e ipotensione frequenti).",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/h",
+        "unit": "mcg_kg_h",
+        "mg": 0.2,
+        "ml": 50,
+        "dose": 0.5
+      }
     },
     {
       "id": "d037",
@@ -3416,7 +3709,14 @@
       ],
       "velocita": "Bolo lento 2–15 min. Emorragia digestiva: 80 mg in 15-30 min, poi 8 mg/h per 72h.",
       "note": "pH alcalino: lavare sempre la linea con SF 0.9% prima e dopo la somministrazione.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/h",
+        "unit": "mg_h",
+        "mg": 80,
+        "ml": 50,
+        "dose": 8
+      }
     },
     {
       "id": "d062",
@@ -3699,7 +3999,14 @@
       "diluentiIncompatibili": [],
       "velocita": "5–20 mcg/min in pompa sotto monitoraggio ECG.",
       "note": "Rischio tachicardia marcata, ipokaliemia e acidosi lattica. Riservato a broncospasmo severo refrattario alla via inalatoria.",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/min",
+        "unit": "mcg_min",
+        "mg": 5,
+        "ml": 50,
+        "dose": 10
+      }
     },
     {
       "id": "d075",
@@ -4046,7 +4353,14 @@
       ],
       "velocita": "Bolo lento in 20–60 sec; infusione continua: fino a 2 mg/min iniziale, mantenimento ~9 mg/h.",
       "note": "Paziente supino durante la somministrazione. Monitoraggio continuo PA (evitare cali pressori >25% nella 1ª ora).",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/h",
+        "unit": "mg_h",
+        "mg": 100,
+        "ml": 50,
+        "dose": 9
+      }
     },
     {
       "id": "d091",
@@ -4065,7 +4379,14 @@
       "diluentiIncompatibili": [],
       "velocita": "Infusione molto lenta: 150 mcg in almeno 10–15 minuti (max 0.2 mcg/kg/min).",
       "note": "Causa sedazione, bradicardia e secchezza delle fauci. Controindicata in bradiaritmie gravi (malattia del nodo del seno, BAV II-III).",
-      "fonte": "RCP AIFA"
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/kg/min",
+        "unit": "mcg_kg_min",
+        "mg": 0.15,
+        "ml": 50,
+        "dose": 0.05
+      }
     },
     {
       "id": "d092",
@@ -4174,7 +4495,14 @@
       ],
       "velocita": "Bolo lento 25–50 mg/min (2–3 min); mantenimento 1–4 mg/min in pompa.",
       "note": "VERIFICARE SEMPRE che la fiala sia SENZA adrenalina e SENZA conservanti! Monitorare segni di neurotossicità (parestesie periorali, tinnito, convulsioni).",
-      "fonte": "RCP AIFA / ERC"
+      "fonte": "RCP AIFA / ERC",
+      "pompa": {
+        "label": "mg/min",
+        "unit": "mg_min",
+        "mg": 1000,
+        "ml": 50,
+        "dose": 2
+      }
     },
     {
       "id": "d097",
@@ -4219,6 +4547,334 @@
       "velocita": "1–2 mL/min (50 mL in 30–60 min); rallentare in cardiopatici/anziani per rischio sovraccarico volemico.",
       "note": "MAI diluire con acqua p.p.i. Usare entro 4 ore dall'apertura del flacone. Via preferibilmente dedicata.",
       "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d099",
+      "principioAttivo": "Dexketoprofene",
+      "nomiCommerciali": [
+        "Enantyum 50 mg/2 mL",
+        "Desketo"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "50 mg (2 mL) puro EV molto lento (>=15 sec) oppure in 10–20 mL (o 30–100 mL) SF 0.9%, SG 5% o Ringer Lattato.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Prometazina",
+        "Pentazocina"
+      ],
+      "velocita": "Bolo lento >=15 sec oppure infusione in 10–30 minuti. Somministrabile anche IM profonda.",
+      "note": "Durata massima uso parenterale: 2 giorni (max 150 mg/die; anziani/IR lieve max 50 mg/die). Rischio gastrolesivo e renale tipico dei FANS.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d100",
+      "principioAttivo": "Ibuprofene EV",
+      "nomiCommerciali": [
+        "Ibuprofene 400 mg/100 mL",
+        "Brufen EV"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "Sacca/flacone pronto all'uso da 100 mL (400 mg = 4 mg/mL).",
+      "diluentiCompatibili": [
+        "Pronto all'uso (compatibile con SF 0.9%, SG 5%, Ringer Lattato)"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "Infusione EV in 30 minuti.",
+      "note": "Indicato per dolore acuto e febbre a breve termine. Controindicato in insufficienza renale/cardiaca severa, ulcera attiva e III trimestre di gravidanza.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d101",
+      "principioAttivo": "Metamizolo (Dipirone)",
+      "nomiCommerciali": [
+        "Novalgina 1 g/2 mL",
+        "Metamizolo sodico"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "NO BOLO RAPIDO (rischio ipotensione severa!). Diluire 1 g in 50–100 mL SF 0.9% o SG 5% (oppure 10–20 mL molto lento).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Infusione lenta: max 500 mg/min (1 g in almeno 5–15 min) con paziente supino.",
+      "note": "Potente analgesico/antipiretico e antispastico. Monitorare PA durante e dopo l'infusione. Raro rischio di agranulocitosi.",
+      "fonte": "RCP AIFA / Prassi clinica"
+    },
+    {
+      "id": "d102",
+      "principioAttivo": "Piroxicam",
+      "nomiCommerciali": [
+        "Feldene 20 mg/1 mL",
+        "Brexin"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP / IM",
+      "boloEV": "No",
+      "piccoliVolumi": "SOLO USO INTRAMUSCOLARE (20 mg/1 mL). Non somministrare EV.",
+      "diluentiCompatibili": [
+        "Solo IM profonda"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare in vena"
+      ],
+      "velocita": "IM profonda lenta nel quadrante supero-esterno del gluteo.",
+      "note": "FANS a lunga emivita (monosomministrazione giornaliera). Alto rischio gastrolesivo: valutare gastroprotezione.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d103",
+      "principioAttivo": "Petidina (Meperidina)",
+      "nomiCommerciali": [
+        "Petidina cloridrato 100 mg/2 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Diluire 100 mg in 10 mL SF 0.9% (10 mg/mL) per titolare piccoli boli EV lenti.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Eparina",
+        "Fenitoina",
+        "Furosemide",
+        "Sodio Bicarbonato",
+        "Morfina"
+      ],
+      "velocita": "EV molto lento in almeno 2–5 minuti (rischio ipotensione e tachicardia). Somministrabile anche IM/SC.",
+      "note": "Antidoto: Naloxone. Metabolita attivo (normeperidina) neurotossico/convulsivante: evitare in insufficienza renale e uso prolungato.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d104",
+      "principioAttivo": "Floroglucinolo",
+      "nomiCommerciali": [
+        "Spasmex 40 mg/4 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "40 mg (1 fiala) puro EV lento oppure diluito in 10–20 mL (o 100 mL) SF 0.9% / SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Noradrenalina",
+        "Metamizolo (in siringa)"
+      ],
+      "velocita": "Bolo EV lento in 1–2 min oppure infusione in 15–20 min. Somministrabile anche IM.",
+      "note": "Antispastico muscolotropo puro (privo di effetti anticolinergici): utile in coliche renali/biliari e spasmi GI quando il Buscopan è controindicato (es. glaucoma, tachiaritmie).",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d105",
+      "principioAttivo": "Levosulpiride",
+      "nomiCommerciali": [
+        "Levopraid 25 mg/2 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "25 mg (2 mL) puro EV lento oppure diluito in 10–20 mL SF 0.9% / SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "Bolo EV lento in almeno 2 minuti (o infusione 10 min). Somministrabile anche IM.",
+      "note": "Procinetico/antiemetico e antivertiginoso. Cautela in epilessia, feocromocitoma e parkinsonismo. Possibile prolungamento QTc.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d106",
+      "principioAttivo": "Esomeprazolo EV",
+      "nomiCommerciali": [
+        "Nexium 40 mg"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Ricostituire 40 mg in 5 mL SF 0.9% (bolo lento >=3 min) oppure diluire in 100 mL SF 0.9%.",
+      "diluentiCompatibili": [
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Non miscelare con altri farmaci"
+      ],
+      "velocita": "Bolo lento in almeno 3 minuti; infusione in 10–30 minuti. Emorragia digestiva: 80 mg in 30 min poi 8 mg/h.",
+      "note": "Lavare la linea con SF 0.9% prima e dopo. Stabile fino a 12h in SF 0.9%.",
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "mg/h",
+        "unit": "mg_h",
+        "mg": 80,
+        "ml": 50,
+        "dose": 8
+      }
+    },
+    {
+      "id": "d107",
+      "principioAttivo": "Triamcinolone Acetonide",
+      "nomiCommerciali": [
+        "Kenacort 40 mg/1 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP / IM",
+      "boloEV": "No",
+      "piccoliVolumi": "SOLO USO INTRAMUSCOLARE PROFONDO o intra-articolare (sospensione lattescente).",
+      "diluentiCompatibili": [
+        "Solo IM / intra-articolare"
+      ],
+      "diluentiIncompatibili": [
+        "VIETATO USO EV!"
+      ],
+      "velocita": "IM profonda nel gluteo (sospensione depot a rilascio prolungato).",
+      "note": "MAI iniettare endovena (rischio embolia). Agitare delicatamente la fiala prima di aspirare.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d108",
+      "principioAttivo": "Prometazina",
+      "nomiCommerciali": [
+        "Fargan 50 mg/2 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP / IM",
+      "boloEV": "Solo 10-20 mL",
+      "piccoliVolumi": "Preferire IM profonda. Se EV (raro): diluire obbligatoriamente a <=25 mg/mL (es. 25 mg in 10–20 mL SF).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Dexketoprofene",
+        "Ketorolac",
+        "Furosemide",
+        "Eparina",
+        "Sodio Bicarbonato"
+      ],
+      "velocita": "Max 25 mg/min in vena di grosso calibro (alto rischio necrosi/flebite da stravaso!).",
+      "note": "Antistaminico/antiemetico con forte effetto sedativo e anticolinergico. Attenzione a QTc e depressione respiratoria.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d109",
+      "principioAttivo": "Delorazepam",
+      "nomiCommerciali": [
+        "EN 2 mg/1 mL"
+      ],
+      "categoria": "Sedazione & Dolore",
+      "accesso": "CVP / IM",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "2 mg (1 mL) puro EV molto lento oppure diluito in 10 mL SF 0.9% / SG 5%.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [],
+      "velocita": "EV molto lento in 2–5 minuti. Somministrabile anche IM profonda.",
+      "note": "Benzodiazepina a lunga emivita: monitorare sedazione prolungata e FR (antidoto: Flumazenil). Evitare guida/alcol.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d110",
+      "principioAttivo": "Efedrina",
+      "nomiCommerciali": [
+        "Efedrina cloridrato 25 mg/1 mL",
+        "30 mg/1 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Diluire 25–30 mg in 5–10 mL SF 0.9% (= 3–5 mg/mL) per boli titolati da 5–10 mg EV.",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%",
+        "Ringer Lattato"
+      ],
+      "diluentiIncompatibili": [
+        "Soluzioni alcaline",
+        "Tiopentale"
+      ],
+      "velocita": "Bolo lento titolato ogni 2–5 min su PA e FC.",
+      "note": "Simpaticomimetico indiretto per ipotensione acuta con bradicardia (es. post-anestesia/spinale). Causa tachicardia e tachifilassi.",
+      "fonte": "RCP AIFA"
+    },
+    {
+      "id": "d111",
+      "principioAttivo": "Isoprenalina (Isoproterenolo)",
+      "nomiCommerciali": [
+        "Isoprenalina cloridrato 0.2 mg/1 mL"
+      ],
+      "categoria": "Emergenza & CV",
+      "accesso": "Preferibile CVC",
+      "boloEV": "No",
+      "piccoliVolumi": "NO BOLO di routine. Pompa siringa/sacca: es. 1 mg (5 fiale) in 50 mL SG 5% (20 mcg/mL).",
+      "diluentiCompatibili": [
+        "SG 5%",
+        "SF 0.9%"
+      ],
+      "diluentiIncompatibili": [
+        "Sodio Bicarbonato",
+        "Aminofillina",
+        "Furosemide"
+      ],
+      "velocita": "0.5–5 mcg/min (fino a 10–20 mcg/min in BAV completo/torsione di punta refrattaria) sotto ECG continuo.",
+      "note": "Aumenta fortemente FC e consumo miocardico di O2: può scatenare ischemia e aritmie ventricolari. Proteggere dalla luce.",
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/min",
+        "unit": "mcg_min",
+        "mg": 1,
+        "ml": 50,
+        "dose": 2
+      }
+    },
+    {
+      "id": "d112",
+      "principioAttivo": "Octreotide",
+      "nomiCommerciali": [
+        "Sandostatina 0.1 mg/1 mL",
+        "0.5 mg/1 mL"
+      ],
+      "categoria": "Neuro / GI / Resp",
+      "accesso": "CVP o CVC",
+      "boloEV": "Sì (lento)",
+      "piccoliVolumi": "Emorragia varicosa: bolo 50 mcg in 10 mL SF (in 2–3 min), poi pompa 0.5 mg in 50 mL SF (10 mcg/mL).",
+      "diluentiCompatibili": [
+        "SF 0.9%",
+        "SG 5%"
+      ],
+      "diluentiIncompatibili": [
+        "Nutrizione parenterale (NPT)",
+        "Emulsioni lipidiche"
+      ],
+      "velocita": "Infusione continua 25–50 mcg/h (2.5–5 mL/h con 0.5 mg/50 mL).",
+      "note": "Conservare in frigo (2–8 °C). Monitorare glicemia (ipo/iperglicemia) e bradicardia.",
+      "fonte": "RCP AIFA",
+      "pompa": {
+        "label": "γ/h",
+        "unit": "mcg_h",
+        "mg": 0.5,
+        "ml": 50,
+        "dose": 50
+      }
     }
   ],
   "rubrica": {
@@ -4410,7 +5066,7 @@
             "id": "b023",
             "reparto": "CIC. Radiologia Notte",
             "categoria": "Radiologia",
-            "interno": "4522",
+            "interno": "2713",
             "esterno": "",
             "note": ""
           },

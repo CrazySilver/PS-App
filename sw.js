@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farmaci-pwa-v1.3.0';
+const CACHE_NAME = 'ps-hub-v0.13-beta';
 const ASSETS = [
   './',
   './index.html',
