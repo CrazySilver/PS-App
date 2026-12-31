@@ -586,7 +586,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v017beta';
+    const STORAGE_KEY = 'ps_hub_db_v018beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -693,7 +693,7 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.17-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.18-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -1093,7 +1093,7 @@
       }
     }
 
-    function applyModeNav() {
+        function applyModeNav() {
       const is118 = APP_MODE === '118';
       const navRub = document.getElementById('navRubrica');
       const navAlg = document.querySelector('.nav-btn[data-tab="algoritmi"]');
@@ -1102,9 +1102,20 @@
       if (navAlg) navAlg.classList.toggle('hidden', !is118);
       if (navProt) navProt.classList.toggle('hidden', !is118);
 
+      const emgChip = document.querySelector('#calcSubTabs .chip[data-calc="emg"]');
+      const gcsChip = document.querySelector('#calcSubTabs .chip[data-calc="gcs"]');
+      if (emgChip) emgChip.style.display = is118 ? '' : 'none';
+      if (gcsChip) gcsChip.style.display = is118 ? '' : 'none';
+
       const activeTab = document.querySelector('.tab-view.active')?.id || '';
       if (is118 && activeTab === 'tab-rubrica') switchTab('verifica');
       if (!is118 && (activeTab === 'tab-algoritmi' || activeTab === 'tab-protocolli')) switchTab('verifica');
+      if (!is118) {
+        const curCalc = document.querySelector('#calcSubTabs .chip.active')?.dataset.calc;
+        if (curCalc === 'emg' || curCalc === 'gcs') {
+          document.querySelector('#calcSubTabs .chip[data-calc="gamma"]')?.click();
+        }
+      }
     }
 
     function setMode(m) {
@@ -1112,6 +1123,7 @@
       safeStorage.set(MODE_KEY, APP_MODE);
       document.getElementById('modePS').classList.toggle('active', APP_MODE === 'ps');
       document.getElementById('mode118').classList.toggle('active', APP_MODE === '118');
+      applyModeNav();
       if (APP_MODE === '118') {
         activeRubricaId = 'esterni';
       } else {
@@ -1123,9 +1135,7 @@
       renderAlgoritmi();
       renderProtocolli();
       toast(APP_MODE === '118' ? 'Modalità 118 / Ambulanza attiva' : 'Modalità PS Interno attiva');
-    }
-
-    function calcEmg() {
+    }function calcEmg() {
       const kg = parseFloat(document.getElementById('emgKg').value) || 0;
       const box = document.getElementById('emgResults');
       if (!box) return;
