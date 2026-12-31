@@ -586,7 +586,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v016beta';
+    const STORAGE_KEY = 'ps_hub_db_v017beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -693,7 +693,7 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.16-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.17-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -1093,6 +1093,20 @@
       }
     }
 
+    function applyModeNav() {
+      const is118 = APP_MODE === '118';
+      const navRub = document.getElementById('navRubrica');
+      const navAlg = document.querySelector('.nav-btn[data-tab="algoritmi"]');
+      const navProt = document.querySelector('.nav-btn[data-tab="protocolli"]');
+      if (navRub) navRub.classList.toggle('hidden', is118);
+      if (navAlg) navAlg.classList.toggle('hidden', !is118);
+      if (navProt) navProt.classList.toggle('hidden', !is118);
+
+      const activeTab = document.querySelector('.tab-view.active')?.id || '';
+      if (is118 && activeTab === 'tab-rubrica') switchTab('verifica');
+      if (!is118 && (activeTab === 'tab-algoritmi' || activeTab === 'tab-protocolli')) switchTab('verifica');
+    }
+
     function setMode(m) {
       APP_MODE = (m === '118') ? '118' : 'ps';
       safeStorage.set(MODE_KEY, APP_MODE);
@@ -1192,7 +1206,7 @@
     document.getElementById('protSearch')?.addEventListener('input', renderProtocolli);
 
     // --- INIT ---
-    document.getElementById('navRubrica')?.classList.toggle('hidden', APP_MODE !== '118');
+    applyModeNav();
     setMode(APP_MODE); calcGamma(); calcDil(); calcGtt(); calcPeso(); calcEmg(); calcGcs();
     loadDatabase(false);
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
