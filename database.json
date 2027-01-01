@@ -1,5 +1,5 @@
 {
-  "version": "0.18-beta",
+  "version": "0.19-beta",
   "updatedAt": "2026-12-31",
   "disclaimer": "Strumento di supporto informativo basato su RCP AIFA, Stabilis e letteratura di riferimento. Non sostituisce il giudizio clinico, i protocolli aziendali né la verifica dell'RCP ufficiale aggiornato.",
   "compatibilita": [
@@ -2278,6 +2278,22 @@
       "miscela": "incompatibile",
       "note": "Precipitazione immediata.",
       "fonte": "Stabilis"
+    },
+    {
+      "id": "c149",
+      "farmacoA": "Rilaten",
+      "nomiA": [
+        "Rociverina",
+        "Rilaten"
+      ],
+      "farmacoB": "Butilscopolamina",
+      "nomiB": [
+        "Buscopan"
+      ],
+      "ysite": "nd",
+      "miscela": "variabile",
+      "note": "Associazione antispastica usata in prassi clinica, ma non sono disponibili dati robusti e certificati di compatibilità fisico-chimica in miscela/Y-site da RCP AIFA o Stabilis. Evitare la miscelazione in siringa/flacone e somministrare su vie separate o con lavaggio.",
+      "fonte": "RCP AIFA / Prassi clinica (dato non certificato)"
     }
   ],
   "diluizioni": [

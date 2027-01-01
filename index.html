@@ -75,8 +75,9 @@
       background: var(--glass-strong);
       border-bottom: 1px solid var(--border);
       padding: 12px 16px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px;
     }
+    .header-center { display: flex; justify-content: center; align-items: center; }
     .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
     .brand-icon {
       width: 36px; height: 36px; border-radius: 11px;
@@ -87,18 +88,30 @@
     .brand h1 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.15; }
     .brand small { display: block; font-size: 11px; color: var(--muted); }
     .mode-switch {
-      display: inline-flex; padding: 3px; border-radius: 999px;
-      background: rgba(0, 0, 0, 0.28); border: 1px solid var(--border);
+      display: inline-flex; padding: 4px; border-radius: 999px;
+      background: rgba(0, 0, 0, 0.34); border: 1px solid var(--border);
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
     }
-    [data-theme="light"] .mode-switch { background: rgba(0, 0, 0, 0.06); }
+    [data-theme="light"] .mode-switch { background: rgba(0, 0, 0, 0.08); }
     .mode-btn {
       border: none; background: transparent; color: var(--muted);
-      padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
-      cursor: pointer; letter-spacing: 0.02em;
+      padding: 8px 18px; border-radius: 999px; font-size: 14px; font-weight: 900;
+      cursor: pointer; letter-spacing: 0.04em; min-width: 64px;
+      transition: background 0.14s ease, color 0.14s ease, transform 0.08s ease;
     }
-    .mode-btn.active { background: var(--ok); color: #121212; }
+    .mode-btn:active { transform: scale(0.96); }
+    .mode-btn.active { background: var(--ok); color: #121212; box-shadow: 0 2px 10px rgba(0,0,0,0.28); }
     [data-theme="light"] .mode-btn.active { color: #ffffff; }
-    .header-actions { display: flex; align-items: center; gap: 7px; }
+    .header-actions { display: flex; align-items: center; justify-content: flex-end; gap: 7px; }
+    .swatch-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .swatch-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 12px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--glass); color: var(--text);
+      font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .swatch-btn.active { border-color: var(--text); box-shadow: 0 0 0 2px var(--ok); }
+    .swatch-dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.35); }
     .dose-row {
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
       padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 13px;
@@ -315,11 +328,13 @@
         <small id="headerStats">Caricamento database...</small>
       </div>
     </div>
-    <div class="header-actions">
+    <div class="header-center">
       <div class="mode-switch" role="group" aria-label="Modalità operativa">
         <button type="button" class="mode-btn active" id="modePS" onclick="setMode('ps')">PS</button>
         <button type="button" class="mode-btn" id="mode118" onclick="setMode('118')">118</button>
       </div>
+    </div>
+    <div class="header-actions">
       <button class="icon-btn" id="themeToggle">Chiaro</button>
     </div>
   </header>
@@ -566,6 +581,12 @@
       </div>
 
       <div class="card">
+        <h3>Colori evidenziati (Fluo)</h3>
+        <p class="muted">Personalizza il colore di evidenziazione (switch attivo, numeri rapidi, badge compatibili e risultati).</p>
+        <div class="swatch-grid" id="accentSwatches"></div>
+      </div>
+
+      <div class="card">
         <h3>Reset dati locali</h3>
         <p class="muted">Ripristina il database originale rimuovendo eventuali modifiche locali.</p>
         <button class="btn sm danger" id="resetDbBtn">Ripristina database originale</button>
@@ -586,7 +607,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v018beta';
+    const STORAGE_KEY = 'ps_hub_db_v019beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -637,11 +658,47 @@
       document.body.removeChild(ta);
     }
 
+    const ACCENT_KEY = 'ps_hub_accent_v1';
+    const ACCENTS = [
+      { id: 'sky', label: 'Azzurro', dark: '#56b4e9', light: '#005f99', bgDark: 'rgba(86, 180, 233, 0.20)', bgLight: 'rgba(0, 114, 178, 0.14)' },
+      { id: 'lime', label: 'Lime Fluo', dark: '#a3ff12', light: '#4d7c0f', bgDark: 'rgba(163, 255, 18, 0.18)', bgLight: 'rgba(101, 163, 13, 0.16)' },
+      { id: 'cyan', label: 'Cyan Fluo', dark: '#00f5d4', light: '#0e7490', bgDark: 'rgba(0, 245, 212, 0.18)', bgLight: 'rgba(8, 145, 178, 0.15)' },
+      { id: 'pink', label: 'Rosa Fluo', dark: '#ff4ecd', light: '#be185d', bgDark: 'rgba(255, 78, 205, 0.18)', bgLight: 'rgba(219, 39, 119, 0.15)' },
+      { id: 'amber', label: 'Giallo Fluo', dark: '#ffe600', light: '#a16207', bgDark: 'rgba(255, 230, 0, 0.18)', bgLight: 'rgba(202, 138, 4, 0.18)' },
+      { id: 'orange', label: 'Arancio Fluo', dark: '#ff7f4d', light: '#c2410c', bgDark: 'rgba(255, 127, 77, 0.20)', bgLight: 'rgba(234, 88, 12, 0.15)' },
+      { id: 'violet', label: 'Viola Fluo', dark: '#b565ff', light: '#6d28d9', bgDark: 'rgba(181, 101, 255, 0.18)', bgLight: 'rgba(124, 58, 237, 0.15)' }
+    ];
+
+    function applyAccent(accentId) {
+      const acc = ACCENTS.find(a => a.id === accentId) || ACCENTS[0];
+      safeStorage.set(ACCENT_KEY, acc.id);
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      const col = isLight ? acc.light : acc.dark;
+      const bg = isLight ? acc.bgLight : acc.bgDark;
+      document.documentElement.style.setProperty('--ok', col);
+      document.documentElement.style.setProperty('--ok-bg', bg);
+      document.querySelectorAll('#accentSwatches .swatch-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.aid === acc.id);
+      });
+    }
+
+    function buildAccentSwatches() {
+      const box = document.getElementById('accentSwatches');
+      if (!box) return;
+      const cur = safeStorage.get(ACCENT_KEY) || 'sky';
+      box.innerHTML = ACCENTS.map(a => `
+        <button type="button" class="swatch-btn ${a.id === cur ? 'active' : ''}" data-aid="${a.id}" onclick="applyAccent('${a.id}'); toast('Colore: ${a.label}');">
+          <span class="swatch-dot" style="background:${a.dark};"></span>${a.label}
+        </button>
+      `).join('');
+    }
+
     // --- THEME ---
     function applyTheme(t) {
       document.documentElement.setAttribute('data-theme', t);
       document.getElementById('themeToggle').textContent = t === 'dark' ? 'Chiaro' : 'Scuro';
       safeStorage.set(THEME_KEY, t);
+      applyAccent(safeStorage.get(ACCENT_KEY) || 'sky');
     }
     applyTheme(safeStorage.get(THEME_KEY) || 'dark');
     document.getElementById('themeToggle').onclick = () => {
@@ -693,7 +750,7 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.18-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.19-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -1215,6 +1272,8 @@
     document.getElementById('algSearch')?.addEventListener('input', renderAlgoritmi);
     document.getElementById('protSearch')?.addEventListener('input', renderProtocolli);
 
+    buildAccentSwatches();
+    applyAccent(safeStorage.get(ACCENT_KEY) || 'sky');
     // --- INIT ---
     applyModeNav();
     setMode(APP_MODE); calcGamma(); calcDil(); calcGtt(); calcPeso(); calcEmg(); calcGcs();
