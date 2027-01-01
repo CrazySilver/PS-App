@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ps-hub-v0.23-beta';
+const CACHE_NAME = 'ps-hub-v0.24-beta';
 const ASSETS = [
   './',
   './index.html',

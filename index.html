@@ -332,6 +332,32 @@
       user-select: none;
     }
     .app-footer .footer-ver { color: var(--ok); font-weight: 700; }
+
+    .exp-card details { margin-top: 8px; }
+    .exp-card summary {
+      cursor: pointer; list-style: none; user-select: none;
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; font-weight: 700; color: var(--ok);
+      padding: 4px 0;
+    }
+    .exp-card summary::-webkit-details-marker { display: none; }
+    .exp-card summary::after { content: '▾'; font-size: 12px; transition: transform 0.15s ease; }
+    .exp-card details[open] summary::after { transform: rotate(180deg); }
+    .exp-steps {
+      margin: 6px 0 8px; padding-left: 18px;
+      font-size: 13px; line-height: 1.5; color: var(--text);
+    }
+    .exp-steps li { margin-bottom: 4px; }
+    .exp-alert {
+      margin: 8px 0 4px; padding: 9px 11px; border-radius: 11px;
+      font-size: 12.5px; line-height: 1.4;
+      background: var(--bad-bg); border: 1px solid rgba(255, 127, 77, 0.45);
+    }
+    .exp-avoid {
+      margin: 6px 0 4px; padding: 9px 11px; border-radius: 11px;
+      font-size: 12.5px; line-height: 1.4;
+      background: var(--warn-bg); border: 1px dashed rgba(240, 228, 66, 0.45);
+    }
   </style>
 </head>
 <body>
@@ -608,7 +634,7 @@
       </div>
     </section>
     <footer class="app-footer">
-      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.23-beta</span> · Curato da Luigi Russo</div>
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.24-beta</span> · Curato da Luigi Russo</div>
       <div>Supporto informativo — verifica sempre RCP e protocolli</div>
     </footer>
   </main>
@@ -626,7 +652,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v023beta';
+    const STORAGE_KEY = 'ps_hub_db_v024beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -768,7 +794,7 @@
     }
 
     function hydrateUI() {
-      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.23-beta');
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.24-beta');
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -799,7 +825,7 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.23-beta');
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.24-beta');
         }
       }
     }
@@ -1254,46 +1280,60 @@
     }
     ['gcsE','gcsV','gcsM'].forEach(id => document.getElementById(id).addEventListener('change', calcGcs));
 
+    function renderTwoLevelCard(item) {
+      const steps = Array.isArray(item.step) ? item.step : [];
+      const hasDetails = steps.length || item.evitare || item.redFlag;
+      return `
+        <div class="card exp-card">
+          <div class="row" style="justify-content:space-between; align-items:flex-start; gap:8px;">
+            <div style="min-width:0; flex:1;">
+              <div class="pair-title">${esc(item.titolo || '')}</div>
+              <div class="pair-sub">${esc(item.categoria || '')}${item.codice ? ' · ' + esc(item.codice) : ''}</div>
+            </div>
+            ${Array.isArray(item.modalita) ? `<div class="row" style="gap:4px; flex-shrink:0;">${item.modalita.map(m => `<span class="badge b-nd">${esc(m)}</span>`).join('')}</div>` : ''}
+          </div>
+          <div class="note-text" style="margin-top:4px;">${esc(item.sintesi || '')}</div>
+          ${hasDetails ? `
+            <details>
+              <summary>Dettagli operativi</summary>
+              ${steps.length ? `<ul class="exp-steps">${steps.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+              ${item.evitare ? `<div class="exp-avoid"><strong>Da evitare:</strong> ${esc(item.evitare)}</div>` : ''}
+              ${item.redFlag ? `<div class="exp-alert"><strong>Attenzione:</strong> ${esc(item.redFlag)}</div>` : ''}
+            </details>
+          ` : ''}
+          ${item.fonte ? `<div class="source-text" style="margin-top:6px;">Fonte: ${esc(item.fonte)}</div>` : ''}
+        </div>
+      `;
+    }
+
     function renderAlgoritmi() {
       const list = Array.isArray(DB.algoritmi) ? DB.algoritmi : [];
       const q = norm(document.getElementById('algSearch')?.value || '');
-      const filtered = list.filter(a => !q || [a.titolo, a.categoria, a.sintesi].map(norm).some(x => x.includes(q)));
+      const filtered = list.filter(a => !q || [a.titolo, a.categoria, a.sintesi, ...(a.step||[])].map(norm).some(x => x.includes(q)));
       const cnt = document.getElementById('algCount');
       const box = document.getElementById('algResults');
-      if (cnt) cnt.textContent = list.length ? `${filtered.length} algoritmi` : 'Sezione pronta — in attesa dei tuoi algoritmi';
+      if (cnt) cnt.textContent = list.length ? `${filtered.length} algoritmi disponibili` : 'Sezione pronta — in attesa dei tuoi algoritmi';
       if (!box) return;
       if (!filtered.length) {
-        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun algoritmo caricato</strong><br>Passami i tuoi algoritmi e li integrerò in <code>database.json</code> (compatibili con modalità PS e 118).</div></div>`;
+        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun algoritmo trovato</strong><br>Prova con un altro termine di ricerca.</div></div>`;
         return;
       }
-      box.innerHTML = filtered.map(a => `
-        <div class="card">
-          <div class="pair-title">${esc(a.titolo || '')}</div>
-          <div class="pair-sub">${esc(a.categoria || '')}</div>
-          <div class="note-text">${esc(a.sintesi || '')}</div>
-        </div>
-      `).join('');
+      box.innerHTML = filtered.map(renderTwoLevelCard).join('');
     }
 
     function renderProtocolli() {
       const list = Array.isArray(DB.protocolli) ? DB.protocolli : [];
       const q = norm(document.getElementById('protSearch')?.value || '');
-      const filtered = list.filter(p => !q || [p.titolo, p.categoria, p.sintesi].map(norm).some(x => x.includes(q)));
+      const filtered = list.filter(p => !q || [p.titolo, p.categoria, p.codice, p.sintesi, ...(p.step||[])].map(norm).some(x => x.includes(q)));
       const cnt = document.getElementById('protCount');
       const box = document.getElementById('protResults');
-      if (cnt) cnt.textContent = list.length ? `${filtered.length} protocolli` : 'Sezione pronta — in attesa dei tuoi protocolli';
+      if (cnt) cnt.textContent = list.length ? `${filtered.length} protocolli disponibili` : 'Sezione pronta — in attesa dei tuoi protocolli';
       if (!box) return;
       if (!filtered.length) {
-        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun protocollo caricato</strong><br>Passami i tuoi protocolli e li integrerò in <code>database.json</code> (compatibili con modalità PS e 118).</div></div>`;
+        box.innerHTML = `<div class="card"><div class="placeholder-box"><strong>Nessun protocollo trovato</strong><br>Prova con un altro termine di ricerca.</div></div>`;
         return;
       }
-      box.innerHTML = filtered.map(p => `
-        <div class="card">
-          <div class="pair-title">${esc(p.titolo || '')}</div>
-          <div class="pair-sub">${esc(p.categoria || '')}</div>
-          <div class="note-text">${esc(p.sintesi || '')}</div>
-        </div>
-      `).join('');
+      box.innerHTML = filtered.map(renderTwoLevelCard).join('');
     }
 
     document.getElementById('algSearch')?.addEventListener('input', renderAlgoritmi);
