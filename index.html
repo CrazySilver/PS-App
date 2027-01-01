@@ -21,8 +21,8 @@
       --primary-ink: #121212;
       --primary-bg: rgba(255, 255, 255, 0.10);
       --pill-bg: rgba(255, 255, 255, 0.08);
-      --ok: #56b4e9;
-      --ok-bg: rgba(86, 180, 233, 0.20);
+      --ok: #ffe600;
+      --ok-bg: rgba(255, 230, 0, 0.18);
       --warn: #f0e442;
       --warn-bg: rgba(240, 228, 66, 0.18);
       --bad: #ff7f4d;
@@ -45,8 +45,8 @@
       --primary-ink: #ffffff;
       --primary-bg: rgba(24, 24, 27, 0.08);
       --pill-bg: rgba(24, 24, 27, 0.06);
-      --ok: #005f99;
-      --ok-bg: rgba(0, 114, 178, 0.14);
+      --ok: #a16207;
+      --ok-bg: rgba(202, 138, 4, 0.18);
       --warn: #8a5a00;
       --warn-bg: rgba(230, 159, 0, 0.20);
       --bad: #b03a00;
@@ -297,7 +297,8 @@
       font-size: 13px; font-weight: 700; letter-spacing: 0.01em;
       position: relative; text-align: center;
     }
-    .nav-btn.active { background: var(--primary); color: var(--primary-ink); }
+    .nav-btn.active { background: var(--ok); color: #121212; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25); }
+    [data-theme="light"] .nav-btn.active { background: var(--ok); color: #ffffff; }
     .nav-btn.hidden { display: none; }
     .dev-dot {
       position: absolute; top: 6px; right: 10px; width: 6px; height: 6px;
@@ -362,6 +363,7 @@
           <button class="chip" data-filter="compatibile">Compatibili</button>
           <button class="chip" data-filter="variabile">Variabili</button>
           <button class="chip" data-filter="incompatibile">Incompatibili</button>
+          <button type="button" class="chip" id="clearCompatBtn">Pulisci</button>
         </div>
       </div>
       <div id="compatResults"></div>
@@ -607,7 +609,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v019beta';
+    const STORAGE_KEY = 'ps_hub_db_v021beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -685,7 +687,7 @@
     function buildAccentSwatches() {
       const box = document.getElementById('accentSwatches');
       if (!box) return;
-      const cur = safeStorage.get(ACCENT_KEY) || 'sky';
+      const cur = safeStorage.get(ACCENT_KEY) || 'amber';
       box.innerHTML = ACCENTS.map(a => `
         <button type="button" class="swatch-btn ${a.id === cur ? 'active' : ''}" data-aid="${a.id}" onclick="applyAccent('${a.id}'); toast('Colore: ${a.label}');">
           <span class="swatch-dot" style="background:${a.dark};"></span>${a.label}
@@ -698,7 +700,7 @@
       document.documentElement.setAttribute('data-theme', t);
       document.getElementById('themeToggle').textContent = t === 'dark' ? 'Chiaro' : 'Scuro';
       safeStorage.set(THEME_KEY, t);
-      applyAccent(safeStorage.get(ACCENT_KEY) || 'sky');
+      applyAccent(safeStorage.get(ACCENT_KEY) || 'amber');
     }
     applyTheme(safeStorage.get(THEME_KEY) || 'dark');
     document.getElementById('themeToggle').onclick = () => {
@@ -750,7 +752,7 @@
 
     function hydrateUI() {
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.19-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.21-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -871,6 +873,15 @@
     }
     document.getElementById('drugA').addEventListener('input', renderCompat);
     document.getElementById('drugB').addEventListener('input', renderCompat);
+    document.getElementById('clearCompatBtn')?.addEventListener('click', () => {
+      document.getElementById('drugA').value = '';
+      document.getElementById('drugB').value = '';
+      compatFilter = 'all';
+      document.querySelectorAll('#compatFilters .chip[data-filter]').forEach(x => x.classList.remove('active'));
+      document.querySelector('#compatFilters .chip[data-filter="all"]')?.classList.add('active');
+      renderCompat();
+      toast('Ricerca pulita');
+    });
     document.querySelectorAll('#compatFilters .chip[data-filter]').forEach(ch => {
       ch.onclick = () => {
         document.querySelectorAll('#compatFilters .chip[data-filter]').forEach(x => x.classList.remove('active'));
@@ -1273,7 +1284,7 @@
     document.getElementById('protSearch')?.addEventListener('input', renderProtocolli);
 
     buildAccentSwatches();
-    applyAccent(safeStorage.get(ACCENT_KEY) || 'sky');
+    applyAccent(safeStorage.get(ACCENT_KEY) || 'amber');
     // --- INIT ---
     applyModeNav();
     setMode(APP_MODE); calcGamma(); calcDil(); calcGtt(); calcPeso(); calcEmg(); calcGcs();
