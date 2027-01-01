@@ -358,6 +358,13 @@
       font-size: 12.5px; line-height: 1.4;
       background: var(--warn-bg); border: 1px dashed rgba(240, 228, 66, 0.45);
     }
+
+    .pdf-ref {
+      margin-top: 8px; display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;
+      padding: 6px 10px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--pill-bg); font-size: 11.5px; color: var(--text); cursor: pointer;
+    }
+    .pdf-ref strong { color: var(--ok); }
   </style>
 </head>
 <body>
@@ -634,7 +641,7 @@
       </div>
     </section>
     <footer class="app-footer">
-      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.24-beta</span> · Curato da Luigi Russo</div>
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.25-beta</span> · Curato da Luigi Russo</div>
       <div>Supporto informativo — verifica sempre RCP e protocolli</div>
     </footer>
   </main>
@@ -652,7 +659,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v024beta';
+    const STORAGE_KEY = 'ps_hub_db_v025beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -677,6 +684,18 @@
       toast._t = setTimeout(() => t.classList.remove('show'), 2200);
     }
 
+
+    function fmtBold(s) {
+      return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    }
+    function openPdfRef(fileName) {
+      const dir = (DB && DB.riferimentiPdfDir) ? DB.riferimentiPdfDir : './docs/';
+      const cleanDir = dir.endsWith('/') ? dir : dir + '/';
+      const target = cleanDir + encodeURIComponent(fileName);
+      copyText(fileName);
+      try { window.open(target, '_blank', 'noopener'); } catch {}
+    }
+    
     function esc(s) {
       return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
@@ -794,7 +813,7 @@
     }
 
     function hydrateUI() {
-      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.24-beta');
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.25-beta');
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -803,6 +822,7 @@
       renderRubrica();
       renderAlgoritmi();
       renderProtocolli();
+      applyModeNav();
     }
 
     async function loadDatabase(forceRemote = false) {
@@ -825,7 +845,7 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.24-beta');
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.25-beta');
         }
       }
     }
@@ -1282,7 +1302,8 @@
 
     function renderTwoLevelCard(item) {
       const steps = Array.isArray(item.step) ? item.step : [];
-      const hasDetails = steps.length || item.evitare || item.redFlag;
+      const hasDetails = steps.length || item.evitare || item.redFlag || item.pdfRef;
+      const pdf = item.pdfRef;
       return `
         <div class="card exp-card">
           <div class="row" style="justify-content:space-between; align-items:flex-start; gap:8px;">
@@ -1292,13 +1313,19 @@
             </div>
             ${Array.isArray(item.modalita) ? `<div class="row" style="gap:4px; flex-shrink:0;">${item.modalita.map(m => `<span class="badge b-nd">${esc(m)}</span>`).join('')}</div>` : ''}
           </div>
-          <div class="note-text" style="margin-top:4px;">${esc(item.sintesi || '')}</div>
+          <div class="note-text" style="margin-top:4px;">${fmtBold(item.sintesi || '')}</div>
           ${hasDetails ? `
             <details>
               <summary>Dettagli operativi</summary>
-              ${steps.length ? `<ul class="exp-steps">${steps.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
-              ${item.evitare ? `<div class="exp-avoid"><strong>Da evitare:</strong> ${esc(item.evitare)}</div>` : ''}
-              ${item.redFlag ? `<div class="exp-alert"><strong>Attenzione:</strong> ${esc(item.redFlag)}</div>` : ''}
+              ${steps.length ? `<ul class="exp-steps">${steps.map(s => `<li>${fmtBold(s)}</li>`).join('')}</ul>` : ''}
+              ${item.evitare ? `<div class="exp-avoid"><strong>Da evitare:</strong> ${fmtBold(item.evitare)}</div>` : ''}
+              ${item.redFlag ? `<div class="exp-alert"><strong>Attenzione:</strong> ${fmtBold(item.redFlag)}</div>` : ''}
+              ${pdf && pdf.file ? `
+                <button type="button" class="pdf-ref" onclick="openPdfRef('${esc(pdf.file)}')">
+                  <span>PDF di riferimento:</span><strong>${esc(pdf.label || pdf.file)}</strong>
+                </button>
+                ${pdf.nota ? `<div class="source-text" style="margin-top:4px;">${esc(pdf.nota)}</div>` : ''}
+              ` : ''}
             </details>
           ` : ''}
           ${item.fonte ? `<div class="source-text" style="margin-top:6px;">Fonte: ${esc(item.fonte)}</div>` : ''}

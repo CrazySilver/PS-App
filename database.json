@@ -1,5 +1,5 @@
 {
-  "version": "0.24-beta",
+  "version": "0.25-beta",
   "updatedAt": "2027-01-01",
   "disclaimer": "Strumento di supporto informativo basato su RCP AIFA, Stabilis e letteratura di riferimento. Non sostituisce il giudizio clinico, i protocolli aziendali né la verifica dell'RCP ufficiale aggiornato.",
   "compatibilita": [
@@ -5835,248 +5835,187 @@
       ]
     }
   },
-  "algoritmi": [
-    {
-      "id": "al001",
-      "titolo": "Flowchart Stroke (P INTERAZ 01 + IU_S044)",
-      "categoria": "Neurologia",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "sintesi": "Percorso decisionale rapido in base a finestra temporale, sospetto emorragico e mRS pre-stroke.",
-      "step": [
-        "Fase 1–2 (CO): sospetto CPSS → invio MSI (MSA se parametri instabili/supporto ventilatorio/dubbio).",
-        "Fase 3 (Sul posto): conferma deficit, orario esordio, mRS pre-stroke, terapie antitrombotiche.",
-        "Sospetto emorragico → SEMPRE Borgo Trento (codice rosso).",
-        "Arrivo < 4h30 (+ risveglio + 1ª crisi in non epilettico) → codice rosso a 1 delle 4 Stroke Unit (BT, Legnago, Peschiera, Negrar).",
-        "Arrivo > 4h30 e < 6h00 → codice rosso a Borgo Trento (3° livello / trombectomia).",
-        "Arrivo > 6h00 o non candidabile (demenza, neoplasia avanzata, mRS > 3) → ospedale territoriale di competenza.",
-        "TIA → stessi criteri dello stroke anche se in risoluzione."
-      ],
-      "fonte": "P INTERAZ 01 Rev. 6 + Agg. IU_S044 (24/05/2023)"
-    },
-    {
-      "id": "al002",
-      "titolo": "Algoritmo Arresto Cardiaco Adulto (ALS)",
-      "categoria": "Emergenza / RCP",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "sintesi": "Non responsivo + no respiro normale → RCP 30:2 → Analisi ritmo (FV/TVsp vs PEA/Asistolia) → ROSC.",
-      "step": [
-        "1. Non responsivo e non respira normalmente → chiamare team rianimazione.",
-        "2. RCP 30:2 + collegare defibrillatore/monitor (interruzioni minime).",
-        "3. Valutare ritmo:",
-        "   • Defibrillabile (FV/TV senza polso): 1 Shock → RCP 2 min (amiodarone dopo 3° shock).",
-        "   • Non defibrillabile (PEA/Asistolia): RCP 2 min immediata.",
-        "4. Adrenalina ogni 3–5 min + accesso EV/IO + O2 + capnografia.",
-        "5. Trattare cause reversibili (4I / 4T) e considerare eco, compressore meccanico, PCI, eCPR.",
-        "6. ROSC → ABCDE, SpO2 94–98%, PaCO2 normale, ECG 12 derivazioni, temperatura."
-      ],
-      "fonte": "IU 304015 110 Rev. 1 (07/03/2022)"
-    },
-    {
-      "id": "al003",
-      "titolo": "Algoritmo Arresto Cardiaco da Trauma",
-      "categoria": "Trauma / Emergenza",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "sintesi": "Se cause non traumatiche improbabili: trattare simultaneamente cause reversibili mentre si continua ALS.",
-      "step": [
-        "Considerare cause non traumatiche → se probabili seguire algoritmo universale ALS.",
-        "Se improbabili, affrontare simultaneamente le cause reversibili (Ipossia, PNX iperteso, Tamponamento cardiaco, Ipovolemia):",
-        "1. Controllare emorragie esterne catastrofiche.",
-        "2. Controllare vie aeree e massimizzare ossigenazione.",
-        "3. Decompressione polmonare bilaterale.",
-        "4. Decomprimere tamponamento cardiaco.",
-        "5. Controllo chirurgico emorragia / clampaggio prossimale aortico.",
-        "6. Protocollo trasfusione massiva e fluidoterapia.",
-        "Se <10 min, competenza, equipaggiamento e ambiente idonei → considerare toracotomia rianimatoria.",
-        "Pre-ospedale: solo interventi salvavita + trasporto appropriato. Intra-ospedale: Damage Control."
-      ],
-      "fonte": "IU 304015 110 Rev. 1 (07/03/2022)"
-    },
-    {
-      "id": "al004",
-      "titolo": "Schema METHANE (Incidente Maggiore)",
-      "categoria": "Grandi Emergenze",
-      "modalita": [
-        "118"
-      ],
-      "sintesi": "Sequenza standard di comunicazione alla CO al primo arrivo su Incidente Maggiore.",
-      "step": [
-        "M — Incidente Maggiore (dichiarazione stato).",
-        "E — Esatta localizzazione dell'evento.",
-        "T — Tipo di incidente.",
-        "H(R) — Hazard / Rischi presenti o potenziali.",
-        "A — Accesso al luogo dell'evento.",
-        "N — Numero e gravità dei feriti.",
-        "E — Esigenze (mezzi, VVF, FFOO, PMA)."
-      ],
-      "fonte": "IU 304015 111 Rev. 2 (08/02/2023)"
-    }
-  ],
+  "algoritmi": [],
   "protocolli": [
     {
       "id": "pr001",
       "titolo": "Sospetto Stroke (Rete Verona)",
       "codice": "P INTERAZ 01 + Agg. IU_S044",
-      "categoria": "Neurologia / Tempo-dipendente",
+      "categoria": "Neurologia",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "<4h30 / risveglio / 1ª crisi: codice rosso verso 1 delle 4 Stroke Unit. 4h30–6h: Borgo Trento. >6h o mRS>3: ospedale territoriale. Sospetto emorragico: sempre Borgo Trento.",
+      "pdfRef": {
+        "file": "P INTERAZ  01 STROKE.pdf",
+        "label": "P INTERAZ 01 STROKE.pdf",
+        "nota": "Agg. IU_S044 del 24/05/2023 (file .odt)"
+      },
+      "sintesi": "**<4h30 / risveglio / 1ª crisi**: codice rosso → 1 delle 4 **Stroke Unit**. **4h30–6h**: **Borgo Trento**. **>6h o mRS>3**: **ospedale territoriale**. **Emorragico**: **sempre Borgo Trento**.",
       "step": [
-        "Rilevare ora esordio sintomi (al risveglio = addormentamento; non testimoniato = ultima volta visto sano).",
-        "Eseguire ABCDE, PA, FC, FR, SpO2, glicemia capillare, GCS, CPSS e mRS pre-stroke (annotare in Note).",
-        "Raccogliere terapie in atto, in particolare antipertensivi e antitrombotici (antiaggreganti, warfarin, eparina, NAO).",
-        "Destinazione (Agg. IU_S044 del 24/05/2023):",
-        "• < 4h30 + 1ª crisi epilettica in non epilettico + sintomi al risveglio → codice rosso verso una delle 4 Stroke Unit provinciali (Borgo Trento, Legnago, Peschiera, Negrar).",
-        "• > 4h30 e < 6h00 → codice rosso verso Stroke Unit 3° livello Borgo Trento (trombectomia).",
-        "• > 6h00 o non candidabile (demenza, neoplasia avanzata, mRS > 3) → ospedale di competenza territoriale anche non sede di Stroke Unit.",
-        "• I TIA seguono gli stessi criteri di ospedalizzazione dello stroke anche se in risoluzione.",
-        "• Sospetto clinico emorragico → ospedalizzazione sempre su Borgo Trento."
+        "**Tempo esordio**: risveglio = addormentamento; non testimoniato = ultima volta visto sano.",
+        "**Valutazione**: **ABCDE**, PA, FC, FR, SpO2, **glicemia**, **GCS**, **CPSS**, **mRS pre-stroke**.",
+        "**Terapie**: antipertensivi e **antitrombotici** (antiaggreganti, warfarin, eparina, **NAO**).",
+        "**< 4h30** + 1ª crisi in non epilettico + risveglio → **codice 3** verso **4 Stroke Unit** (Borgo Trento, Legnago, Peschiera, Negrar).",
+        "**> 4h30 e < 6h00** → **codice 3** verso **Borgo Trento** (3° liv. / trombectomia).",
+        "**> 6h00 o non candidabile** (demenza, neoplasia avanzata, **mRS > 3**) → **ospedale territoriale**.",
+        "**TIA** → stessi criteri dello stroke anche se in risoluzione.",
+        "**Sospetto emorragico** → **sempre Borgo Trento**."
       ],
-      "evitare": "Ipotensivi rapidi, soluzioni glucosate (salvo ipoglicemia), sedativi non necessari, eccesso di liquidi, glucocorticoidi, BDZ per crisi convulsiva singola.",
-      "redFlag": "Sospetto evento emorragico → sempre Borgo Trento. Verificare se il paziente rientra nei criteri di esclusione (demenza, neoplasia avanzata, mRS > 3).",
-      "fonte": "P INTERAZ 01 Rev. 6 (30/07/2018) + Agg. IU_S044 (24/05/2023, Dr. Valerio / Inf. M. Manzini)"
+      "evitare": "**Ipotensivi rapidi**, **glucosate** (salvo ipoglicemia), sedativi non necessari, eccesso liquidi, **glucocorticoidi**, **BDZ** in crisi singola.",
+      "redFlag": "**Sospetto emorragico → sempre Borgo Trento**. Verificare **mRS > 3** e criteri di esclusione.",
+      "fonte": "P INTERAZ 01 Rev. 6 (30/07/2018) + Agg. IU_S044 (24/05/2023)"
     },
     {
       "id": "pr002",
-      "titolo": "Gestione del paziente con convulsioni",
+      "titolo": "Convulsioni",
       "codice": "IU 304015 115",
       "categoria": "Neurologia",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "In corso: proteggere da traumi, non immobilizzare, nulla in bocca. Post-critico: posizione di sicurezza, ABCDE, parametri vitali, glicemia, GCS, anamnesi testimoni.",
+      "pdfRef": {
+        "file": "IU_115 Gestione del paziente con convulsioni.pdf",
+        "label": "IU_115 Gestione del paziente con convulsioni.pdf"
+      },
+      "sintesi": "**In corso**: proteggere, **no contenzione**, **nulla in bocca**. **Post-critico**: **posizione di sicurezza**, **ABCDE**, parametri, **glicemia**, **GCS**.",
       "step": [
-        "Crisi in corso: sdraiare a terra, liberare lo spazio attorno per evitare traumi, allentare indumenti stretti.",
-        "NON tentare di immobilizzare a forza il paziente e NON mettere nulla in bocca.",
-        "Al termine della fase tonico-clonica porre in posizione laterale di sicurezza e proteggere dall'inalazione di secrezioni.",
-        "Fase post-critica: valutazione ABCDE e monitoraggio continuo di FC, PA, SpO2, glicemia, temperatura, GCS e sua evoluzione (valutare O2).",
-        "Anamnesi: testimoni, modalità, durata, fattori scatenanti, epilessia nota o primo episodio, terapia assunta.",
-        "Solo con mezzo MSA: il medico dopo valutazione ABCD valuta la terapia farmacologica appropriata."
+        "**Crisi in corso**: sdraiare, liberare spazio, allentare abiti stretti.",
+        "**NO** immobilizzazione forzata · **NO** oggetti in bocca.",
+        "**Fine crisi**: **posizione di sicurezza** e protezione secrezioni.",
+        "**Post-critico**: **ABCDE**, FC, PA, SpO2, **glicemia**, T°, **GCS** (valutare **O2**).",
+        "**Anamnesi**: testimoni, durata, epilessia nota / 1° episodio, terapie.",
+        "**MSA**: eventuale farmaco solo dopo **ABCD** del medico."
       ],
-      "evitare": "Immobilizzazione forzata e inserimento di oggetti in bocca durante la crisi.",
-      "redFlag": "Prima crisi epilettica in paziente non epilettico → valutare percorso Stroke (Agg. IU_S044).",
-      "fonte": "IU 304015 115 Rev. 1 (09/03/2022) — SUEM 118 Verona"
+      "evitare": "**Contenzione forzata** e **inserimento oggetti in bocca**.",
+      "redFlag": "**1ª crisi in non epilettico** → valutare percorso **Stroke** (Agg. IU_S044).",
+      "fonte": "IU 304015 115 Rev. 1 (09/03/2022)"
     },
     {
       "id": "pr003",
-      "titolo": "Gestione perdita di coscienza",
+      "titolo": "Perdita di coscienza",
       "codice": "IU 304015 116",
       "categoria": "Emergenza",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "Distinguere ripresa di coscienza vs incosciente. Se non risponde e non respira normalmente: chiama 118/112, RCP 30:2 e DAE appena disponibile.",
+      "pdfRef": {
+        "file": "IU_116 Gestione del paziente con perdita di coscienza.pdf",
+        "label": "IU_116 Gestione del paziente con perdita di coscienza.pdf"
+      },
+      "sintesi": "**Coscienza ripresa**: supino + parametri/glicemia. **Non risponde e no respiro normale**: **118/112**, **RCP 30:2**, **DAE**.",
       "step": [
-        "Paziente che ha ripreso conoscenza: mantenere posizione supina.",
-        "Anamnesi: circostanze/testimoni (eventuali traumi da caduta), prodromi (capogiri, nausea, sudorazione, dolore), amnesia, durata, stato al risveglio, ricorrenza, patologie e farmaci.",
-        "Valutare subito PA, FC, FR, SpO2, orientamento spazio-temporale e glicemia.",
-        "Paziente ancora incosciente: verificare risposta e respiro normale; se assenti avviare subito chiamata 118/112, RCP 30:2 e DAE appena disponibile."
+        "**Ripresa coscienza**: posizione **supina**.",
+        "**Anamnesi**: circostanze/traumi, prodromi, amnesia, durata, ricorrenza, farmaci.",
+        "**Parametri**: PA, FC, FR, SpO2, orientamento, **glicemia**.",
+        "**Incosciente senza respiro normale**: **118/112** → **RCP 30:2** → **DAE**."
       ],
       "evitare": "",
-      "redFlag": "Non risponde e non respira normalmente → avviare immediatamente protocollo arresto cardiaco (RCP 30:2 + DAE).",
-      "fonte": "IU 304015 116 Rev. 1 (09/03/2022) — SUEM 118 Verona"
+      "redFlag": "**Non risponde e no respiro normale** → **RCP 30:2 + DAE** immediato.",
+      "fonte": "IU 304015 116 Rev. 1 (09/03/2022)"
     },
     {
       "id": "pr004",
-      "titolo": "Paziente violento-psichiatrico e REMS",
+      "titolo": "Paziente violento-psichiatrico / REMS",
       "codice": "IU 304015 114",
-      "categoria": "Psichiatria / Legale",
+      "categoria": "Psichiatria",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "Sicurezza prima di tutto: contenzione fisica di competenza FFOO (sanitari solo come salvavita immediato). TSO: proposta medica + convalida + ordinanza Sindaco.",
+      "pdfRef": {
+        "file": "IU_114 Gestione del paziente violento-psichiatrico.pdf",
+        "label": "IU_114 Gestione del paziente violento-psichiatrico.pdf"
+      },
+      "sintesi": "**Contenzione fisica**: **FFOO** (sanitari solo salvavita). **TSO**: proposta + convalida + ordinanza Sindaco. **REMS**: psichiatria → **Borgo Trento**; clinica → **Legnago**.",
       "step": [
-        "Paziente violento/pericoloso senza sospetta patologia medica o psichiatrica → competenza esclusiva FFOO.",
-        "Se possibile/certa patologia medica o psichiatrica → intervento congiunto sanitari + FFOO (le FFOO tutelano incolumità anche a bordo e in PS).",
-        "La sedazione sanitaria non può avere mero scopo contenitivo (elevato rischio su paziente non conosciuto).",
-        "ASO/TSO: interventi di cura (non urgenza immediata). Per TSO: proposta medica + convalida SSN + ordinanza Sindaco; inviare di norma MSI con FFOO/Polizia Locale.",
-        "Paziente capace di intendere e volere: non si può intervenire coattivamente contro la volontà; rispettare eventuali DAT se incapace.",
-        "REMS Nogara — Emergenza psichiatrica/TSO: trasporto a Ospedale Maggiore (Borgo Trento) con infermiere REMS a bordo.",
-        "REMS Nogara — Emergenze cliniche/internistiche/traumatiche: indicazioni IU_S 44 (prioritariamente Legnago) con infermiere REMS a bordo."
+        "**Solo violento (no patologia)**: competenza **FFOO**.",
+        "**Concomitante patologia**: intervento **sanitari + FFOO** (sicurezza a bordo/PS).",
+        "**Sedazione**: **mai** a solo scopo contenitivo.",
+        "**TSO/ASO**: non urgenza; invio di norma **MSI + FFOO/Polizia Locale**.",
+        "**Capace / DAT**: rispettare volontà o **DAT** se incapace.",
+        "**REMS Nogara**: psichiatria/TSO → **Borgo Trento**; clinico/trauma → **Legnago** (con infermiere REMS)."
       ],
-      "evitare": "Contenzione fisica da parte dei sanitari (salvo manovra salvavita immediata in assenza di FFOO); sedazione a solo scopo contenitivo.",
-      "redFlag": "TSO non è un intervento urgente: non applicabile per pericolo immediato né per incapacità non psichiatrica (alcol, demenza, trauma).",
-      "fonte": "IU 304015 114 Rev. 4 (08/05/2023) — SUEM 118 Verona"
+      "evitare": "**Contenzione sanitaria** (salvo salvavita senza FFOO) · **sedazione contenitiva**.",
+      "redFlag": "**TSO escluso** in urgenza immediata o incapacità non psichiatrica (alcol, demenza, trauma).",
+      "fonte": "IU 304015 114 Rev. 4 (08/05/2023)"
     },
     {
       "id": "pr005",
-      "titolo": "Incidente Maggiore (Equipaggi)",
+      "titolo": "Incidente Maggiore",
       "codice": "IU 304015 111",
       "categoria": "Grandi Emergenze",
       "modalita": [
         "118"
       ],
-      "sintesi": "Prima equipe: report METHANE alla CO, aprire busta dedicata (MSB/MSI/MSA), identificare DSS, TL e DT. Chi comanda non assiste direttamente le vittime.",
+      "pdfRef": {
+        "file": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf",
+        "label": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf"
+      },
+      "sintesi": "1° mezzo: **METHANE** alla CO, busta **IU_S 16**, ruoli **DSS / TL / DT**. Chi comanda **non cura**.",
       "step": [
-        "Dichiarazione di stato di Incidente Maggiore alla CO con report METHANE.",
-        "Identificare ruoli iniziali: DSS (Direttore Soccorsi Sanitari), TL (Triage Leader), DT (Direttore Trasporti).",
-        "Aprire la busta dedicata al mezzo: IU_S 16 (MSA, MSI o MSB).",
-        "Mezzi successivi: equipaggio si reca al PCC a disposizione del DSS; autista parcheggia e resta vicino al mezzo in contatto radio.",
-        "Triage START (MU 304015 02) con cartellini/braccialetti SUEM Verona; valutare eventuale PMA in luogo protetto.",
-        "Evacuazione coordinata dal DT con la CO che assegna la destinazione ospedaliera."
+        "**Report CO**: **M**aj.Inc. · **E**satto luogo · **T**ipo · **H**azard · **A**ccesso · **N**um/gravità · **E**sigenze.",
+        "**Ruoli**: **DSS** (sanitari), **TL** (triage), **DT** (trasporti).",
+        "**Mezzi**: busta **IU_S 16** (MSB/MSI/MSA); successivi al **PCC**.",
+        "**Triage**: **START** + eventuale **PMA**; evacuazione con **CO**."
       ],
-      "evitare": "Chi ricopre un ruolo di comando (DSS/TL/DT) non deve essere coinvolto nell'assistenza e cura diretta delle vittime.",
-      "redFlag": "Comunicare tempestivamente alla CO il dimensionamento dell'evento e i rischi presenti/potenziali (Hazard).",
-      "fonte": "IU 304015 111 Rev. 2 (08/02/2023) — SUEM 118 Verona"
+      "evitare": "**Chi ha ruolo di comando** non deve assistere direttamente le vittime.",
+      "redFlag": "**Dimensionamento rapido** dell'evento e segnalazione **Hazard**.",
+      "fonte": "IU 304015 111 Rev. 2 (08/02/2023)"
     },
     {
       "id": "pr006",
-      "titolo": "Sospetta intossicazione acuta",
+      "titolo": "Intossicazione acuta",
       "codice": "IU 304015 112",
       "categoria": "Tossicologia",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "ABCDE + sicurezza scena + raccolta sostanze/blister. Non provocare il vomito. Consultare sempre il CAV tramite CO per indicazioni specifiche.",
+      "pdfRef": {
+        "file": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf",
+        "label": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf"
+      },
+      "sintesi": "**ABCDE** + sicurezza/blister. **Non provocare vomito**. **CAV** sempre tramite CO.",
       "step": [
-        "Valutazione ABCDE e monitoraggio continuo; allertare MSA se funzioni vitali compromesse.",
-        "Valutare ambiente (sicurezza, odori, residui, blister, funghi), circostanze (accidentale/volontaria, testimoni, tempo) e quantità assunta/rimasta.",
-        "Se possibile trasportare sostanze o contenitori in ospedale insieme al paziente.",
-        "Inalazione: autoprotezione/VVF, arieggiare, allontanare il paziente.",
-        "Contatto mucoso/oculare: autoprotezione, spogliare, irrigare con abbondante SF.",
-        "Ingestione: NON provocare il vomito (incosciente, caustici, solventi, schiumogeni, casi dubbi).",
-        "Consultare sempre telefonicamente il Centro Antiveleni (CAV) tramite CO SUEM (Milano 0266191029 H24)."
+        "**ABCDE** + allerta **MSA** se instabile.",
+        "**Scena**: sicurezza, odori, **blister/contenitori** (portare in PS).",
+        "**Inalazione**: autoprotezione/VVF, aerare · **Mucosa/oculare**: irrigare con **SF**.",
+        "**Ingestione**: **NO vomito** (incosciente, caustici, solventi, schiumogeni, dubbi).",
+        "**CAV**: consulto telefonico tramite **CO** (**02 66191029**)."
       ],
-      "evitare": "Indurre il vomito. Non sottovalutare pazienti inizialmente stabili né l'attendibilità anamnestica nei gesti autolesivi.",
-      "redFlag": "Prima causa di decesso: ostruzione vie aeree e arresto respiratorio da ridotta coscienza (BDZ, alcol, oppioidi, triciclici, barbiturici).",
-      "fonte": "IU 304015 112 Rev. 1 (07/03/2022) — SUEM 118 Verona"
+      "evitare": "**Provocare il vomito** · sottovalutare pazienti inizialmente stabili.",
+      "redFlag": "**Ostruzione vie aeree / arresto respiratorio** da ridotta coscienza.",
+      "fonte": "IU 304015 112 Rev. 1 (07/03/2022)"
     },
     {
       "id": "pr007",
-      "titolo": "Gestione dell'arresto cardiaco",
+      "titolo": "Arresto cardiaco (ALS / Trauma)",
       "codice": "IU 304015 110",
       "categoria": "Emergenza / RCP",
       "modalita": [
         "118",
         "PS"
       ],
-      "sintesi": "RCP 30:2 di alta qualità, defibrillatore/monitor precoce. Adrenalina q3–5 min, amiodarone dopo 3 shock (FV/TVsp). Trattare cause reversibili (4I / 4T).",
+      "pdfRef": {
+        "file": "IU_110 Gestione dell'arresto cardiaco.pdf",
+        "label": "IU_110 Gestione dell'arresto cardiaco.pdf"
+      },
+      "sintesi": "**RCP 30:2** + **DAE/monitor**. **Adrenalina q3–5 min**, **amiodarone dopo 3 shock**. **Cause reversibili (4I/4T)**.",
       "step": [
-        "Garantire sicurezza e confermare arresto cardiaco (non risponde e non respira normalmente).",
-        "Avviare RCP 30:2 e collegare defibrillatore/monitor riducendo al minimo le interruzioni.",
-        "Ritmi defibrillabili (FV/TV senza polso): 1 shock → subito RCP 2 min; amiodarone dopo 3 shock.",
-        "Ritmi non defibrillabili (PEA/Asistolia): subito RCP 2 min.",
-        "Durante RCP: O2, capnografia a forma d'onda, compressioni continue con vie aeree avanzate, accesso EV/IO, adrenalina q3–5 min.",
-        "Trattare cause reversibili: Ipossia, Ipovolemia, Ipo/Iperkaliemia/Metaboliche, Ipotermia/Ipertermia, Trombosi coronarica/polmonare, PNX iperteso, Tamponamento cardiaco, Tossici.",
-        "ROSC: ABCDE, SpO2 target 94–98%, normocapnia (PaCO2), ECG 12 derivazioni, trattare cause, gestione temperatura."
+        "**FV/TVsp**: **1 shock** → **RCP 2 min** (**amiodarone** dopo 3° shock).",
+        "**PEA/Asistolia**: **RCP 2 min** immediata.",
+        "**Durante RCP**: **O2**, **capnografia**, **EV/IO**, **adrenalina q3–5 min**.",
+        "**Cause reversibili**: Ipossia, Ipovolemia, K+/Metaboliche, T°, Trombosi, **PNX iperteso**, Tamponamento, Tossici.",
+        "**ROSC**: **ABCDE**, SpO2 **94–98%**, PaCO2, **ECG 12 deriv.**, T°.",
+        "**Trauma**: **emorragie catastrofiche** + decompressione/tamponamento/fluidi simultanei."
       ],
-      "evitare": "Interruzioni prolungate delle compressioni toraciche. La prescrizione farmacologica negli algoritmi è riservata al medico presente.",
-      "redFlag": "In caso di trauma: controllare emorragie esterne catastrofiche e trattare simultaneamente ipossia, PNX iperteso, tamponamento e ipovolemia.",
-      "fonte": "IU 304015 110 Rev. 1 (07/03/2022) — SUEM 118 Verona"
+      "evitare": "Interruzioni prolungate delle compressioni · farmaci solo su indicazione medica.",
+      "redFlag": "**Trauma in arresto**: trattare simultaneamente **4 cause reversibili**.",
+      "fonte": "IU 304015 110 Rev. 1 (07/03/2022)"
     }
-  ]
+  ],
+  "riferimentiPdfDir": "./docs/"
 }
