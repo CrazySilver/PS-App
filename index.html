@@ -318,6 +318,20 @@
       padding: 12px 14px; border-radius: 15px; font-size: 13px; margin-bottom: 12px;
     }
     .muted { color: var(--muted); font-size: 12.5px; }
+
+    .app-footer {
+      margin: 22px auto 12px;
+      padding: 12px 12px 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.5;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      opacity: 0.72;
+      user-select: none;
+    }
+    .app-footer .footer-ver { color: var(--ok); font-weight: 700; }
   </style>
 </head>
 <body>
@@ -594,6 +608,10 @@
         <button class="btn sm danger" id="resetDbBtn">Ripristina database originale</button>
       </div>
     </section>
+    <footer class="app-footer">
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.22-beta</span> · Curato da Luigi Russo</div>
+      <div>Supporto informativo — verifica sempre RCP e protocolli</div>
+    </footer>
   </main>
 
   <nav class="bottom-nav">
@@ -609,7 +627,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v021beta';
+    const STORAGE_KEY = 'ps_hub_db_v022beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -751,8 +769,9 @@
     }
 
     function hydrateUI() {
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.22-beta');
       document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.21-beta'}`;
+        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.22-beta'}`;
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -783,7 +802,8 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          document.getElementById('headerStats').textContent = 'Seleziona database.json';
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.22-beta');
+      document.getElementById('headerStats').textContent = 'Seleziona database.json';
         }
       }
     }
