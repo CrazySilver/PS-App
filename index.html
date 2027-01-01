@@ -340,7 +340,6 @@
       <div class="brand-icon">+</div>
       <div>
         <h1>PS Hub</h1>
-        <small id="headerStats">Caricamento database...</small>
       </div>
     </div>
     <div class="header-center">
@@ -609,7 +608,7 @@
       </div>
     </section>
     <footer class="app-footer">
-      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.22-beta</span> · Curato da Luigi Russo</div>
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.23-beta</span> · Curato da Luigi Russo</div>
       <div>Supporto informativo — verifica sempre RCP e protocolli</div>
     </footer>
   </main>
@@ -627,7 +626,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v022beta';
+    const STORAGE_KEY = 'ps_hub_db_v023beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -769,9 +768,7 @@
     }
 
     function hydrateUI() {
-      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.22-beta');
-      document.getElementById('headerStats').textContent =
-        `${DB.compatibilita.length} compatibilità · ${DB.diluizioni.length} diluizioni · Beta v${DB.version || '0.22-beta'}`;
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.23-beta');
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -802,8 +799,7 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.22-beta');
-      document.getElementById('headerStats').textContent = 'Seleziona database.json';
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.23-beta');
         }
       }
     }
