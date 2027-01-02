@@ -2,7 +2,7 @@
   "id": "./",
   "name": "PS Hub",
   "short_name": "PS Hub",
-  "description": "Compatibilità farmaci EV/IM, diluizioni, calcoli farmacologici e rubrica ospedaliera offline.",
+  "description": "Compatibilità farmaci EV/IM, diluizioni, calcoli farmacologici, protocolli SUEM e rubrica ospedaliera offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
