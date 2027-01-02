@@ -567,7 +567,10 @@
       <div class="card">
         <div class="row" style="justify-content:space-between; margin-bottom:8px;">
           <h2 style="margin:0;">Rubrica Rapida</h2>
-          <button class="btn sm secondary" id="addContactToggle">+ Contatto</button>
+          <div class="row" style="gap:6px;">
+            <button type="button" class="btn sm secondary" onclick="resetQuickNumbers()" title="Ripristina predefiniti">Reset rapidi</button>
+            <button class="btn sm secondary" id="addContactToggle">+ Contatto</button>
+          </div>
         </div>
         <div class="quick-row" id="rubricaQuick">
           <button type="button" class="quick-pill" onclick="copyText('8356')"><span>Lab. Villafranca</span><span class="qnum">8356</span></button>
@@ -796,7 +799,7 @@
       </div>
     </section>
     <footer class="app-footer">
-      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.30-beta</span> · Curato da Luigi Russo</div>
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.31-beta</span> · Curato da Luigi Russo</div>
       <div>Supporto informativo — verifica sempre RCP e protocolli</div>
     </footer>
   </main>
@@ -815,7 +818,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v030beta';
+    const STORAGE_KEY = 'ps_hub_db_v031beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -969,12 +972,13 @@
     }
 
     function hydrateUI() {
-      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.30-beta');
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.31-beta');
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
       renderDiluizioni();
       buildRubricaTabs();
+      renderQuickNumbers();
       renderRubrica();
       renderAlgoritmi();
       renderProtocolli();
@@ -1001,7 +1005,7 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.30-beta');
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.31-beta');
         }
       }
     }
@@ -1313,6 +1317,7 @@
       box.innerHTML = headerHtml + list.map(c => {
         const ints = splitNums(c.interno);
         const exts = splitNums(c.esterno);
+        const isFav = isContactFav(c.id);
         const pills = [
           ...ints.map(n => `<div class="num-pill" onclick="copyText('${esc(n)}')">${esc(n)}</div>`),
           ...exts.map(n => `<div class="num-pill ext" onclick="copyText('${esc(n)}')"><span class="tag">Est</span>${esc(n)}</div>`)
@@ -1323,7 +1328,10 @@
               <div class="contact-name">${esc(c.reparto)}</div>
               <div class="contact-sub">${esc(c.categoria || '')}${c.note ? ' · ' + esc(c.note) : ''}</div>
             </div>
-            <div class="num-col">${pills}</div>
+            <div class="row" style="gap:6px; align-items:flex-start; flex-shrink:0;">
+              <button type="button" class="fav-btn ${isFav ? 'active' : ''}" title="Aggiungi a Rubrica Rapida" onclick="toggleContactFav('${esc(c.id)}')">${isFav ? '★' : '☆'}</button>
+              <div class="num-col">${pills}</div>
+            </div>
           </div>
         `;
       }).join('');
@@ -1358,24 +1366,74 @@
     const MODE_KEY = 'ps_hub_mode_v1';
     let APP_MODE = safeStorage.get(MODE_KEY) || 'ps';
 
+    const CONTACT_FAV_KEY = 'ps_hub_fav_contacts_v1';
+    const DEFAULT_QUICK_IDS = ['v034', 'b018', 'b023'];
+    function getContactFavs() {
+      try {
+        const raw = safeStorage.get(CONTACT_FAV_KEY);
+        if (raw !== null) {
+          const arr = JSON.parse(raw);
+          if (Array.isArray(arr)) return arr;
+        }
+      } catch {}
+      return DEFAULT_QUICK_IDS.slice();
+    }
+    function isContactFav(id) {
+      return getContactFavs().includes(id);
+    }
+    function toggleContactFav(id) {
+      if (!id) return;
+      const favs = getContactFavs();
+      const idx = favs.indexOf(id);
+      let added = false;
+      if (idx >= 0) {
+        favs.splice(idx, 1);
+      } else {
+        favs.push(id);
+        added = true;
+      }
+      safeStorage.set(CONTACT_FAV_KEY, JSON.stringify(favs));
+      renderQuickNumbers();
+      renderRubrica();
+      toast(added ? 'Aggiunto a Rubrica Rapida' : 'Rimosso da Rubrica Rapida');
+    }
+    function resetQuickNumbers() {
+      safeStorage.set(CONTACT_FAV_KEY, JSON.stringify(DEFAULT_QUICK_IDS.slice()));
+      renderQuickNumbers();
+      renderRubrica();
+      toast('Rubrica Rapida ripristinata');
+    }
+    function collectAllContacts() {
+      const out = [];
+      const seen = new Set();
+      const add = (c, grp) => {
+        if (!c || !c.id || seen.has(c.id)) return;
+        seen.add(c.id);
+        out.push({ contact: c, group: grp });
+      };
+      (DB.rubrica?.ospedali || []).forEach(g => (g.contatti || []).forEach(c => add(c, g)));
+      if (DB.rubrica?.esterni) (DB.rubrica.esterni.contatti || []).forEach(c => add(c, DB.rubrica.esterni));
+      return out;
+    }
     function renderQuickNumbers() {
       const el = document.getElementById('rubricaQuick');
       if (!el) return;
-      if (APP_MODE === '118') {
-        el.innerHTML = `
-          <button type="button" class="quick-pill" onclick="copyText('112')"><span>NUE</span><span class="qnum">112</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('0266191029')"><span>CAV Milano</span><span class="qnum">0266191029</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('0458122120')"><span>PS Borgo Trento</span><span class="qnum">0458122120</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('0456712213')"><span>PS Bussolengo</span><span class="qnum">0456712213</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('0456013222')"><span>PS Negrar</span><span class="qnum">0456013222</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('4582')"><span>Centrale 118</span><span class="qnum">4582</span></button>
-        `;
+      const favIds = getContactFavs();
+      const all = collectAllContacts();
+      const byId = new Map(all.map(x => [x.contact.id, x]));
+      const pills = [];
+      favIds.forEach(id => {
+        const entry = byId.get(id);
+        if (!entry) return;
+        const c = entry.contact;
+        const num = splitNums(c.interno)[0] || splitNums(c.esterno)[0] || '';
+        if (!num) return;
+        pills.push(`<button type="button" class="quick-pill" onclick="copyText('${esc(num)}')"><span>${esc(c.reparto)}</span><span class="qnum">${esc(num)}</span></button>`);
+      });
+      if (!pills.length) {
+        el.innerHTML = `<span class="muted">Nessun contatto preferito. Tocca ☆ su un contatto per aggiungerlo qui.</span>`;
       } else {
-        el.innerHTML = `
-          <button type="button" class="quick-pill" onclick="copyText('8356')"><span>Lab. Villafranca</span><span class="qnum">8356</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('2265')"><span>Rad. Bussolengo</span><span class="qnum">2265</span></button>
-          <button type="button" class="quick-pill" onclick="copyText('2713')"><span>Rad. Cicalino Notte</span><span class="qnum">2713</span></button>
-        `;
+        el.innerHTML = pills.join('');
       }
     }
 
