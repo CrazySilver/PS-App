@@ -1,5 +1,5 @@
 {
-  "version": "0.27-beta",
+  "version": "0.28-beta",
   "updatedAt": "2027-01-02",
   "disclaimer": "Strumento di supporto informativo basato su RCP AIFA, Stabilis e letteratura di riferimento. Non sostituisce il giudizio clinico, i protocolli aziendali né la verifica dell'RCP ufficiale aggiornato.",
   "compatibilita": [
@@ -5838,6 +5838,58 @@
   "algoritmi": [],
   "protocolli": [
     {
+      "id": "pr007",
+      "titolo": "Arresto cardiaco (ALS / Trauma)",
+      "codice": "IU 304015 110",
+      "categoria": "Emergenza / RCP",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_110 Gestione dell'arresto cardiaco.pdf",
+        "label": "IU_110 Gestione dell'arresto cardiaco.pdf"
+      },
+      "sintesi": "**RCP 30:2** + **DAE/monitor**. **Adrenalina q3–5 min**, **amiodarone dopo 3 shock**. **Cause reversibili (4I/4T)**.",
+      "step": [
+        "**FV/TVsp**: **1 shock** → **RCP 2 min** (**amiodarone** dopo 3° shock).",
+        "**PEA/Asistolia**: **RCP 2 min** immediata.",
+        "**Durante RCP**: **O2**, **capnografia**, **EV/IO**, **adrenalina q3–5 min**.",
+        "**Cause reversibili**: Ipossia, Ipovolemia, K+/Metaboliche, T°, Trombosi, **PNX iperteso**, Tamponamento, Tossici.",
+        "**ROSC**: **ABCDE**, SpO2 **94–98%**, PaCO2, **ECG 12 deriv.**, T°.",
+        "**Trauma**: **emorragie catastrofiche** + decompressione/tamponamento/fluidi simultanei."
+      ],
+      "evitare": "Interruzioni prolungate delle compressioni · farmaci solo su indicazione medica.",
+      "redFlag": "**Trauma in arresto**: trattare simultaneamente **4 cause reversibili**.",
+      "fonte": "IU 304015 110 Rev. 1 (07/03/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr019",
+      "titolo": "Gestione STEMI dal territorio",
+      "codice": "PO 007 (IU 304015 07)",
+      "categoria": "Cardiologia / 118",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_007 Gestione Pazienti con Stemi (1).pdf",
+        "label": "IU_007 Gestione Pazienti con Stemi (1).pdf"
+      },
+      "sintesi": "**ECG 12 deriv.** + consulto **UTIC HUB** (**BT, Legnago, Peschiera, Negrar**; **San Bonifacio** spoke). **ASA 300 mg**, **O2 se SpO2 <95%**, **Trinitrina se PAS >140**. **MSI stabile <30 min → HUB**.",
+      "step": [
+        "**Attivazione**: **MSA** (o **MSI** con ECG) + acquisizione/invio **ECG 12 deriv.** con stampa cartacea.",
+        "**Terapia base**: piastre defib/monitor, **O2 2–4 L/min** se **SpO2 <95%**, **ASA 300 mg** (o Flectadol), **Morfina 2 mg EV**, **Trinitrina se PAS >140 mmHg**.",
+        "**Destinazione STEMI (MSI)**: stabile e **<30 min** → **HUB**; **>30 min** → **HUB + RV MSA**; **instabile** → **MSA** o **PS** più vicino per stabilizzazione.",
+        "**No STEMI**: **PS** di competenza."
+      ],
+      "evitare": "Somministrare nitrati in presenza di ipotensione o **Xilocaina** dopo **Cordarone**.",
+      "redFlag": "**Edema polmonare, FV o RCP** → attivare subito **MSA** e coordinamento **CO**.",
+      "fonte": "PO 007 Rev. 6 (16/12/2015)",
+      "preferito": true
+    },
+    {
       "id": "pr001",
       "titolo": "Sospetto Stroke (Rete Verona)",
       "codice": "P INTERAZ 01 + Agg. IU_S044",
@@ -5864,7 +5916,57 @@
       ],
       "evitare": "**Ipotensivi rapidi**, **glucosate** (salvo ipoglicemia), sedativi non necessari, eccesso liquidi, **glucocorticoidi**, **BDZ** in crisi singola.",
       "redFlag": "**Sospetto emorragico → sempre Borgo Trento**. Verificare **mRS > 3** e criteri di esclusione.",
-      "fonte": "P INTERAZ 01 Rev. 6 (30/07/2018) + Agg. IU_S044 (24/05/2023)"
+      "fonte": "P INTERAZ 01 Rev. 6 (30/07/2018) + Agg. IU_S044 (24/05/2023)",
+      "preferito": true
+    },
+    {
+      "id": "pr011",
+      "titolo": "Reintegro volemico (Instabilità)",
+      "codice": "IU 304015 118",
+      "categoria": "Emergenza / Trauma",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_118 Reintegro volemico.pdf",
+        "label": "IU_118 Reintegro volemico.pdf"
+      },
+      "sintesi": "**Cristalloidi** riscaldati (max **20 mL/kg**), **no ipotoniche** in trauma cranico severo. **Trauma + MSA**: **Acido Tranexamico 1 g in 10 min**.",
+      "step": [
+        "**Priorità**: rapido accesso ospedaliero per trattamento definitivo dello shock.",
+        "**Fluidi**: **cristalloidi** riscaldati (max **20 mL/kg**), eventuale spremi-sacca.",
+        "**Trauma con MSA**: **Acido Tranexamico 1 g in 10'**."
+      ],
+      "evitare": "**Soluzioni ipotoniche** (es. Ringer lattato) nel **trauma cranico severo**; colloidi solo su indicazione specifica.",
+      "redFlag": "**Instabilità circolatoria** → non ritardare il trasporto.",
+      "fonte": "IU 304015 118 Rev. 1 (09/03/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr003",
+      "titolo": "Perdita di coscienza",
+      "codice": "IU 304015 116",
+      "categoria": "Emergenza",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_116 Gestione del paziente con perdita di coscienza.pdf",
+        "label": "IU_116 Gestione del paziente con perdita di coscienza.pdf"
+      },
+      "sintesi": "**Coscienza ripresa**: supino + parametri/glicemia. **Non risponde e no respiro normale**: **118/112**, **RCP 30:2**, **DAE**.",
+      "step": [
+        "**Ripresa coscienza**: posizione **supina**.",
+        "**Anamnesi**: circostanze/traumi, prodromi, amnesia, durata, ricorrenza, farmaci.",
+        "**Parametri**: PA, FC, FR, SpO2, orientamento, **glicemia**.",
+        "**Incosciente senza respiro normale**: **118/112** → **RCP 30:2** → **DAE**."
+      ],
+      "evitare": "",
+      "redFlag": "**Non risponde e no respiro normale** → **RCP 30:2 + DAE** immediato.",
+      "fonte": "IU 304015 116 Rev. 1 (09/03/2022)",
+      "preferito": false
     },
     {
       "id": "pr002",
@@ -5890,31 +5992,107 @@
       ],
       "evitare": "**Contenzione forzata** e **inserimento oggetti in bocca**.",
       "redFlag": "**1ª crisi in non epilettico** → valutare percorso **Stroke** (Agg. IU_S044).",
-      "fonte": "IU 304015 115 Rev. 1 (09/03/2022)"
+      "fonte": "IU 304015 115 Rev. 1 (09/03/2022)",
+      "preferito": false
     },
     {
-      "id": "pr003",
-      "titolo": "Perdita di coscienza",
-      "codice": "IU 304015 116",
-      "categoria": "Emergenza",
+      "id": "pr010",
+      "titolo": "Sospetta ipoglicemia",
+      "codice": "IU 304015 117",
+      "categoria": "Emergenza / Metabolico",
       "modalita": [
         "118",
         "PS"
       ],
       "pdfRef": {
-        "file": "IU_116 Gestione del paziente con perdita di coscienza.pdf",
-        "label": "IU_116 Gestione del paziente con perdita di coscienza.pdf"
+        "file": "IU_117 Gestione del paziente con sospetta ipoglicemia.pdf",
+        "label": "IU_117 Gestione del paziente con sospetta ipoglicemia.pdf"
       },
-      "sintesi": "**Coscienza ripresa**: supino + parametri/glicemia. **Non risponde e no respiro normale**: **118/112**, **RCP 30:2**, **DAE**.",
+      "sintesi": "**Gluco-stick** in ogni alterazione del sensorio. **Lieve-moderata (cosciente)**: **15–20 g** zuccheri per os (previa CO). **Grave**: **ABCDE** + **MSA**.",
       "step": [
-        "**Ripresa coscienza**: posizione **supina**.",
-        "**Anamnesi**: circostanze/traumi, prodromi, amnesia, durata, ricorrenza, farmaci.",
-        "**Parametri**: PA, FC, FR, SpO2, orientamento, **glicemia**.",
-        "**Incosciente senza respiro normale**: **118/112** → **RCP 30:2** → **DAE**."
+        "**Gluco-stick**: obbligatorio in **tutte** le alterazioni del sensorio (MSA, MSI, MSB).",
+        "**Lieve-moderata** (cosciente, orientato, riflessi integri): **15–20 g** zucchero per os (2 bustine o 150–200 mL bevanda zuccherata, previo allertamento CO).",
+        "**Grave** (perdita coscienza, convulsioni, coma): allerta **CO**, **ABCDE**, farmaci solo con **MSA**."
       ],
-      "evitare": "",
-      "redFlag": "**Non risponde e no respiro normale** → **RCP 30:2 + DAE** immediato.",
-      "fonte": "IU 304015 116 Rev. 1 (09/03/2022)"
+      "evitare": "Somministrare zuccheri per os in paziente non cosciente o con riflessi compromessi.",
+      "redFlag": "**Coma / convulsioni** → **ABCDE** e attivazione tempestiva **MSA**.",
+      "fonte": "IU 304015 117 Rev. 1 (09/03/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr006",
+      "titolo": "Intossicazione acuta",
+      "codice": "IU 304015 112",
+      "categoria": "Tossicologia",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf",
+        "label": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf"
+      },
+      "sintesi": "**ABCDE** + sicurezza/blister. **Non provocare vomito**. **CAV** sempre tramite CO.",
+      "step": [
+        "**ABCDE** + allerta **MSA** se instabile.",
+        "**Scena**: sicurezza, odori, **blister/contenitori** (portare in PS).",
+        "**Inalazione**: autoprotezione/VVF, aerare · **Mucosa/oculare**: irrigare con **SF**.",
+        "**Ingestione**: **NO vomito** (incosciente, caustici, solventi, schiumogeni, dubbi).",
+        "**CAV**: consulto telefonico tramite **CO** (**02 66191029**)."
+      ],
+      "evitare": "**Provocare il vomito** · sottovalutare pazienti inizialmente stabili.",
+      "redFlag": "**Ostruzione vie aeree / arresto respiratorio** da ridotta coscienza.",
+      "fonte": "IU 304015 112 Rev. 1 (07/03/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr015",
+      "titolo": "Intossicazione da monossido di carbonio (CO)",
+      "codice": "IU 304015 113",
+      "categoria": "Tossicologia",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_113 Gestione del paziente con sospetta intossicazione da monossido di carbonio.pdf",
+        "label": "IU_113 Gestione del paziente con sospetta intossicazione da monossido di carbonio.pdf"
+      },
+      "sintesi": "**Allontanare tutti** dalla fonte + **O2 100% (12–15 L/min reservoir)** + **ECG/NIBP**. Inviare al PS anche **asintomatici esposti**.",
+      "step": [
+        "**Autoprotezione**: rilevatori portatili CO; allontanare **tutti** i soggetti esposti.",
+        "**O2**: **12–15 L/min** con **reservoir** (massima FiO2) nel non intubato; **ECG** e **NIBP**.",
+        "**Gravità**: clinica (Grado 1 asintomatico → Grado 4 coma/ischemia/convulsioni), non solo COHb.",
+        "**CO**: comunicare sospetto e numero coinvolti (PS, TI, **OTI/Camera Iperbarica**)."
+      ],
+      "evitare": "Usare occhialini, sondini o maschere a basso flusso come terapia principale.",
+      "redFlag": "**Sintomi analoghi in più persone** nello stesso ambiente → sospetto forte CO.",
+      "fonte": "IU 304015 113 Rev. 1 (23/02/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr005",
+      "titolo": "Incidente Maggiore",
+      "codice": "IU 304015 111",
+      "categoria": "Grandi Emergenze",
+      "modalita": [
+        "118"
+      ],
+      "pdfRef": {
+        "file": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf",
+        "label": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf"
+      },
+      "sintesi": "1° mezzo: **METHANE** alla CO, busta **IU_S 16**, ruoli **DSS / TL / DT**. Chi comanda **non cura**.",
+      "step": [
+        "**Report CO**: **M**aj.Inc. · **E**satto luogo · **T**ipo · **H**azard · **A**ccesso · **N**um/gravità · **E**sigenze.",
+        "**Ruoli**: **DSS** (sanitari), **TL** (triage), **DT** (trasporti).",
+        "**Mezzi**: busta **IU_S 16** (MSB/MSI/MSA); successivi al **PCC**.",
+        "**Triage**: **START** + eventuale **PMA**; evacuazione con **CO**."
+      ],
+      "evitare": "**Chi ha ruolo di comando** non deve assistere direttamente le vittime.",
+      "redFlag": "**Dimensionamento rapido** dell'evento e segnalazione **Hazard**.",
+      "fonte": "IU 304015 111 Rev. 2 (08/02/2023)",
+      "preferito": false
     },
     {
       "id": "pr004",
@@ -5940,81 +6118,8 @@
       ],
       "evitare": "**Contenzione sanitaria** (salvo salvavita senza FFOO) · **sedazione contenitiva**.",
       "redFlag": "**TSO escluso** in urgenza immediata o incapacità non psichiatrica (alcol, demenza, trauma).",
-      "fonte": "IU 304015 114 Rev. 4 (08/05/2023)"
-    },
-    {
-      "id": "pr005",
-      "titolo": "Incidente Maggiore",
-      "codice": "IU 304015 111",
-      "categoria": "Grandi Emergenze",
-      "modalita": [
-        "118"
-      ],
-      "pdfRef": {
-        "file": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf",
-        "label": "IU_111 Gestione incidente maggiore per gli equipaggi dei mezzi sanitari.pdf"
-      },
-      "sintesi": "1° mezzo: **METHANE** alla CO, busta **IU_S 16**, ruoli **DSS / TL / DT**. Chi comanda **non cura**.",
-      "step": [
-        "**Report CO**: **M**aj.Inc. · **E**satto luogo · **T**ipo · **H**azard · **A**ccesso · **N**um/gravità · **E**sigenze.",
-        "**Ruoli**: **DSS** (sanitari), **TL** (triage), **DT** (trasporti).",
-        "**Mezzi**: busta **IU_S 16** (MSB/MSI/MSA); successivi al **PCC**.",
-        "**Triage**: **START** + eventuale **PMA**; evacuazione con **CO**."
-      ],
-      "evitare": "**Chi ha ruolo di comando** non deve assistere direttamente le vittime.",
-      "redFlag": "**Dimensionamento rapido** dell'evento e segnalazione **Hazard**.",
-      "fonte": "IU 304015 111 Rev. 2 (08/02/2023)"
-    },
-    {
-      "id": "pr006",
-      "titolo": "Intossicazione acuta",
-      "codice": "IU 304015 112",
-      "categoria": "Tossicologia",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf",
-        "label": "IU_112 Gestione del paziente con sospetta intossicazione acuta.pdf"
-      },
-      "sintesi": "**ABCDE** + sicurezza/blister. **Non provocare vomito**. **CAV** sempre tramite CO.",
-      "step": [
-        "**ABCDE** + allerta **MSA** se instabile.",
-        "**Scena**: sicurezza, odori, **blister/contenitori** (portare in PS).",
-        "**Inalazione**: autoprotezione/VVF, aerare · **Mucosa/oculare**: irrigare con **SF**.",
-        "**Ingestione**: **NO vomito** (incosciente, caustici, solventi, schiumogeni, dubbi).",
-        "**CAV**: consulto telefonico tramite **CO** (**02 66191029**)."
-      ],
-      "evitare": "**Provocare il vomito** · sottovalutare pazienti inizialmente stabili.",
-      "redFlag": "**Ostruzione vie aeree / arresto respiratorio** da ridotta coscienza.",
-      "fonte": "IU 304015 112 Rev. 1 (07/03/2022)"
-    },
-    {
-      "id": "pr007",
-      "titolo": "Arresto cardiaco (ALS / Trauma)",
-      "codice": "IU 304015 110",
-      "categoria": "Emergenza / RCP",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_110 Gestione dell'arresto cardiaco.pdf",
-        "label": "IU_110 Gestione dell'arresto cardiaco.pdf"
-      },
-      "sintesi": "**RCP 30:2** + **DAE/monitor**. **Adrenalina q3–5 min**, **amiodarone dopo 3 shock**. **Cause reversibili (4I/4T)**.",
-      "step": [
-        "**FV/TVsp**: **1 shock** → **RCP 2 min** (**amiodarone** dopo 3° shock).",
-        "**PEA/Asistolia**: **RCP 2 min** immediata.",
-        "**Durante RCP**: **O2**, **capnografia**, **EV/IO**, **adrenalina q3–5 min**.",
-        "**Cause reversibili**: Ipossia, Ipovolemia, K+/Metaboliche, T°, Trombosi, **PNX iperteso**, Tamponamento, Tossici.",
-        "**ROSC**: **ABCDE**, SpO2 **94–98%**, PaCO2, **ECG 12 deriv.**, T°.",
-        "**Trauma**: **emorragie catastrofiche** + decompressione/tamponamento/fluidi simultanei."
-      ],
-      "evitare": "Interruzioni prolungate delle compressioni · farmaci solo su indicazione medica.",
-      "redFlag": "**Trauma in arresto**: trattare simultaneamente **4 cause reversibili**.",
-      "fonte": "IU 304015 110 Rev. 1 (07/03/2022)"
+      "fonte": "IU 304015 114 Rev. 4 (08/05/2023)",
+      "preferito": false
     },
     {
       "id": "pr008",
@@ -6038,7 +6143,8 @@
       ],
       "evitare": "Trasporto di familiari · viaggiare nel vano sanitario senza divisorio chiuso.",
       "redFlag": "**Paziente a bordo** all'arrivo in ospedale fino a indicazioni del **triage**.",
-      "fonte": "IU-S 304015 75 Rev. 5 (03/06/2020)"
+      "fonte": "IU-S 304015 75 Rev. 5 (03/06/2020)",
+      "preferito": false
     },
     {
       "id": "pr009",
@@ -6062,172 +6168,8 @@
       ],
       "evitare": "Riutilizzare guanti contaminati o omettere l'igiene mani dopo la rimozione.",
       "redFlag": "**Strutture ricettive/eventi**: accompagnare in **area dedicata** e allertare **CO 118**.",
-      "fonte": "IU 304015 124 Rev. 6 (01/02/2022)"
-    },
-    {
-      "id": "pr010",
-      "titolo": "Sospetta ipoglicemia",
-      "codice": "IU 304015 117",
-      "categoria": "Emergenza / Metabolico",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_117 Gestione del paziente con sospetta ipoglicemia.pdf",
-        "label": "IU_117 Gestione del paziente con sospetta ipoglicemia.pdf"
-      },
-      "sintesi": "**Gluco-stick** in ogni alterazione del sensorio. **Lieve-moderata (cosciente)**: **15–20 g** zuccheri per os (previa CO). **Grave**: **ABCDE** + **MSA**.",
-      "step": [
-        "**Gluco-stick**: obbligatorio in **tutte** le alterazioni del sensorio (MSA, MSI, MSB).",
-        "**Lieve-moderata** (cosciente, orientato, riflessi integri): **15–20 g** zucchero per os (2 bustine o 150–200 mL bevanda zuccherata, previo allertamento CO).",
-        "**Grave** (perdita coscienza, convulsioni, coma): allerta **CO**, **ABCDE**, farmaci solo con **MSA**."
-      ],
-      "evitare": "Somministrare zuccheri per os in paziente non cosciente o con riflessi compromessi.",
-      "redFlag": "**Coma / convulsioni** → **ABCDE** e attivazione tempestiva **MSA**.",
-      "fonte": "IU 304015 117 Rev. 1 (09/03/2022)"
-    },
-    {
-      "id": "pr011",
-      "titolo": "Reintegro volemico (Instabilità)",
-      "codice": "IU 304015 118",
-      "categoria": "Emergenza / Trauma",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_118 Reintegro volemico.pdf",
-        "label": "IU_118 Reintegro volemico.pdf"
-      },
-      "sintesi": "**Cristalloidi** riscaldati (max **20 mL/kg**), **no ipotoniche** in trauma cranico severo. **Trauma + MSA**: **Acido Tranexamico 1 g in 10 min**.",
-      "step": [
-        "**Priorità**: rapido accesso ospedaliero per trattamento definitivo dello shock.",
-        "**Fluidi**: **cristalloidi** riscaldati (max **20 mL/kg**), eventuale spremi-sacca.",
-        "**Trauma con MSA**: **Acido Tranexamico 1 g in 10'**."
-      ],
-      "evitare": "**Soluzioni ipotoniche** (es. Ringer lattato) nel **trauma cranico severo**; colloidi solo su indicazione specifica.",
-      "redFlag": "**Instabilità circolatoria** → non ritardare il trasporto.",
-      "fonte": "IU 304015 118 Rev. 1 (09/03/2022)"
-    },
-    {
-      "id": "pr012",
-      "titolo": "Comunicazioni con i mezzi di soccorso",
-      "codice": "IU 304015 17",
-      "categoria": "Operativo / Radio",
-      "modalita": [
-        "118"
-      ],
-      "pdfRef": {
-        "file": "IU_017 Comunicazione mezzi di soccorso.pdf",
-        "label": "IU_017 Comunicazione mezzi di soccorso.pdf"
-      },
-      "sintesi": "**Tablet** sempre acceso in docking (**PIN 123**). **Telefono servizio CO**: **800 849097**. **Rientro cod. 3**: chiamata CO obbligatoria. **Radio fallback**: *\"Papa Eco da...\"*.",
-      "step": [
-        "**Avvio turno**: Tablet **Operativo / Libero in sede**; partenza entro **3 min** (verde/giallo/rosso).",
-        "**Chiamate CO**: **800 849097** da telefono di servizio (obbligatorie in **cod. 3** per MSI/MSA; **MSB** richiama sempre).",
-        "**Radio (fallback)**: *\"Papa Eco da [sigla]...\"* + messaggio scandito; attendere *\"Ricevuto\"*.",
-        "**Fine missione**: **800 849097** con cognome/nome, nascita, residenza, codice, destinazione, patologia.",
-        "**Cambio mezzo**: **Non operativo** → sgancio → docking nuovo mezzo → **Operativo / Libero in stazionamento** → comunica selettiva/ID alla CO."
-      ],
-      "evitare": "Premere **Non operativo** su mezzi in convenzione senza CO; spegnere il tablet dal tasto fisico destro.",
-      "redFlag": "**Cambio mezzo**: senza comunicazione della nuova selettiva/ID alla CO il tablet non riceve missioni.",
-      "fonte": "IU 304015 17 Rev. 11 (12/01/2023)"
-    },
-    {
-      "id": "pr013",
-      "titolo": "Consegna del paziente in PS",
-      "codice": "IU 304015 61",
-      "categoria": "Operativo / PS",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_061 Modalità di trasmissione consegna del paziente in Pronto Soccorso.pdf",
-        "label": "IU_061 Modalità di trasmissione consegna del paziente in Pronto Soccorso.pdf"
-      },
-      "sintesi": "Consegna **orale** (no sigle/codici) + **scheda di soccorso** + firma/ora presa in carico. **Critici**: consegna in **2 fasi**. **Cod. 3**: preallerta CO.",
-      "step": [
-        "**Cod. 3**: chiamata CO prima della partenza (patologia, IOT, SpO2 aria/O2, PA, FC, glicemia, GCS, RTS, dinamica, esordio).",
-        "**Ordine verbale**: età, sesso, lesione/patologia, coscienza (AVPU/GCS), dinamica, EO/parametri, anamnesi/allergie, trattamenti e risposta, notizie (RTS/CPSS/esordio).",
-        "**Critici**: **fase 1** essenziale (anagrafica + priorità) → **fase 2** dettagli durante avvio cure.",
-        "**Chiusura**: scheda di soccorso, **ora/nome/firma** di presa in carico, effetti personali, tracciabilità presidi non sostituiti."
-      ],
-      "evitare": "Linguaggio criptico da centrale (es. *\"K C 01\"*); consegne sovrapposte di più operatori.",
-      "redFlag": "**Permanenza prolungata in PS**: avvisare **CO 118** motivando.",
-      "fonte": "IU 304015 61 Rev. 3 (07/03/2022)"
-    },
-    {
-      "id": "pr014",
-      "titolo": "Rifiuto trasporto / prestazione",
-      "codice": "IU 304015 104",
-      "categoria": "Operativo / Legale",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_104 Rifiuto trasporto.pdf",
-        "label": "IU_104 Rifiuto trasporto.pdf"
-      },
-      "sintesi": "**MSB/MSI**: contatta **CO** in presenza dell'utente; se pericolo attuale persiste → medico/MSA. **Firma scheda** (copia all'utente). **Non necessità trasporto**: solo **MSA**.",
-      "step": [
-        "**MSB/MSI**: contatta **CO** con il paziente presente; se pericolo attuale e rifiuto persiste → inviare medico/MSA.",
-        "**MSA**: informativa rischi su **linea registrata** con CO + firma scheda (copia all'utente); valutare trasporto coatto con FFOO se grave pericolo.",
-        "**Rifiuto firma**: avvisare **CO** e annotare sulla scheda.",
-        "**Rifiuto prestazione**: stesse regole e firma del rifiuto trasporto."
-      ],
-      "evitare": "Dichiarare *\"non necessità di trasporto\"* con soli mezzi MSB o MSI.",
-      "redFlag": "**Minore o interdetto**: informativa e consenso/rifiuto tramite avente diritto.",
-      "fonte": "IU 304015 104 Rev. 1 (07/03/2022)"
-    },
-    {
-      "id": "pr015",
-      "titolo": "Intossicazione da monossido di carbonio (CO)",
-      "codice": "IU 304015 113",
-      "categoria": "Tossicologia",
-      "modalita": [
-        "118",
-        "PS"
-      ],
-      "pdfRef": {
-        "file": "IU_113 Gestione del paziente con sospetta intossicazione da monossido di carbonio.pdf",
-        "label": "IU_113 Gestione del paziente con sospetta intossicazione da monossido di carbonio.pdf"
-      },
-      "sintesi": "**Allontanare tutti** dalla fonte + **O2 100% (12–15 L/min reservoir)** + **ECG/NIBP**. Inviare al PS anche **asintomatici esposti**.",
-      "step": [
-        "**Autoprotezione**: rilevatori portatili CO; allontanare **tutti** i soggetti esposti.",
-        "**O2**: **12–15 L/min** con **reservoir** (massima FiO2) nel non intubato; **ECG** e **NIBP**.",
-        "**Gravità**: clinica (Grado 1 asintomatico → Grado 4 coma/ischemia/convulsioni), non solo COHb.",
-        "**CO**: comunicare sospetto e numero coinvolti (PS, TI, **OTI/Camera Iperbarica**)."
-      ],
-      "evitare": "Usare occhialini, sondini o maschere a basso flusso come terapia principale.",
-      "redFlag": "**Sintomi analoghi in più persone** nello stesso ambiente → sospetto forte CO.",
-      "fonte": "IU 304015 113 Rev. 1 (23/02/2022)"
-    },
-    {
-      "id": "pr016",
-      "titolo": "Codici di invio e rientro (SUEM 118)",
-      "codice": "IU 304015 46",
-      "categoria": "Operativo / 118",
-      "modalita": [
-        "118"
-      ],
-      "pdfRef": {
-        "file": "IU_046 Codici invio rientro.pdf",
-        "label": "IU_046 Codici invio rientro.pdf"
-      },
-      "sintesi": "**Invio**: Bianco/Verde (no allarmi*), Giallo/Rosso (allarmi). **Rientro**: **0** (no trasporto), **1** (stabile), **2** (evolutivo/allarmi), **3** (critico/chiamata CO obbligatoria), **4** (deceduto). Attivazione entro **3 min**.",
-      "step": [
-        "**Invio (CO)**: **Bianco** (no allarmi), **Verde** (di norma no allarmi; `DISPOSITIVI_I` se disposto), **Giallo/Rosso** (allarmi + max prudenza).",
-        "**Rientro**: **0** (no allarmi), **1** (no allarmi; `DISPOSITIVI_T` se autorizzato), **2** (allarmi), **3** (allarmi + **chiamata CO obbligatoria**), **4** (no allarmi).",
-        "**Codice 3**: comunicare **età, sesso, polso, PA, FC, SpO2, GCS/AVPU, tempo esordio, dinamica/sintomi** prima della partenza.",
-        "**Operatività**: partenza entro **3 min**; a fine turno **concludere la missione** senza cambio."
-      ],
-      "evitare": "Effettuare il cambio equipaggio a missione ricevuta, anche a fine turno.",
-      "redFlag": "**Rientro codice 3** → contatto telefonico **CO** obbligatorio prima della partenza.",
-      "fonte": "IU 304015 46 Rev. 7 (07/03/2022)"
+      "fonte": "IU 304015 124 Rev. 6 (01/02/2022)",
+      "preferito": false
     },
     {
       "id": "pr017",
@@ -6251,7 +6193,33 @@
       ],
       "evitare": "Omettere il numero progressivo della missione o i parametri vitali preliminari.",
       "redFlag": "**FC ≥120 o ≤50** o **shock** → acquisizione e trasmissione tempestiva.",
-      "fonte": "IU 304015 08 Rev. 5 (07/03/2022)"
+      "fonte": "IU 304015 08 Rev. 5 (07/03/2022)",
+      "preferito": false
+    },
+    {
+      "id": "pr014",
+      "titolo": "Rifiuto trasporto / prestazione",
+      "codice": "IU 304015 104",
+      "categoria": "Operativo / Legale",
+      "modalita": [
+        "118",
+        "PS"
+      ],
+      "pdfRef": {
+        "file": "IU_104 Rifiuto trasporto.pdf",
+        "label": "IU_104 Rifiuto trasporto.pdf"
+      },
+      "sintesi": "**MSB/MSI**: contatta **CO** in presenza dell'utente; se pericolo attuale persiste → medico/MSA. **Firma scheda** (copia all'utente). **Non necessità trasporto**: solo **MSA**.",
+      "step": [
+        "**MSB/MSI**: contatta **CO** con il paziente presente; se pericolo attuale e rifiuto persiste → inviare medico/MSA.",
+        "**MSA**: informativa rischi su **linea registrata** con CO + firma scheda (copia all'utente); valutare trasporto coatto con FFOO se grave pericolo.",
+        "**Rifiuto firma**: avvisare **CO** e annotare sulla scheda.",
+        "**Rifiuto prestazione**: stesse regole e firma del rifiuto trasporto."
+      ],
+      "evitare": "Dichiarare *\"non necessità di trasporto\"* con soli mezzi MSB o MSI.",
+      "redFlag": "**Minore o interdetto**: informativa e consenso/rifiuto tramite avente diritto.",
+      "fonte": "IU 304015 104 Rev. 1 (07/03/2022)",
+      "preferito": false
     },
     {
       "id": "pr018",
@@ -6274,31 +6242,33 @@
       ],
       "evitare": "Ritardare la pre-allerta alla CO in presenza di **GCS < 10** o instabilità vitale.",
       "redFlag": "**Conferma destinazione** sempre subordinata alla disponibilità del posto.",
-      "fonte": "IU 304015 22 Rev. 2 (15/10/2020)"
+      "fonte": "IU 304015 22 Rev. 2 (15/10/2020)",
+      "preferito": false
     },
     {
-      "id": "pr019",
-      "titolo": "Gestione STEMI dal territorio",
-      "codice": "PO 007 (IU 304015 07)",
-      "categoria": "Cardiologia / 118",
+      "id": "pr013",
+      "titolo": "Consegna del paziente in PS",
+      "codice": "IU 304015 61",
+      "categoria": "Operativo / PS",
       "modalita": [
         "118",
         "PS"
       ],
       "pdfRef": {
-        "file": "IU_007 Gestione Pazienti con Stemi (1).pdf",
-        "label": "IU_007 Gestione Pazienti con Stemi (1).pdf"
+        "file": "IU_061 Modalità di trasmissione consegna del paziente in Pronto Soccorso.pdf",
+        "label": "IU_061 Modalità di trasmissione consegna del paziente in Pronto Soccorso.pdf"
       },
-      "sintesi": "**ECG 12 deriv.** + consulto **UTIC HUB** (**BT, Legnago, Peschiera, Negrar**; **San Bonifacio** spoke). **ASA 300 mg**, **O2 se SpO2 <95%**, **Trinitrina se PAS >140**. **MSI stabile <30 min → HUB**.",
+      "sintesi": "Consegna **orale** (no sigle/codici) + **scheda di soccorso** + firma/ora presa in carico. **Critici**: consegna in **2 fasi**. **Cod. 3**: preallerta CO.",
       "step": [
-        "**Attivazione**: **MSA** (o **MSI** con ECG) + acquisizione/invio **ECG 12 deriv.** con stampa cartacea.",
-        "**Terapia base**: piastre defib/monitor, **O2 2–4 L/min** se **SpO2 <95%**, **ASA 300 mg** (o Flectadol), **Morfina 2 mg EV**, **Trinitrina se PAS >140 mmHg**.",
-        "**Destinazione STEMI (MSI)**: stabile e **<30 min** → **HUB**; **>30 min** → **HUB + RV MSA**; **instabile** → **MSA** o **PS** più vicino per stabilizzazione.",
-        "**No STEMI**: **PS** di competenza."
+        "**Cod. 3**: chiamata CO prima della partenza (patologia, IOT, SpO2 aria/O2, PA, FC, glicemia, GCS, RTS, dinamica, esordio).",
+        "**Ordine verbale**: età, sesso, lesione/patologia, coscienza (AVPU/GCS), dinamica, EO/parametri, anamnesi/allergie, trattamenti e risposta, notizie (RTS/CPSS/esordio).",
+        "**Critici**: **fase 1** essenziale (anagrafica + priorità) → **fase 2** dettagli durante avvio cure.",
+        "**Chiusura**: scheda di soccorso, **ora/nome/firma** di presa in carico, effetti personali, tracciabilità presidi non sostituiti."
       ],
-      "evitare": "Somministrare nitrati in presenza di ipotensione o **Xilocaina** dopo **Cordarone**.",
-      "redFlag": "**Edema polmonare, FV o RCP** → attivare subito **MSA** e coordinamento **CO**.",
-      "fonte": "PO 007 Rev. 6 (16/12/2015)"
+      "evitare": "Linguaggio criptico da centrale (es. *\"K C 01\"*); consegne sovrapposte di più operatori.",
+      "redFlag": "**Permanenza prolungata in PS**: avvisare **CO 118** motivando.",
+      "fonte": "IU 304015 61 Rev. 3 (07/03/2022)",
+      "preferito": false
     }
   ],
   "riferimentiPdfDir": "./docs/"
