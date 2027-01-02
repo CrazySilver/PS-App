@@ -641,7 +641,7 @@
       </div>
     </section>
     <footer class="app-footer">
-      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.25-beta</span> · Curato da Luigi Russo</div>
+      <div>PS Hub · <span class="footer-ver" id="footerVer">v0.27-beta</span> · Curato da Luigi Russo</div>
       <div>Supporto informativo — verifica sempre RCP e protocolli</div>
     </footer>
   </main>
@@ -659,7 +659,7 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'ps_hub_db_v025beta';
+    const STORAGE_KEY = 'ps_hub_db_v027beta';
     const DEV_KEY = 'farmaci_pwa_dev_v1';
     const THEME_KEY = 'farmaci_pwa_theme_v1';
 
@@ -813,7 +813,7 @@
     }
 
     function hydrateUI() {
-      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.25-beta');
+      const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.27-beta');
       buildDrugDatalist();
       renderCompat();
       buildDilCategories();
@@ -845,7 +845,7 @@
       } catch (e) {
         if (!DB.compatibilita.length) {
           document.getElementById('offlineBanner').style.display = 'block';
-          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.25-beta');
+          const fv = document.getElementById('footerVer'); if (fv) fv.textContent = 'v' + (DB.version || '0.27-beta');
         }
       }
     }
